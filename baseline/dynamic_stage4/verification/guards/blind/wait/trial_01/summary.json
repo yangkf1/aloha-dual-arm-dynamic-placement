@@ -1,0 +1,116 @@
+{
+  "scene": "blind",
+  "mode": "wait",
+  "seed": 75058,
+  "trial": 1,
+  "seated": false,
+  "collision_free": true,
+  "success": false,
+  "phase": "Carry above rack",
+  "failure": "no freshly observed clear cart route within the hold budget",
+  "time_s": 17.3,
+  "carry_start_s": 8.099999999999374,
+  "hold_count": 1,
+  "hold_s": 9.00000000000185,
+  "detours_completed": [],
+  "cart_contact_steps": 0,
+  "cart_contact_groups": [],
+  "max_cart_penetration_mm": 0.0,
+  "min_carry_clearance_mm": 85.62878509664012,
+  "min_cart_fixture_clearance_mm": 180.0,
+  "side_camera_measurements": 0,
+  "tray_moves_reached": 0,
+  "tray_replans": 0,
+  "schedule_cart": [
+    {
+      "start_s": 0,
+      "duration_s": 15,
+      "start": [
+        0.0,
+        -0.31,
+        0.0
+      ],
+      "end": [
+        0.0,
+        -0.31,
+        0.0
+      ],
+      "kind": "outside_lane",
+      "axis_speed_limit_m_s": 0.0
+    }
+  ],
+  "schedule_tray": [],
+  "setup": {
+    "base_seed": 75058,
+    "trial": 1,
+    "pick_x_m": 0.0008032556110929776,
+    "pick_y_m": -0.13066729800934512,
+    "pick_yaw_deg": -3.2562074094413607,
+    "payload_x_m": 0.03056122186746589,
+    "occlusion_onset_s": 1.241120128517275,
+    "occlusion_duration_s": 0.39969747640446707,
+    "push_onset_s": 1.1792025181882222,
+    "push_duration_s": 0.17496804959536924,
+    "push_force_n": 38.02322488223716,
+    "push_direction_y": -1,
+    "frame_age_at_nominal_gate_s": 0.3666666666666667,
+    "stale_at_nominal_gate": true
+  },
+  "gates": [
+    {
+      "gate": "bilateral_handle_alignment",
+      "time_s": 5.55,
+      "position_error_m": [
+        0.0023439796958064254,
+        0.002429145110352626
+      ],
+      "orientation_error_deg": [
+        0.24692660588366935,
+        0.2139713598935177
+      ]
+    },
+    {
+      "gate": "continuous_bilateral_pinch",
+      "time_s": 6.202,
+      "window_s": 0.5279999999999418,
+      "minimum_pad_load_n": [
+        6.175692492003513,
+        6.45748406641734
+      ]
+    },
+    {
+      "gate": "lift_clearance_confirmed",
+      "time_s": 8.002,
+      "measured_rise_m": 0.10750439749817321,
+      "estimated_bottom_z_m": 0.10660439749817321
+    },
+    {
+      "gate": "cart_hold_begin",
+      "time_s": 8.3,
+      "reason": "cart_observation_unavailable",
+      "route": "direct",
+      "margin_mm": null,
+      "predicted_conflict_s": null
+    },
+    {
+      "gate": "cart_hold_timeout",
+      "time_s": 17.3,
+      "hold_s": 9.00000000000185
+    },
+    {
+      "gate": "cart_hold_interrupted",
+      "time_s": 17.3,
+      "hold_s": 9.00000000000185
+    }
+  ],
+  "seated_against_truth": false,
+  "final_xy_error_mm": 338.80309000980776,
+  "final_yaw_error_deg": 23.21244997119178,
+  "final_tilt_deg": 0.2750275108497979,
+  "final_shelf_contact": false,
+  "final_pad_contact": [
+    true,
+    true
+  ],
+  "visual_rack_goal_deg": 20.060584385375478
+}

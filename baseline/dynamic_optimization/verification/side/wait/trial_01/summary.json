@@ -1,0 +1,109 @@
+{
+  "case": "side",
+  "mode": "wait",
+  "seed": 135058,
+  "trial": 1,
+  "success": false,
+  "failure": "no confirmed clear route before the traffic hold timeout",
+  "phase": "Carry above rack",
+  "time_s": 17.368,
+  "routes": [],
+  "tray_moves_completed": 0,
+  "tray_events": [],
+  "tray_replans": 0,
+  "clearance_lifts": 0,
+  "contact_steps": 0,
+  "carry_clearance_mm": 30.650531824051473,
+  "cart_fixture_clearance_mm": 42.313902009278536,
+  "cart_cart_clearance_mm": 180.0,
+  "arm_tray_penetration_mm": 0.0,
+  "gates": [
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 2.876,
+      "motion": "Move to pregrasp",
+      "elapsed_s": 2.2259999999999045,
+      "left_error_mm": 4.6356795348451145,
+      "right_error_mm": 4.743630065329416
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 4.054,
+      "motion": "Descend outside box",
+      "elapsed_s": 1.1779999999998707,
+      "left_error_mm": 4.82495083518215,
+      "right_error_mm": 2.7868234137319248
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 5.342,
+      "motion": "Align to visual handles",
+      "elapsed_s": 1.2879999999998581,
+      "left_error_mm": 3.6822990165072653,
+      "right_error_mm": 3.778475898777625
+    },
+    {
+      "gate": "bilateral_handle_alignment",
+      "time_s": 5.342,
+      "position_error_m": [
+        0.003671603798699976,
+        0.003768937291482818
+      ],
+      "orientation_error_deg": [
+        0.09184612618592267,
+        0.13777812372123963
+      ]
+    },
+    {
+      "gate": "continuous_bilateral_pinch",
+      "time_s": 5.994,
+      "window_s": 0.5239999999999423,
+      "minimum_pad_load_n": [
+        6.601808250648897,
+        6.956034464995961
+      ]
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 7.616,
+      "motion": "Lift",
+      "elapsed_s": 1.6219999999998214,
+      "left_error_mm": 1.788616197787909,
+      "right_error_mm": 5.146993689476275
+    },
+    {
+      "gate": "lift_clearance_confirmed",
+      "time_s": 7.616,
+      "measured_rise_m": 0.10701090986274754,
+      "estimated_bottom_z_m": 0.10611090986274754
+    },
+    {
+      "gate": "traffic_hold_begin",
+      "time_s": 8.368,
+      "obstacle": "cart",
+      "group": "tote",
+      "route": "direct",
+      "horizon_s": 0.34
+    },
+    {
+      "gate": "traffic_hold_timeout",
+      "time_s": 17.368,
+      "seconds": 9.000000000001789
+    },
+    {
+      "gate": "traffic_hold_interrupted",
+      "time_s": 17.368,
+      "seconds": 9.000000000001789
+    }
+  ],
+  "seated_against_truth": false,
+  "final_xy_error_mm": 333.5380994449362,
+  "final_yaw_error_deg": 27.700723092730843,
+  "final_tilt_deg": 0.24878935167768815,
+  "final_shelf_contact": false,
+  "final_pad_contact": [
+    true,
+    true
+  ],
+  "visual_rack_goal_deg": 20.026246967298285
+}

@@ -1,0 +1,428 @@
+{
+  "scene": "change",
+  "strategy": "adaptive",
+  "seed": 95058,
+  "trial": 4,
+  "success": true,
+  "seated": true,
+  "phase": "Verify stable seat",
+  "failure": null,
+  "time_s": 26.568,
+  "carry_start_s": 8.099999999999374,
+  "hold_s": 5.36600000000176,
+  "cart_contact_steps": 0,
+  "contact_obstacles": [],
+  "cart_cart_min_clearance_mm": 13.47554481194577,
+  "cart_fixture_min_clearance_mm": 56.10782915719102,
+  "min_robot_clearance_mm": {
+    "cart": 73.81247523098226,
+    "cart_b": 41.14906704688334
+  },
+  "switches": [
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 8.1,
+      "previous": "direct",
+      "route": "raise_55mm",
+      "reason": "initial",
+      "chosen_cost_s": 5.068552601045423
+    },
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 9.0,
+      "previous": "raise_55mm",
+      "route": "raise_75mm",
+      "reason": "conflict",
+      "chosen_cost_s": 5.093995158491939
+    },
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 10.168,
+      "previous": "raise_75mm",
+      "route": "raise_95mm",
+      "reason": "conflict",
+      "chosen_cost_s": 5.370252448739135
+    }
+  ],
+  "carried_routes": [
+    "raise_95mm"
+  ],
+  "obstacle_schedules": {
+    "cart": [
+      {
+        "start_s": 0.0,
+        "duration_s": 0.1581055970135339,
+        "start": [
+          0.20698159655229223,
+          0.011128711251295548,
+          0.0
+        ],
+        "end": [
+          0.20698159655229223,
+          0.011128711251295548,
+          0.0
+        ],
+        "kind": "initial_wait",
+        "axis_speed_limit_m_s": 0.0
+      },
+      {
+        "start_s": 0.1581055970135339,
+        "duration_s": 1.1435140610192784,
+        "start": [
+          0.20698159655229223,
+          0.011128711251295548,
+          0.0
+        ],
+        "end": [
+          0.030118088447977157,
+          0.011128711251295548,
+          0.0
+        ],
+        "kind": "encroach",
+        "axis_speed_limit_m_s": 0.29
+      },
+      {
+        "start_s": 1.3016196580328123,
+        "duration_s": 4.85,
+        "start": [
+          0.030118088447977157,
+          0.011128711251295548,
+          0.0
+        ],
+        "end": [
+          0.030118088447977157,
+          0.011128711251295548,
+          0.0
+        ],
+        "kind": "dwell",
+        "axis_speed_limit_m_s": 0.0
+      },
+      {
+        "start_s": 6.151619658032812,
+        "duration_s": 1.1435140610192784,
+        "start": [
+          0.030118088447977157,
+          0.011128711251295548,
+          0.0
+        ],
+        "end": [
+          0.20698159655229223,
+          0.011128711251295548,
+          0.0
+        ],
+        "kind": "clear_lane",
+        "axis_speed_limit_m_s": 0.29
+      },
+      {
+        "start_s": 7.295133719052091,
+        "duration_s": 0.802407725341349,
+        "start": [
+          0.20698159655229223,
+          0.011128711251295548,
+          0.0
+        ],
+        "end": [
+          0.20698159655229223,
+          -0.087,
+          0.0
+        ],
+        "kind": "to_bay",
+        "axis_speed_limit_m_s": 0.29
+      }
+    ],
+    "cart_b": [
+      {
+        "start_s": 0.0,
+        "duration_s": 1.8186954914164453,
+        "start": [
+          -0.20565906091856587,
+          -0.032346833560650226,
+          0.0
+        ],
+        "end": [
+          -0.20565906091856587,
+          -0.032346833560650226,
+          0.0
+        ],
+        "kind": "initial_wait",
+        "axis_speed_limit_m_s": 0.0
+      },
+      {
+        "start_s": 1.8186954914164453,
+        "duration_s": 1.0671532541702033,
+        "start": [
+          -0.20565906091856587,
+          -0.032346833560650226,
+          0.0
+        ],
+        "end": [
+          -0.040606024273574445,
+          -0.032346833560650226,
+          0.0
+        ],
+        "kind": "encroach",
+        "axis_speed_limit_m_s": 0.29
+      },
+      {
+        "start_s": 2.8858487455866486,
+        "duration_s": 4.5,
+        "start": [
+          -0.040606024273574445,
+          -0.032346833560650226,
+          0.0
+        ],
+        "end": [
+          -0.040606024273574445,
+          -0.032346833560650226,
+          0.0
+        ],
+        "kind": "dwell",
+        "axis_speed_limit_m_s": 0.0
+      },
+      {
+        "start_s": 7.385848745586649,
+        "duration_s": 1.0671532541702033,
+        "start": [
+          -0.040606024273574445,
+          -0.032346833560650226,
+          0.0
+        ],
+        "end": [
+          -0.20565906091856587,
+          -0.032346833560650226,
+          0.0
+        ],
+        "kind": "clear_lane",
+        "axis_speed_limit_m_s": 0.29
+      },
+      {
+        "start_s": 8.453001999756852,
+        "duration_s": 0.5988316114629212,
+        "start": [
+          -0.20565906091856587,
+          -0.032346833560650226,
+          0.0
+        ],
+        "end": [
+          -0.20565906091856587,
+          -0.087,
+          0.0
+        ],
+        "kind": "to_bay",
+        "axis_speed_limit_m_s": 0.29
+      }
+    ]
+  },
+  "obstacles": [
+    {
+      "name": "cart",
+      "lane_y": 0.012,
+      "height": 0.133,
+      "tags": {
+        "10": [
+          -0.068,
+          0.022,
+          0.1342
+        ],
+        "11": [
+          0.068,
+          0.022,
+          0.1342
+        ],
+        "12": [
+          0,
+          0.097,
+          0.1342
+        ]
+      },
+      "color": "0.90 0.44 0.19 1"
+    },
+    {
+      "name": "cart_b",
+      "lane_y": -0.031,
+      "height": 0.166,
+      "tags": {
+        "14": [
+          -0.068,
+          -0.022,
+          0.16720000000000002
+        ],
+        "15": [
+          0.068,
+          -0.022,
+          0.16720000000000002
+        ],
+        "16": [
+          0,
+          -0.097,
+          0.16720000000000002
+        ]
+      },
+      "color": "0.24 0.68 0.34 1"
+    }
+  ],
+  "setup": {
+    "base_seed": 95058,
+    "trial": 4,
+    "pick_x_m": -0.007835408704173128,
+    "pick_y_m": -0.1477120145081811,
+    "pick_yaw_deg": 5.902594006998328,
+    "payload_x_m": -0.012918455757101842,
+    "occlusion_onset_s": 0.8752876760950734,
+    "occlusion_duration_s": 0.47040727947694877,
+    "push_onset_s": 1.3831394513692241,
+    "push_duration_s": 0.18875152580422025,
+    "push_force_n": 33.17007427034685,
+    "push_direction_y": -1,
+    "frame_age_at_nominal_gate_s": 0.0,
+    "stale_at_nominal_gate": false
+  },
+  "gates": [
+    {
+      "gate": "bilateral_handle_alignment",
+      "time_s": 5.55,
+      "position_error_m": [
+        0.0024207428686265006,
+        0.002167023301930554
+      ],
+      "orientation_error_deg": [
+        0.19817031227373139,
+        0.2120618197755976
+      ]
+    },
+    {
+      "gate": "continuous_bilateral_pinch",
+      "time_s": 6.202,
+      "window_s": 0.5259999999999421,
+      "minimum_pad_load_n": [
+        6.283808516702322,
+        6.345189549734039
+      ]
+    },
+    {
+      "gate": "lift_clearance_confirmed",
+      "time_s": 8.002,
+      "measured_rise_m": 0.11096676900761528,
+      "estimated_bottom_z_m": 0.11006676900761528
+    },
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 8.1,
+      "previous": "direct",
+      "route": "raise_55mm",
+      "reason": "initial",
+      "chosen_cost_s": 5.068552601045423
+    },
+    {
+      "gate": "traffic_hold_begin",
+      "time_s": 8.634,
+      "obstacle": "cart_b",
+      "group": "tote",
+      "route": "raise_55mm",
+      "horizon_s": 0.34
+    },
+    {
+      "gate": "traffic_hold_end",
+      "time_s": 8.8,
+      "seconds": 0.16600000000005544,
+      "route": "raise_55mm"
+    },
+    {
+      "gate": "traffic_hold_begin",
+      "time_s": 8.868,
+      "obstacle": "cart_b",
+      "group": "tote",
+      "route": "raise_55mm",
+      "horizon_s": 0.34
+    },
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 9.0,
+      "previous": "raise_55mm",
+      "route": "raise_75mm",
+      "reason": "conflict",
+      "chosen_cost_s": 5.093995158491939
+    },
+    {
+      "gate": "traffic_hold_end",
+      "time_s": 9.068,
+      "seconds": 0.2000000000000668,
+      "route": "raise_75mm"
+    },
+    {
+      "gate": "traffic_hold_begin",
+      "time_s": 9.668,
+      "obstacle": "cart_b",
+      "group": "tote",
+      "route": "raise_75mm",
+      "horizon_s": 0.34
+    },
+    {
+      "gate": "traffic_route_switch",
+      "time_s": 10.168,
+      "previous": "raise_75mm",
+      "route": "raise_95mm",
+      "reason": "conflict",
+      "chosen_cost_s": 5.370252448739135
+    },
+    {
+      "gate": "traffic_hold_end",
+      "time_s": 10.234,
+      "seconds": 0.566000000000189,
+      "route": "raise_95mm"
+    },
+    {
+      "gate": "traffic_hold_begin",
+      "time_s": 11.6,
+      "obstacle": "cart_b",
+      "group": "tote",
+      "route": "raise_95mm",
+      "horizon_s": 0.34
+    },
+    {
+      "gate": "traffic_hold_end",
+      "time_s": 16.034,
+      "seconds": 4.434000000001449,
+      "route": "raise_95mm"
+    },
+    {
+      "gate": "traffic_route_finished",
+      "time_s": 19.838,
+      "route": "raise_95mm"
+    },
+    {
+      "gate": "high_carry_arrival_confirmed",
+      "time_s": 19.838,
+      "horizontal_error_m": 0.0024430475958560896,
+      "bottom_z_m": 0.09873381920771976
+    },
+    {
+      "gate": "rack_relative_dock_confirmed",
+      "time_s": 21.568,
+      "lateral_error_m": -0.0005290663766341505,
+      "horizontal_error_m": 0.0007060141085175951,
+      "yaw_error_deg": -0.7827281385805845,
+      "observed_tilt_deg": 0.0,
+      "dock_command_xy_m": [
+        0.001356887830070984,
+        0.2042006237500092
+      ]
+    },
+    {
+      "gate": "seated_visual_tilt_confirmed",
+      "time_s": 26.568,
+      "tilt_deg": 2.942451894186293,
+      "method": "seated_full_rotation"
+    }
+  ],
+  "seated_against_truth": true,
+  "final_xy_error_mm": 5.54789350044606,
+  "final_yaw_error_deg": 1.0791386923750608,
+  "final_tilt_deg": 0.0017689126822561466,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.028666016998137
+}

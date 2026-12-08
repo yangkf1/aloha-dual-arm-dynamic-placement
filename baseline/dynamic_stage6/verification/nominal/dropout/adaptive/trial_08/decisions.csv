@@ -1,0 +1,7 @@
+time_s,reason,current,candidate,feasible,remaining_s,min_margin_mm,near_obstacle,near_group,cost_s,selected
+8.1,initial,direct,direct,True,3.611551986745742,56.8850646036044,cart,tote,3.611551986745742,True
+8.1,initial,direct,raise_55mm,True,4.74992037045513,53.91003169389654,cart,tote,4.86992037045513,False
+8.1,initial,direct,raise_75mm,True,5.163713473903406,53.741761477929664,cart,tote,5.283713473903406,False
+8.1,initial,direct,raise_95mm,True,5.5775065773516825,52.93025327327053,cart,tote,5.697506577351683,False
+8.1,initial,direct,side_-125mm,False,6.206327437264971,-1000.0,,ik_limit,,False
+8.1,initial,direct,side_+125mm,False,6.189175438354347,-1000.0,,ik_limit,,False

@@ -1,0 +1,61 @@
+scene,controller,seed,trial,completed,phase,failure,time_s,tray_moves_planned,tray_moves_reached,replan_count,clearance_lifts,reseat_attempts,max_arm_tray_penetration_mm,final_xy_error_mm,final_yaw_error_deg
+stationary,adaptive,35058,1,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.892159359304628,0.0669471407735486
+stationary,adaptive,35058,2,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,6.144724544780046,0.053586574445887526
+stationary,adaptive,35058,3,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.09408031351882,0.05899173989577022
+stationary,adaptive,35058,4,True,Verify stable seat,,18.234,0,0,0,0,0,0.0,6.354288988806303,0.14006952302110814
+stationary,adaptive,35058,5,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.935802886691683,0.05719326217191766
+stationary,adaptive,35058,6,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.99739257379637,0.2145607163297949
+stationary,frozen,35058,1,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.892159359304628,0.0669471407735486
+stationary,frozen,35058,2,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,6.144724544780046,0.053586574445887526
+stationary,frozen,35058,3,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.09408031351882,0.05899173989577022
+stationary,frozen,35058,4,True,Verify stable seat,,18.234,0,0,0,0,0,0.0,6.354288988806303,0.14006952302110814
+stationary,frozen,35058,5,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.935802886691683,0.05719326217191766
+stationary,frozen,35058,6,True,Verify stable seat,,18.0,0,0,0,0,0,0.0,5.99739257379637,0.2145607163297949
+carry,adaptive,35058,1,True,Verify stable seat,,19.9,1,1,1,0,0,0.0,6.372488376525895,0.16622557720637554
+carry,adaptive,35058,2,True,Verify stable seat,,20.1,1,1,1,0,0,0.0,6.797549469558755,0.2548146937962106
+carry,adaptive,35058,3,True,Verify stable seat,,19.668,1,1,1,0,0,0.0,4.8792100937108716,0.7026827033782191
+carry,adaptive,35058,4,True,Verify stable seat,,19.8,1,1,1,0,0,0.0,7.28033115766813,0.45809485659023574
+carry,adaptive,35058,5,True,Verify stable seat,,19.834,1,1,1,0,0,0.0,6.331933726181412,0.580681488795389
+carry,adaptive,35058,6,True,Verify stable seat,,19.868,1,1,1,0,0,0.0,5.569278075859711,0.8743991537897541
+carry,frozen,35058,1,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.654,1,1,0,0,1,0.0,49.19698847487946,0.3894167683488912
+carry,frozen,35058,2,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.482,1,1,0,0,1,0.0,43.213895363942285,1.484364333812764
+carry,frozen,35058,3,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,17.63,1,1,0,0,1,0.0,40.530040533294674,0.6497620444184671
+carry,frozen,35058,4,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.014,1,1,0,0,1,0.0,36.323397763819024,0.41745726618104867
+carry,frozen,35058,5,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.528,1,1,0,0,1,0.0,42.7095009111625,0.9050442965177347
+carry,frozen,35058,6,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.83,1,1,0,0,1,0.0,50.91610190539504,0.5758754602716188
+orient,adaptive,35058,1,True,Verify stable seat,,20.568,1,1,1,0,0,0.0,6.070231425838715,0.8266649320297074
+orient,adaptive,35058,2,True,Verify stable seat,,20.434,1,1,1,0,0,0.0,5.733888840445111,0.8355004418075344
+orient,adaptive,35058,3,True,Verify stable seat,,20.368,1,1,1,0,0,0.0,6.652867490302192,0.16845225583188586
+orient,adaptive,35058,4,True,Verify stable seat,,20.368,1,1,1,0,0,0.0,6.981640192199295,0.2709895761877856
+orient,adaptive,35058,5,True,Verify stable seat,,20.334,1,1,1,0,0,0.0,5.89526281364633,1.1298555398036823
+orient,adaptive,35058,6,True,Verify stable seat,,20.368,1,1,1,0,0,0.0,5.126153965384154,1.256868730084857
+orient,frozen,35058,1,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.654,1,1,0,0,1,0.0,49.22152230124441,0.41983842836055985
+orient,frozen,35058,2,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.482,1,1,0,0,1,0.0,43.21389542868048,1.4843643829885158
+orient,frozen,35058,3,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,17.63,1,1,0,0,1,0.0,40.530040533294674,0.6497620444184671
+orient,frozen,35058,4,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.014,1,1,0,0,1,0.0,36.323397763819024,0.41745726618104867
+orient,frozen,35058,5,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.528,1,1,0,0,1,0.0,42.7095009111625,0.9050442965177347
+orient,frozen,35058,6,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.83,1,1,0,0,1,0.0,50.91610190539504,0.5758754602716188
+lower,adaptive,35058,1,True,Verify stable seat,,23.334,1,1,1,1,0,0.0,6.739808334121977,0.8623415871471286
+lower,adaptive,35058,2,True,Verify stable seat,,23.234,1,1,1,1,0,0.0,7.555356046891042,0.3488756248484731
+lower,adaptive,35058,3,True,Verify stable seat,,23.168,1,1,1,1,0,0.0,6.690259552988221,0.42547707116967126
+lower,adaptive,35058,4,True,Verify stable seat,,23.2,1,1,1,1,0,0.0,7.896538764717895,0.9984113298320858
+lower,adaptive,35058,5,True,Verify stable seat,,23.268,1,1,1,1,0,0.0,7.45947637841641,0.5872616451171456
+lower,adaptive,35058,6,True,Verify stable seat,,23.2,1,1,1,1,0,0.0,6.512769643655149,1.0874965730157342
+lower,frozen,35058,1,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.654,1,1,0,0,1,0.0,49.22152230124441,0.41983842836055985
+lower,frozen,35058,2,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.482,1,1,0,0,1,0.0,43.21389542868048,1.4843643829885158
+lower,frozen,35058,3,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,17.63,1,1,0,0,1,0.0,40.530040533294674,0.6497620444184671
+lower,frozen,35058,4,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,17.998,1,1,0,0,1,0.0,36.303835626211594,0.42435313286315335
+lower,frozen,35058,5,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.528,1,1,0,0,1,0.0,42.7095009111625,0.9050442965177347
+lower,frozen,35058,6,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.83,1,1,0,0,1,0.0,50.91610190539504,0.5758754602716188
+twice,adaptive,35058,1,True,Verify stable seat,,24.934,2,2,2,1,0,0.0,7.386513189695876,1.2381837409278615
+twice,adaptive,35058,2,True,Verify stable seat,,25.034,2,2,2,1,0,0.0,7.854860859660986,1.3510615702726803
+twice,adaptive,35058,3,True,Verify stable seat,,24.768,2,2,2,1,0,0.0,5.200103497637772,1.1185392405208787
+twice,adaptive,35058,4,True,Verify stable seat,,24.934,2,2,2,1,0,0.0,5.632871200649548,1.2209923902310111
+twice,adaptive,35058,5,True,Verify stable seat,,24.934,2,2,2,1,0,0.0,8.049894997793311,1.0910680869327094
+twice,adaptive,35058,6,True,Verify stable seat,,25.034,2,2,2,1,0,0.0,8.222240643415923,1.2422498331083218
+twice,frozen,35058,1,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.278,2,2,0,0,1,0.0,34.45648890569474,0.691935479325697
+twice,frozen,35058,2,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.468,2,2,0,0,1,0.0,30.229427877343124,0.9215256069934603
+twice,frozen,35058,3,False,Verify stable seat,tote or arms did not meet final seat and retreat checks,25.188,2,2,0,0,1,0.0,38.04045176009493,2.1445532754020746
+twice,frozen,35058,4,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,24.75,2,2,0,0,1,0.0,37.97679546720215,2.4640179749228373
+twice,frozen,35058,5,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.558,2,2,0,0,1,0.0,29.55622124014142,0.4063802558171899
+twice,frozen,35058,6,False,Confirm supported regrasp,re-seat unavailable: the two-sided grasp was not restored,18.318,2,2,0,0,1,0.0,36.639725087427294,1.0024626522273958

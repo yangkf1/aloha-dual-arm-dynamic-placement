@@ -1,0 +1,94 @@
+{
+  "controller": "locked",
+  "condition": "nominal",
+  "seed": 25058,
+  "trial": 9,
+  "push_n": 0.0,
+  "completed": true,
+  "phase": "Verify stable seat",
+  "failure": null,
+  "time_s": 17.9,
+  "reseat_attempts": 0,
+  "setup": {
+    "base_seed": 25058,
+    "trial": 9,
+    "pick_x_m": -0.010932227572596147,
+    "pick_y_m": -0.09897989337668128,
+    "pick_yaw_deg": 0.28328999411492006,
+    "payload_x_m": 0.014533060078495419,
+    "occlusion_onset_s": 1.2804667686554339,
+    "occlusion_duration_s": 0.5485819557394946,
+    "push_onset_s": 1.255301441272061,
+    "push_duration_s": 0.15269310925175805,
+    "push_force_n": 34.824368812404586,
+    "push_direction_y": -1,
+    "frame_age_at_nominal_gate_s": 0.3333333333333335,
+    "stale_at_nominal_gate": true
+  },
+  "events": [
+    {
+      "event": "orientation_verified",
+      "time_s": 12.902,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "dock_clearance_confirmed",
+      "time_s": 12.902,
+      "phase": "Verify dock clearance"
+    },
+    {
+      "event": "distributed_shelf_support_confirmed",
+      "time_s": 15.9,
+      "phase": "Transfer load to shelf"
+    },
+    {
+      "event": "both_jaws_independently_released",
+      "time_s": 16.298,
+      "phase": "Release both jaws"
+    },
+    {
+      "event": "independent_stable_seat_verified",
+      "time_s": 17.9,
+      "phase": "Verify stable seat"
+    }
+  ],
+  "gates": [],
+  "tuning": {
+    "visual_filter_s": 0.055,
+    "translation_deadband_m": 0.004,
+    "yaw_deadband_deg": 0.8,
+    "position_gain": 0.85,
+    "yaw_gain": 0.75,
+    "maximum_translation_m": 0.014,
+    "maximum_yaw_deg": 5.0,
+    "translation_rate_m_s": 0.09,
+    "yaw_rate_deg_s": 30,
+    "preload_m": 0.0025,
+    "soft_slip_threshold_m": 0.009,
+    "soft_yaw_threshold_deg": 2.25,
+    "hold_slip_threshold_m": 0.026,
+    "pinch_interruption_s": 0.024,
+    "loss_confirm_s": 0.038,
+    "recovery_timeout_s": 0.88,
+    "resume_stable_s": 0.09,
+    "guide_half_gap_m": 0.085,
+    "shelf_pressure_minor_spread_m": 0.012,
+    "support_hold_s": 0.15,
+    "load_transfer_duration_s": 0.8,
+    "load_transfer_timeout_s": 2.6,
+    "support_reseat_timeout_s": 0.28,
+    "partial_open_m": 0.012,
+    "release_opening_m": 0.024,
+    "reference_frames": 4
+  },
+  "seated_against_truth": true,
+  "final_xy_error_mm": 2.7950797649024017,
+  "final_yaw_error_deg": 0.37976991534870586,
+  "final_tilt_deg": 0.001989998574377984,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.07596399245912
+}

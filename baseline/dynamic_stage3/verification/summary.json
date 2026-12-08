@@ -1,0 +1,44 @@
+{
+  "independent_routes": 12,
+  "dropout_events": 24,
+  "frames": 3199,
+  "cart_measurements": 2941,
+  "moving_measured_frames": 1485,
+  "max_cart_speed_m_s": 0.28952285310099174,
+  "max_cart_accel_m_s2": 0.6816805313426371,
+  "max_short_timeout_recovery_s": 0.03142999999999985,
+  "max_long_timeout_recovery_s": 0.06566333333333407,
+  "all_three_observed_frames": 2965,
+  "frames_not_withheld": 2965,
+  "moving_velocity_direction_correct": 1485,
+  "integrations": [
+    {
+      "trial": 1,
+      "completed": true,
+      "frames": 598,
+      "all_three_detected_frames": 598,
+      "cart_contact_samples": 0,
+      "final_xy_error_mm": 6.372488376525895
+    },
+    {
+      "trial": 3,
+      "completed": true,
+      "frames": 591,
+      "all_three_detected_frames": 591,
+      "cart_contact_samples": 0,
+      "final_xy_error_mm": 4.8792100937108716
+    },
+    {
+      "trial": 6,
+      "completed": true,
+      "frames": 597,
+      "all_three_detected_frames": 597,
+      "cart_contact_samples": 0,
+      "final_xy_error_mm": 5.569278075859711
+    }
+  ],
+  "p95_cart_position_error_mm": 0.30669049546932314,
+  "p95_cart_velocity_error_mm_s": 12.990508975959843,
+  "p95_cart_yaw_error_deg": 0.21385437451971262,
+  "p95_moving_cart_velocity_error_mm_s": 13.940710447906287
+}

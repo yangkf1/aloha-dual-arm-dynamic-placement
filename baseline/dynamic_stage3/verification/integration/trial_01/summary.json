@@ -1,0 +1,177 @@
+{
+  "kind": "integration",
+  "seed": 35058,
+  "trial": 1,
+  "events": [
+    {
+      "event": "bilateral_handle_alignment",
+      "time_s": 5.55,
+      "phase": "Align to visual handles"
+    },
+    {
+      "event": "continuous_bilateral_pinch",
+      "time_s": 6.202,
+      "phase": "Verify continuous pinch"
+    },
+    {
+      "event": "lift_clearance_confirmed",
+      "time_s": 8.002,
+      "phase": "Lift"
+    },
+    {
+      "event": "tray_change_detected",
+      "time_s": 9.3,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "tray_hold_started",
+      "time_s": 9.3,
+      "phase": "Hold for tray stability"
+    },
+    {
+      "event": "tray_target_replanned",
+      "time_s": 9.868,
+      "phase": "Hold for tray stability"
+    },
+    {
+      "event": "high_carry_arrival_confirmed",
+      "time_s": 13.07,
+      "phase": "Verify high carry arrival"
+    },
+    {
+      "event": "orientation_verified",
+      "time_s": 14.67,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "rack_relative_dock_confirmed",
+      "time_s": 14.768,
+      "phase": "Recenter over guides"
+    },
+    {
+      "event": "distributed_shelf_support_confirmed",
+      "time_s": 17.902,
+      "phase": "Transfer load to shelf"
+    },
+    {
+      "event": "both_jaws_independently_released",
+      "time_s": 18.302,
+      "phase": "Release both jaws"
+    },
+    {
+      "event": "independent_stable_seat_verified",
+      "time_s": 19.9,
+      "phase": "Verify stable seat"
+    },
+    {
+      "event": "seated_visual_tilt_confirmed",
+      "time_s": 19.9,
+      "phase": "Verify stable seat"
+    }
+  ],
+  "failure": null,
+  "completed": true,
+  "cart_contact_samples": 0,
+  "tray_moves_finished": 1,
+  "seated_against_truth": true,
+  "final_xy_error_mm": 6.372488376525895,
+  "final_yaw_error_deg": 0.16622557720637554,
+  "final_tilt_deg": 0.004156205275385759,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 24.761446098684164,
+  "simulation_plan": [
+    {
+      "start_s": 0.0,
+      "duration_s": 0.248,
+      "start": [
+        -0.21173376898423965,
+        -0.222,
+        -0.013531483260705718
+      ],
+      "end": [
+        -0.21173376898423965,
+        -0.222,
+        -0.013531483260705718
+      ],
+      "kind": "pause",
+      "axis_speed_limit_m_s": 0.0
+    },
+    {
+      "start_s": 0.248,
+      "duration_s": 4.272,
+      "start": [
+        -0.21173376898423965,
+        -0.222,
+        -0.013531483260705718
+      ],
+      "end": [
+        0.1892629751156014,
+        -0.222,
+        0.0
+      ],
+      "kind": "travel",
+      "axis_speed_limit_m_s": 0.17602180705514886
+    },
+    {
+      "start_s": 4.5200000000000005,
+      "duration_s": 0.28,
+      "start": [
+        0.1892629751156014,
+        -0.222,
+        0.0
+      ],
+      "end": [
+        0.1892629751156014,
+        -0.222,
+        0.0
+      ],
+      "kind": "pause",
+      "axis_speed_limit_m_s": 0.0
+    },
+    {
+      "start_s": 4.800000000000001,
+      "duration_s": 2.778,
+      "start": [
+        0.1892629751156014,
+        -0.222,
+        0.0
+      ],
+      "end": [
+        -0.1863257167061309,
+        -0.222,
+        0.0
+      ],
+      "kind": "travel",
+      "axis_speed_limit_m_s": 0.25357318352111735
+    },
+    {
+      "start_s": 7.578000000000001,
+      "duration_s": 0.185,
+      "start": [
+        -0.1863257167061309,
+        -0.222,
+        0.0
+      ],
+      "end": [
+        -0.1863257167061309,
+        -0.222,
+        0.0
+      ],
+      "kind": "pause",
+      "axis_speed_limit_m_s": 0.0
+    }
+  ],
+  "frames": 598,
+  "frames_not_withheld": 598,
+  "measured_frames": 597,
+  "all_three_detected_frames": 598,
+  "rejected_cart_updates": 0,
+  "dropout_recovery": [],
+  "velocity_p95_mm_s": 8.642156035418465,
+  "position_p95_mm": 0.18327679034415578,
+  "yaw_p95_deg": 0.07149216715709653
+}

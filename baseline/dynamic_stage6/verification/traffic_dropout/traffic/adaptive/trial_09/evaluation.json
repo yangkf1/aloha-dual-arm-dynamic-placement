@@ -1,0 +1,21 @@
+{
+  "case": "traffic_dropout",
+  "strategy": "adaptive",
+  "trial": 9,
+  "seed": 105058,
+  "source_trial": "traffic/adaptive/trial_09/summary.json",
+  "sensor_mode": "transient",
+  "sensor_windows_s": [
+    [
+      "cart_b",
+      0.6713247279962854,
+      1.1662563475934986
+    ]
+  ],
+  "impulse": false,
+  "success": true,
+  "phase": "Verify stable seat",
+  "time_s": 21.1,
+  "failure": null,
+  "cart_contact_steps": 0
+}

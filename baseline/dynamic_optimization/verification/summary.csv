@@ -1,0 +1,11 @@
+case,mode,trials,passed,side_route_successes,cart_contact_trials,median_success_time_s,min_success_carry_clearance_mm,median_success_final_xy_mm
+combined_carry,adaptive,5,5,0,0,27.134,24.337,8.677
+combined_carry,frozen_target,5,0,0,0,,,
+combined_lower,adaptive,5,5,0,0,31.0,24.615,7.645
+combined_lower,frozen_target,5,0,0,0,,,
+crossing,adaptive,3,3,0,0,19.334,38.425,6.114
+nominal,adaptive,3,3,0,0,17.6,49.763,5.403
+side,adaptive,5,5,5,0,18.534,36.032,6.058
+side,wait,5,0,0,0,,,
+slow_left,adaptive,3,3,0,0,18.334,49.791,5.401
+stalled_left,adaptive,3,0,0,0,,,

@@ -1,0 +1,13 @@
+time_s,reason,current,candidate,feasible,remaining_s,min_margin_mm,near_obstacle,near_group,cost_s,selected
+8.1,initial,direct,direct,False,3.7209630971097023,1.700514765972938,cart_b,left,,False
+8.1,initial,direct,raise_55mm,True,4.85933148081909,38.757118288968655,cart,tote,4.980378240943899,True
+8.1,initial,direct,raise_75mm,True,5.273124584267366,51.121893940800874,cart,tote,5.393124584267366,False
+8.1,initial,direct,raise_95mm,True,5.686917687715643,53.11363374420078,cart_b,tote,5.806917687715643,False
+8.1,initial,direct,side_-125mm,False,6.400568171981517,-5.8380544017870575,cart_b,tote,,False
+8.1,initial,direct,side_+125mm,False,6.211433095222349,-10.03331396314444,cart,tote,,False
+9.4,emerging_conflict,raise_55mm,direct,False,3.7302018470271068,-3.08923127778583,cart_b,tote,,False
+9.4,emerging_conflict,raise_55mm,raise_55mm,False,4.05933148081909,4.496694648140079,cart_b,tote,,False
+9.4,emerging_conflict,raise_55mm,raise_75mm,True,4.84241656602028,24.49669464814006,cart_b,tote,5.064384115630348,True
+9.4,emerging_conflict,raise_55mm,raise_95mm,True,5.083106221192694,36.10779836531053,cart_b,tote,5.20546754020107,False
+9.4,emerging_conflict,raise_55mm,side_-125mm,False,6.40896869105655,-5.902101393428634,cart,tote,,False
+9.4,emerging_conflict,raise_55mm,side_+125mm,False,6.221558773160021,-0.14211489775611125,cart_b,tote,,False

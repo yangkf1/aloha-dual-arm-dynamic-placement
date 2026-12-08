@@ -1,0 +1,136 @@
+{
+  "case": "slow_left",
+  "mode": "adaptive",
+  "seed": 135058,
+  "trial": 2,
+  "success": true,
+  "failure": null,
+  "phase": "Verify stable seat",
+  "time_s": 18.334,
+  "routes": [
+    "direct"
+  ],
+  "tray_moves_completed": 0,
+  "tray_events": [],
+  "tray_replans": 0,
+  "clearance_lifts": 0,
+  "contact_steps": 0,
+  "carry_clearance_mm": 67.83458896174747,
+  "arm_tray_penetration_mm": 0.0,
+  "gates": [
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 3.478,
+      "motion": "Move to pregrasp",
+      "elapsed_s": 2.827999999999838,
+      "left_error_mm": 4.267039748497049,
+      "right_error_mm": 3.0143266565357303
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 4.674,
+      "motion": "Descend outside box",
+      "elapsed_s": 1.1959999999998687,
+      "left_error_mm": 3.0461367785344184,
+      "right_error_mm": 3.542000849139221
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 5.96,
+      "motion": "Align to visual handles",
+      "elapsed_s": 1.2859999999998584,
+      "left_error_mm": 3.792076193318516,
+      "right_error_mm": 3.730655280044962
+    },
+    {
+      "gate": "bilateral_handle_alignment",
+      "time_s": 5.96,
+      "position_error_m": [
+        0.0037767872163308965,
+        0.0037175041184662736
+      ],
+      "orientation_error_deg": [
+        0.12934146052148993,
+        0.0828839631182061
+      ]
+    },
+    {
+      "gate": "continuous_bilateral_pinch",
+      "time_s": 6.612,
+      "window_s": 0.5259999999999421,
+      "minimum_pad_load_n": [
+        6.5071452943232515,
+        7.197406464500549
+      ]
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 8.246,
+      "motion": "Lift",
+      "elapsed_s": 1.6339999999999293,
+      "left_error_mm": 5.238700342854508,
+      "right_error_mm": 1.011002725271778
+    },
+    {
+      "gate": "lift_clearance_confirmed",
+      "time_s": 8.246,
+      "measured_rise_m": 0.10449635779533552,
+      "estimated_bottom_z_m": 0.10359635779533552
+    },
+    {
+      "gate": "traffic_route_finished",
+      "time_s": 12.108,
+      "route": "direct"
+    },
+    {
+      "gate": "high_carry_arrival_confirmed",
+      "time_s": 12.108,
+      "horizontal_error_m": 0.009735331110448761,
+      "bottom_z_m": 0.10608666243013612
+    },
+    {
+      "gate": "rack_relative_dock_confirmed",
+      "time_s": 13.8,
+      "lateral_error_m": -0.005939176971880095,
+      "horizontal_error_m": 0.006325754904176693,
+      "yaw_error_deg": -0.6608329856658465,
+      "observed_tilt_deg": 0.0,
+      "dock_command_xy_m": [
+        9.589305926346978e-05,
+        0.20350436266398889
+      ]
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 15.604,
+      "motion": "Lower inside guides",
+      "elapsed_s": 1.8040000000006025,
+      "left_error_mm": 1.5359242334021415,
+      "right_error_mm": 8.407532886107422
+    },
+    {
+      "gate": "motion_feedback_confirmed",
+      "time_s": 18.088,
+      "motion": "Withdraw",
+      "elapsed_s": 1.033999999999427,
+      "left_error_mm": 3.5304638367368946,
+      "right_error_mm": 3.269009861764535
+    },
+    {
+      "gate": "seated_visual_tilt_confirmed",
+      "time_s": 18.334,
+      "tilt_deg": 3.2831472771469206,
+      "method": "seated_full_rotation"
+    }
+  ],
+  "seated_against_truth": true,
+  "final_xy_error_mm": 5.401418321864019,
+  "final_yaw_error_deg": 0.04862570859125362,
+  "final_tilt_deg": 0.0007690434541106836,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.015168308579035
+}

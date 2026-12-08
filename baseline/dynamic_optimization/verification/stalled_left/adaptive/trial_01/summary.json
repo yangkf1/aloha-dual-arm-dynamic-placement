@@ -1,0 +1,38 @@
+{
+  "case": "stalled_left",
+  "mode": "adaptive",
+  "seed": 135058,
+  "trial": 1,
+  "success": false,
+  "failure": "Move to pregrasp did not reach its feedback target",
+  "phase": "Move to pregrasp",
+  "time_s": 4.052,
+  "routes": [],
+  "tray_moves_completed": 0,
+  "tray_events": [],
+  "tray_replans": 0,
+  "clearance_lifts": 0,
+  "contact_steps": 0,
+  "carry_clearance_mm": null,
+  "arm_tray_penetration_mm": 0.0,
+  "gates": [
+    {
+      "gate": "motion_feedback_timeout",
+      "time_s": 4.052,
+      "motion": "Move to pregrasp",
+      "elapsed_s": 3.4019999999997754,
+      "left_error_mm": 159.13154921197088,
+      "right_error_mm": 0.8461056623442015
+    }
+  ],
+  "seated_against_truth": false,
+  "final_xy_error_mm": 362.8349671635237,
+  "final_yaw_error_deg": 27.734030188792367,
+  "final_tilt_deg": 0.0006558337718023205,
+  "final_shelf_contact": false,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.02822596215293
+}

@@ -1,0 +1,11 @@
+scene,controller,successes,trials,replans,clearance_lifts,max_arm_tray_penetration_mm,median_success_time_s,median_success_xy_error_mm,failure_phases
+stationary,adaptive,6,6,0,0,0.0,18.0,5.966597730244027,{}
+stationary,frozen,6,6,0,0,0.0,18.0,5.966597730244027,{}
+carry,adaptive,6,6,6,0,0.0,19.851,6.352211051353653,{}
+carry,frozen,0,6,0,0,0.0,,,"{""Transfer load to shelf"": 4, ""Confirm supported regrasp"": 2}"
+orient,adaptive,6,6,6,0,0.0,20.368,5.982747119742522,{}
+orient,frozen,0,6,0,0,0.0,,,"{""Transfer load to shelf"": 4, ""Confirm supported regrasp"": 2}"
+lower,adaptive,6,6,6,6,0.0,23.217,7.099642356269193,{}
+lower,frozen,0,6,0,0,0.0,,,"{""Transfer load to shelf"": 4, ""Confirm supported regrasp"": 2}"
+twice,adaptive,6,6,12,6,0.0,24.934,7.620687024678431,{}
+twice,frozen,0,6,0,0,0.0,,,"{""Confirm supported regrasp"": 4, ""Verify stable seat"": 1, ""Transfer load to shelf"": 1}"

@@ -1,0 +1,14 @@
+scene,strategy,trials,successes,contact_trials,passed_time_median_s,hold_median_all_s,min_clearance_passing_mm,max_concurrent_moving_carts,dynamic_route_switches,routes_finished,decisions_certified,decisions_total,camera_fallback_samples
+blind,adaptive,2,0,0,,9.0,,0,0,,2,2,0
+blind,wait,2,0,0,,9.0,,0,0,,0,0,0
+change,adaptive,4,4,0,26.568,5.416,24.425,2,8,raise_95mm,20,25,532
+change,fixed,4,4,0,27.817,7.881,11.561,2,0,fixed_raise_60mm,0,0,1005
+change,wait,4,0,1,,17.002,,2,0,,0,0,851
+dropout,adaptive,2,2,0,19.301,0.6,53.225,0,0,direct,2,2,0
+dropout,wait,2,2,0,19.301,0.6,53.225,0,0,direct,0,0,0
+park,adaptive,4,4,0,25.584,4.966,27.851,2,4,raise_95mm,8,16,456
+park,fixed,4,4,0,26.818,6.883,26.564,2,0,fixed_raise_60mm,0,0,1024
+park,wait,4,0,0,,16.019,,2,0,,0,0,1059
+traffic,adaptive,4,4,0,20.667,0.433,38.291,2,4,direct | raise_75mm,13,13,369
+traffic,fixed,4,4,0,20.184,0.283,42.703,2,0,fixed_raise_60mm,0,0,331
+traffic,wait,4,4,0,21.834,3.133,15.729,2,0,direct,0,0,406
