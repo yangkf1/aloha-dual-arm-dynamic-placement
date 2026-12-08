@@ -1,0 +1,142 @@
+{
+  "mode": "nominal",
+  "sample": {
+    "base_seed": 5058,
+    "trial": 3,
+    "pick_x_m": 0.001495947500858321,
+    "pick_y_m": -0.09911899316606554,
+    "pick_yaw_deg": -6.3577009090723795,
+    "payload_x_m": 0.011216813906380942,
+    "occlusion_onset_s": 1.1784112986889022,
+    "occlusion_duration_s": 0.5173476720362884,
+    "push_onset_s": 0.9306883221713503,
+    "push_duration_s": 0.16000907083156593,
+    "push_force_n": 36.29525414459091,
+    "push_direction_y": 1,
+    "frame_age_at_nominal_gate_s": 0.43333333333333335,
+    "stale_at_nominal_gate": true
+  },
+  "phase": "Verify final position",
+  "stop_reason": null,
+  "events": [
+    {
+      "event": "orientation_verified",
+      "time_s": 12.8,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "task_complete",
+      "time_s": 17.7,
+      "phase": "Verify final position"
+    }
+  ],
+  "hold_pinching_ok": true,
+  "max_target_change_during_hold_rad": 0.0,
+  "calibrated_intrinsics_px": [
+    [
+      634.0862426757812,
+      0.0,
+      639.5
+    ],
+    [
+      0.0,
+      649.3457965119759,
+      359.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "image_metrics": {
+    "table": {
+      "tote": {
+        "frames": 167,
+        "valid": 167,
+        "median_xy_error_mm": 0.1410201499041463,
+        "p95_xy_error_mm": 0.14102017430359254,
+        "median_position_error_mm": 0.15372781976900154,
+        "p95_position_error_mm": 0.1537347839345475,
+        "median_yaw_error_deg": 0.07607919003377826,
+        "p95_yaw_error_deg": 0.0760794025297153,
+        "median_reprojection_px": 0.6839286022442067,
+        "p95_reprojection_px": 0.6839286022442067
+      },
+      "rack": {
+        "frames": 167,
+        "valid": 167,
+        "median_xy_error_mm": 0.10371940952833811,
+        "p95_xy_error_mm": 0.10371940952833811,
+        "median_position_error_mm": 0.10371940952833811,
+        "p95_position_error_mm": 0.10371940952833811,
+        "median_yaw_error_deg": 0.07596395462907246,
+        "p95_yaw_error_deg": 0.07596395462907246,
+        "median_reprojection_px": 0.8903897756175354,
+        "p95_reprojection_px": 0.8903897756175354
+      }
+    },
+    "airborne": {
+      "tote": {
+        "frames": 199,
+        "valid": 199,
+        "median_xy_error_mm": 3.5001159058827227,
+        "p95_xy_error_mm": 6.999091446632,
+        "median_position_error_mm": 6.64917203800719,
+        "p95_position_error_mm": 11.380542424698998,
+        "median_yaw_error_deg": 0.2124585877460339,
+        "p95_yaw_error_deg": 0.6838263762086355,
+        "median_reprojection_px": 0.6697956363487857,
+        "p95_reprojection_px": 0.8606327328816596
+      },
+      "rack": {
+        "frames": 199,
+        "valid": 172,
+        "median_xy_error_mm": 1.3530196228244638,
+        "p95_xy_error_mm": 3.6257902933085853,
+        "median_position_error_mm": 1.3530196228244638,
+        "p95_position_error_mm": 3.6257902933085853,
+        "median_yaw_error_deg": 0.5107020210584867,
+        "p95_yaw_error_deg": 1.4054481952074898,
+        "median_reprojection_px": 0.8903897756175354,
+        "p95_reprojection_px": 0.9149662450759984
+      }
+    },
+    "seated": {
+      "tote": {
+        "frames": 81,
+        "valid": 81,
+        "median_xy_error_mm": 0.08958446785686328,
+        "p95_xy_error_mm": 0.08958902223355202,
+        "median_position_error_mm": 0.140128283414617,
+        "p95_position_error_mm": 0.14212643726720994,
+        "median_yaw_error_deg": 0.030952949994047598,
+        "p95_yaw_error_deg": 0.030953073394505797,
+        "median_reprojection_px": 0.7751706370273311,
+        "p95_reprojection_px": 0.7758425118139382
+      },
+      "rack": {
+        "frames": 81,
+        "valid": 81,
+        "median_xy_error_mm": 1.0931582165023925,
+        "p95_xy_error_mm": 1.161214597302416,
+        "median_position_error_mm": 1.0931582165023925,
+        "p95_position_error_mm": 1.161214597302416,
+        "median_yaw_error_deg": 0.44758146159710677,
+        "p95_yaw_error_deg": 0.47956510241865014,
+        "median_reprojection_px": 0.6234933961623502,
+        "p95_reprojection_px": 0.6280661438566576
+      }
+    }
+  },
+  "seated_against_truth": true,
+  "final_xy_error_mm": 3.8280639758359434,
+  "final_yaw_error_deg": 0.013069240573133103,
+  "final_tilt_deg": 0.001535919331653036,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.07596399245912
+}

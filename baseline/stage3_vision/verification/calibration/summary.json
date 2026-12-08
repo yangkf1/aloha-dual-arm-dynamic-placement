@@ -1,0 +1,95 @@
+{
+  "unchanged_mass_inertia": true,
+  "visual_markers_excluded_from_collision": true,
+  "empty_image_has_no_pose": true,
+  "fixtures": {
+    "table": {
+      "tote": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 0.25081918977583756,
+        "p95_position_error_mm": 0.25081918977583756,
+        "p95_yaw_error_deg": 0.1849732406606113
+      },
+      "rack": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 0.10371940952833811,
+        "p95_position_error_mm": 0.10371940952833811,
+        "p95_yaw_error_deg": 0.07596395462907246
+      }
+    },
+    "lifted": {
+      "tote": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "upright"
+        ],
+        "p95_xy_error_mm": 1.8815509018744088,
+        "p95_position_error_mm": 7.772386280450162,
+        "p95_yaw_error_deg": 0.1372687656930178
+      },
+      "rack": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 0.10371940952833811,
+        "p95_position_error_mm": 0.10371940952833811,
+        "p95_yaw_error_deg": 0.07596395462907246
+      }
+    },
+    "seated": {
+      "tote": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 0.2553172155385148,
+        "p95_position_error_mm": 0.2553172155385148,
+        "p95_yaw_error_deg": 0.224947741385845
+      },
+      "rack": {
+        "samples": 10,
+        "valid": 10,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 2.7605430447455857,
+        "p95_position_error_mm": 2.7605430447455857,
+        "p95_yaw_error_deg": 0.7461527978365868
+      }
+    },
+    "tilted": {
+      "tote": {
+        "samples": 3,
+        "valid": 3,
+        "methods": [
+          "pnp"
+        ],
+        "p95_xy_error_mm": 15.816604751707798,
+        "p95_position_error_mm": 21.238372602742608,
+        "p95_yaw_error_deg": 0.9623025240961458
+      },
+      "rack": {
+        "samples": 3,
+        "valid": 3,
+        "methods": [
+          "level"
+        ],
+        "p95_xy_error_mm": 3.6257902933085853,
+        "p95_position_error_mm": 3.6257902933085853,
+        "p95_yaw_error_deg": 1.4054481952074898
+      }
+    }
+  }
+}

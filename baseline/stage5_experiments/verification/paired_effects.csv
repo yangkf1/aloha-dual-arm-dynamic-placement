@@ -1,0 +1,11 @@
+condition,first,second,matched_trials,both_pass,first_only,second_only,both_fail,difference_percentage_points,first_only_trials,second_only_trials,median_xy_difference_on_joint_success_mm,median_sim_time_difference_on_joint_success_s
+nominal,full,no_trim,10,10,0,0,0,0.0,,,-0.0003637122046327157,0.0
+nominal,full,no_vision_recovery,10,10,0,0,0,0.0,,,0.0,0.0
+dropout,full,no_trim,10,10,0,0,0,0.0,,,-0.00015092186428389276,0.0
+dropout,full,no_vision_recovery,10,0,10,0,0,100.0,1 2 3 4 5 6 7 8 9 10,,,
+push,full,no_trim,10,2,2,4,2,-20.0,1 3,2 4 5 7,-1.792485749276604,0.0
+push,full,no_vision_recovery,10,4,0,0,6,0.0,,,0.0,0.0
+combined,full,no_trim,10,4,3,1,2,20.0,1 3 6,4,-2.962895662922942,0.01699999999999946
+combined,full,no_vision_recovery,10,0,7,0,3,70.0,1 2 3 5 6 7 9,,,
+push,fixed_preload,baseline,10,3,5,0,2,50.0,2 4 5 6 8,,-0.39188655761502833,0.10000000000000142
+push,full,fixed_preload,10,2,2,6,0,-40.0,1 3,2 4 5 6 7 10,-2.2087437860217056,0.3000000000000025

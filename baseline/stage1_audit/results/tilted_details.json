@@ -1,0 +1,123 @@
+{
+  "trial": {
+    "force_n": 35,
+    "world_y_direction": 1,
+    "pose_seed": 5060,
+    "case": "tilted",
+    "initial_x_m": -0.004010912642281369,
+    "initial_y_m": -0.11467652842901334,
+    "initial_yaw_deg": 5.354622559956296,
+    "success": false,
+    "phase": "final_check",
+    "sim_seconds": 18.264,
+    "pulse_observed_s": 9.86,
+    "first_carry_pinch_loss_s": 9.92,
+    "first_carry_both_unpinched_s": 10.12,
+    "first_carry_tote_origin_below_table_s": null,
+    "final_tote_z_m": 0.06484135816502036,
+    "final_tilt_deg": 17.511885271518366,
+    "final_shelf_contact": true,
+    "final_position_error_mm": 7.09500026032207,
+    "final_yaw_error_deg": 0.08172257505592467
+  },
+  "original_result": {
+    "success": false,
+    "phase": "final_check",
+    "sim_seconds": 18.264,
+    "position_error_mm": 7.1,
+    "yaw_error_deg": 0.08
+  },
+  "reached_final_check": true,
+  "original_final_checks": {
+    "position_under_25_mm": true,
+    "yaw_under_8_deg": true,
+    "upright_up_z_above_0_98": false,
+    "original_velocity_norm_under_0_04": true,
+    "shelf_contact": true,
+    "not_both_arms_pinching": true,
+    "no_simulator_warnings": true
+  },
+  "last_state": {
+    "tote_position_m": [
+      0.004096245037928749,
+      0.21579308253723475,
+      0.06484135816502036
+    ],
+    "tote_yaw_deg": -32.532368418068074,
+    "force_world_y_n": 0.0,
+    "tote_up_z": 0.9536545526842148,
+    "tote_tilt_deg": 17.511885271518366,
+    "left_pinching": false,
+    "right_pinching": false,
+    "rack_position_error_mm": 7.09500026032207,
+    "rack_yaw_error_deg": 0.08172257505592467,
+    "shelf_contact": true,
+    "shelf_contact_normal_n": 12.771162454701813,
+    "left_handle_pad_contact": false,
+    "right_handle_pad_contact": false,
+    "linear_speed_m_s": 0.000997460412745525,
+    "angular_speed_rad_s": 0.00925641492438553,
+    "gripper_target_m": 0.03,
+    "original_velocity_norm": 0.009310002391373572,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rack_contacts": [
+      {
+        "geoms": [
+          {
+            "id": 95,
+            "name": "shelf",
+            "local_position_m": [
+              0.0,
+              0.0,
+              0.015
+            ]
+          },
+          {
+            "id": 99,
+            "name": "tote_floor",
+            "local_position_m": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "distance_mm": -0.7394252841079572,
+        "normal_n": 9.525820977524784
+      },
+      {
+        "geoms": [
+          {
+            "id": 95,
+            "name": "shelf",
+            "local_position_m": [
+              0.0,
+              0.0,
+              0.015
+            ]
+          },
+          {
+            "id": 99,
+            "name": "tote_floor",
+            "local_position_m": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "distance_mm": -0.39474175373119674,
+        "normal_n": 3.245341477177028
+      }
+    ]
+  },
+  "table_top_z_m": -0.000899999999999998
+}

@@ -1,0 +1,88 @@
+{
+  "audited_videos": 127,
+  "successful_placements": 98,
+  "planning_attempts": 8729,
+  "minimum_cost_selections": 6705,
+  "videos_with_active_obstacles": 63,
+  "videos_with_moving_tray": 40,
+  "videos_with_three_obstacles": 9,
+  "videos_with_recorded_obstacle_contact": 2,
+  "stage_results": {
+    "01_original_baseline": {
+      "videos": 6,
+      "successful_placements": 6
+    },
+    "02_fixture_and_physics": {
+      "videos": 4,
+      "successful_placements": 2
+    },
+    "03_camera_localization": {
+      "videos": 3,
+      "successful_placements": 2
+    },
+    "04_grasp_and_recovery": {
+      "videos": 6,
+      "successful_placements": 6
+    },
+    "05_ablation_experiments": {
+      "videos": 16,
+      "successful_placements": 14
+    },
+    "06_feedback_docking": {
+      "videos": 8,
+      "successful_placements": 8
+    },
+    "07_movable_tray": {
+      "videos": 10,
+      "successful_placements": 6
+    },
+    "08_random_cart_tracking": {
+      "videos": 4,
+      "successful_placements": 4
+    },
+    "09_single_cart_avoidance": {
+      "videos": 11,
+      "successful_placements": 8
+    },
+    "10_two_cart_planning": {
+      "videos": 5,
+      "successful_placements": 4
+    },
+    "11_full_system_validation": {
+      "videos": 13,
+      "successful_placements": 9
+    },
+    "12_optimized_system": {
+      "videos": 10,
+      "successful_placements": 7
+    },
+    "13_markerless_continuous_motion": {
+      "videos": 15,
+      "successful_placements": 12
+    },
+    "14_fast_target_multi_obstacle": {
+      "videos": 4,
+      "successful_placements": 3
+    },
+    "15_continuous_lateral_three_views": {
+      "videos": 3,
+      "successful_placements": 1
+    },
+    "16_expanded_obstacle_motion": {
+      "videos": 3,
+      "successful_placements": 2
+    },
+    "17_unseen_motion_validation": {
+      "videos": 6,
+      "successful_placements": 4
+    }
+  },
+  "nonpass_reasons": {
+    "Move to pregrasp did not reach its feedback target": 2,
+    "visual observation unavailable": 7,
+    "independent placement check failed": 6,
+    "placement was not verified within the execution budget": 12,
+    "vision and jaw encoders did not confirm a retained lift": 1,
+    "obstacle contact": 1
+  }
+}

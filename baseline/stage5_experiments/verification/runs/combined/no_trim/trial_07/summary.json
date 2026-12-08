@@ -1,0 +1,160 @@
+{
+  "condition": "combined",
+  "controller": "no_trim",
+  "setup": {
+    "base_seed": 15058,
+    "trial": 7,
+    "pick_x_m": 0.007644903665430573,
+    "pick_y_m": -0.11077316844654503,
+    "pick_yaw_deg": -2.1304998882373063,
+    "payload_x_m": -0.01222986901574099,
+    "occlusion_onset_s": 0.9817524688231783,
+    "occlusion_duration_s": 0.2640016476969391,
+    "push_onset_s": 1.4070749334743737,
+    "push_duration_s": 0.18472955867175442,
+    "push_force_n": 33.09778860374954,
+    "push_direction_y": -1,
+    "frame_age_at_nominal_gate_s": 0.0,
+    "stale_at_nominal_gate": false
+  },
+  "settings": {
+    "transport": "adaptive",
+    "trim": false,
+    "vision_recovery": true
+  },
+  "scheduled_push": true,
+  "scheduled_dropout": true,
+  "push_reached": true,
+  "dropout_reached": true,
+  "applied_pulse_n": -33.09778860374954,
+  "task_completed": true,
+  "exit_phase": "Verify stable seat",
+  "stop_reason": null,
+  "sim_time_s": 18.534,
+  "recovery_pause_s": 0.356,
+  "vision_hold_s": 0.212,
+  "max_translation_trim_mm": 0.0,
+  "left_right_retreat_m": [
+    0.035670290342033395,
+    0.047334514266813094
+  ],
+  "events": [
+    {
+      "event": "push_begin",
+      "time_s": 9.508,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "grip_boost_from_contact_or_visual_residual",
+      "time_s": 9.54,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "pause_transport_for_contact_recovery",
+      "time_s": 9.568,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "push_end",
+      "time_s": 9.692,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "resume_after_stable_pinch",
+      "time_s": 9.924,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "carry_completed_after_feedback",
+      "time_s": 11.658,
+      "phase": "Carry above rack"
+    },
+    {
+      "event": "dropout_begin",
+      "time_s": 12.64,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "hold_begin",
+      "time_s": 12.756,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "dropout_end",
+      "time_s": 12.904,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "replan_from_reacquired_yaw",
+      "time_s": 12.968,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "orientation_verified",
+      "time_s": 13.47,
+      "phase": "Orient above guides"
+    },
+    {
+      "event": "dock_clearance_confirmed",
+      "time_s": 13.47,
+      "phase": "Verify dock clearance"
+    },
+    {
+      "event": "distributed_shelf_support_confirmed",
+      "time_s": 16.516,
+      "phase": "Transfer load to shelf"
+    },
+    {
+      "event": "both_jaws_independently_released",
+      "time_s": 16.922,
+      "phase": "Release both jaws"
+    },
+    {
+      "event": "independent_stable_seat_verified",
+      "time_s": 18.534,
+      "phase": "Verify stable seat"
+    }
+  ],
+  "frames": 557,
+  "mujoco": "4.1.0",
+  "numpy": "2.5.5",
+  "opencv": "4.13.0",
+  "tuning": {
+    "visual_filter_s": 0.055,
+    "translation_deadband_m": 0.004,
+    "yaw_deadband_deg": 0.8,
+    "position_gain": 0.85,
+    "yaw_gain": 0.75,
+    "maximum_translation_m": 0.014,
+    "maximum_yaw_deg": 5.0,
+    "translation_rate_m_s": 0.09,
+    "yaw_rate_deg_s": 30,
+    "preload_m": 0.0025,
+    "soft_slip_threshold_m": 0.009,
+    "soft_yaw_threshold_deg": 2.25,
+    "hold_slip_threshold_m": 0.026,
+    "pinch_interruption_s": 0.024,
+    "loss_confirm_s": 0.038,
+    "recovery_timeout_s": 0.88,
+    "resume_stable_s": 0.09,
+    "guide_half_gap_m": 0.085,
+    "shelf_pressure_minor_spread_m": 0.012,
+    "support_hold_s": 0.15,
+    "load_transfer_duration_s": 0.8,
+    "load_transfer_timeout_s": 2.6,
+    "support_reseat_timeout_s": 0.28,
+    "partial_open_m": 0.012,
+    "release_opening_m": 0.024,
+    "reference_frames": 4
+  },
+  "seated_against_truth": true,
+  "final_xy_error_mm": 10.214613450909587,
+  "final_yaw_error_deg": 0.08854695875695835,
+  "final_tilt_deg": 0.0016746308139739291,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "visual_rack_goal_deg": 20.07596399245912
+}

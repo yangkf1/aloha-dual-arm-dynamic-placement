@@ -1,0 +1,58 @@
+{
+  "protocol": "rgbd_motor_v1",
+  "stage": "13_markerless_continuous_motion",
+  "case": "moving_obstacle",
+  "source_mode": "adaptive",
+  "seed": 155058,
+  "trial": 2,
+  "scene_settings": {
+    "obstacles": 1,
+    "tray_moves": false,
+    "force": null,
+    "dropout": "",
+    "route_limit": "",
+    "trim": true,
+    "grip": "adaptive",
+    "delayed_arm": "",
+    "arm_delay_s": 0.0,
+    "motion_pattern": "moving_obstacle",
+    "freeze_target": false,
+    "yellow_start": ""
+  },
+  "sim_time_s": 17.564000000001144,
+  "success": true,
+  "failure": null,
+  "phase": "Complete",
+  "release_s": 14.844000000001627,
+  "route": "direct",
+  "contact_steps": 0,
+  "min_obstacle_clearance_mm": 31.27509235935494,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "final_xy_error_mm": 2.8368326040260397,
+  "final_yaw_error_deg": 0.3969335604390627,
+  "final_tilt_deg": 0.005654902123319643,
+  "tray_stroke_mm": 1.2479614592222366,
+  "tray_travel_after_release_mm": 2.1642402722804734e-07,
+  "box_xy_measurement_median_mm": 0.22920180406809154,
+  "tray_xy_measurement_median_mm": 0.2668728846977211,
+  "carry_holds": 0,
+  "carry_hold_s": 0,
+  "planning_deadline_misses": 0,
+  "fixture_move_events": 0,
+  "obstacle_visual_coverage": {
+    "cart": 1.0
+  },
+  "planning_p95_ms": 70.36625980399549,
+  "controller_inputs": [
+    "RGB-D",
+    "joint_position",
+    "joint_velocity",
+    "jaw_encoder",
+    "grip_motor_effort"
+  ],
+  "truth_source": "independent simulation scorer"
+}

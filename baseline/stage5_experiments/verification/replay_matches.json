@@ -1,0 +1,44 @@
+[
+  {
+    "purpose": "vision_recovery",
+    "controller": "full",
+    "source_run": "runs/combined/full/trial_01",
+    "replay": "examples/vision_recovery/full",
+    "all_logs_identical": true
+  },
+  {
+    "purpose": "vision_recovery",
+    "controller": "no_vision_recovery",
+    "source_run": "runs/combined/no_vision_recovery/trial_01",
+    "replay": "examples/vision_recovery/no_vision_recovery",
+    "all_logs_identical": true
+  },
+  {
+    "purpose": "shared_trim",
+    "controller": "full",
+    "source_run": "runs/push/full/trial_01",
+    "replay": "examples/shared_trim/full",
+    "all_logs_identical": true
+  },
+  {
+    "purpose": "shared_trim",
+    "controller": "no_trim",
+    "source_run": "runs/push/no_trim/trial_01",
+    "replay": "examples/shared_trim/no_trim",
+    "all_logs_identical": true
+  },
+  {
+    "purpose": "trim_limit",
+    "controller": "full",
+    "source_run": "runs/push/full/trial_02",
+    "replay": "examples/trim_limit/full",
+    "all_logs_identical": true
+  },
+  {
+    "purpose": "trim_limit",
+    "controller": "no_trim",
+    "source_run": "runs/push/no_trim/trial_02",
+    "replay": "examples/trim_limit/no_trim",
+    "all_logs_identical": true
+  }
+]

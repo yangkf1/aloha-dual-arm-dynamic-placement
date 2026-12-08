@@ -1,0 +1,8 @@
+case,controller,force_world_y_n,dropout,task_completed,exit_phase,stop_reason,recover_pause_s,max_translation_trim_mm,final_xy_error_mm,final_yaw_error_deg
+trial08_baseline,baseline,36.7734209232684,False,False,Carry above rack,carry ended without a grasped tote near the rack,,0.0,,
+trial08_clamp,clamp,36.7734209232684,False,False,Transfer load to shelf,distributed shelf support or seated attitude did not stabilize,,0.0,,
+trial08_adaptive,adaptive,36.7734209232684,False,True,Verify stable seat,,0.27,11.720297026516734,5.093127740957162,0.3501641681919459
+trial08_high_force,adaptive,46.0,False,False,Carry above rack,bilateral grasp could not be recovered,,4.7364485661192655,,
+trial03_nominal,adaptive,0.0,False,True,Verify stable seat,,,1.188438713979966,3.417719698996737,0.06224714557727091
+trial03_combined,adaptive,36.29525414459091,True,True,Verify stable seat,,0.24,11.521308399194298,4.15855846497431,0.09255999451068316
+trial05_negative_push,adaptive,-37.61116111743955,False,True,Verify stable seat,,0.39,7.251532163107758,7.311483873571967,0.5967766785090923

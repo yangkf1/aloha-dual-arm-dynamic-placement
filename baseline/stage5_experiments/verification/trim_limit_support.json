@@ -1,0 +1,25 @@
+{
+  "condition": "push",
+  "trial": 2,
+  "minimum_support_n": 2.7313245288000005,
+  "versions": {
+    "full": {
+      "task_completed": false,
+      "stop_reason": "shelf stopped carrying the load during transfer",
+      "max_shared_trim_mm": 11.314167737185782,
+      "start_support_n": 8.818207022830054,
+      "end_support_n": 2.0605089845820483,
+      "sampled_final_continuous_support_gap_s": 0.28000000000000114,
+      "observed_placement_xy_error_mm": null
+    },
+    "no_trim": {
+      "task_completed": true,
+      "stop_reason": null,
+      "max_shared_trim_mm": 0.0,
+      "start_support_n": 8.841910762679706,
+      "end_support_n": 6.1956079991444355,
+      "sampled_final_continuous_support_gap_s": 0.0,
+      "observed_placement_xy_error_mm": 8.357186764995594
+    }
+  }
+}

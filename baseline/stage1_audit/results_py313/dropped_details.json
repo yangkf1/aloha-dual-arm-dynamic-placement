@@ -1,0 +1,64 @@
+{
+  "trial": {
+    "force_n": 35,
+    "world_y_direction": -1,
+    "pose_seed": 5059,
+    "case": "dropped",
+    "initial_x_m": 0.014358563145410244,
+    "initial_y_m": -0.1099052047823131,
+    "initial_yaw_deg": 4.123145175426847,
+    "success": false,
+    "phase": "carry",
+    "sim_seconds": 11.758,
+    "pulse_observed_s": 9.86,
+    "first_carry_pinch_loss_s": 9.98,
+    "first_carry_both_unpinched_s": 10.0,
+    "first_carry_tote_origin_below_table_s": 10.2,
+    "final_tote_z_m": -0.6772544654785128,
+    "final_tilt_deg": 92.23764481923548,
+    "final_shelf_contact": false,
+    "final_position_error_mm": 3416.179281418978,
+    "final_yaw_error_deg": 61.49881409092405
+  },
+  "original_result": {
+    "success": false,
+    "phase": "carry",
+    "sim_seconds": 11.758
+  },
+  "reached_final_check": false,
+  "original_final_checks": null,
+  "last_state": {
+    "tote_position_m": [
+      -1.4750833003397077,
+      -2.87130007299763,
+      -0.6772544654785128
+    ],
+    "tote_yaw_deg": -93.94945993393618,
+    "force_world_y_n": 0.0,
+    "tote_up_z": -0.03904434251346109,
+    "tote_tilt_deg": 92.23764481923548,
+    "left_pinching": false,
+    "right_pinching": false,
+    "rack_position_error_mm": 3416.179281418978,
+    "rack_yaw_error_deg": 61.49881409092405,
+    "shelf_contact": false,
+    "shelf_contact_normal_n": 0.0,
+    "left_handle_pad_contact": false,
+    "right_handle_pad_contact": false,
+    "linear_speed_m_s": 0.10380856364030976,
+    "angular_speed_rad_s": 1.0702902983164826,
+    "gripper_target_m": 0.005,
+    "original_velocity_norm": 1.0753127640623679,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rack_contacts": []
+  },
+  "table_top_z_m": -0.000899999999999998
+}

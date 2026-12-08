@@ -1,0 +1,132 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "mujoco": "4.1.0",
+  "numpy": "2.5.5",
+  "simulation_step_s": 0.002,
+  "trace_requested_interval_s": 0.02,
+  "verified_archive_members": 56,
+  "original_cli": [
+    {
+      "command": [
+        "/tmp/project5058-python/cpython-3.13.18-linux-x86_64-gnu/bin/python3.13",
+        "-B",
+        "/root/embodied_ai/transfer_project/Carry-Lab/run_transfer.py",
+        "--trials",
+        "10",
+        "--seed",
+        "5058",
+        "--results",
+        "/root/embodied_ai/stage1_audit/results_py313/original_nominal.csv"
+      ],
+      "exit_code": 0,
+      "trials": 10,
+      "successes": 10,
+      "reference": "baseline.csv",
+      "reference_differences": [
+        {
+          "trial": 8,
+          "field": "yaw_error_deg",
+          "archive": 0.17,
+          "rerun": 0.16
+        }
+      ],
+      "mean_sim_seconds": 17.714,
+      "mean_position_error_mm": 4.779,
+      "mean_yaw_error_deg": 0.226
+    },
+    {
+      "command": [
+        "/tmp/project5058-python/cpython-3.13.18-linux-x86_64-gnu/bin/python3.13",
+        "-B",
+        "/root/embodied_ai/transfer_project/Carry-Lab/run_transfer.py",
+        "--trials",
+        "10",
+        "--seed",
+        "5058",
+        "--results",
+        "/root/embodied_ai/stage1_audit/results_py313/original_disturbed.csv",
+        "--disturbances"
+      ],
+      "exit_code": 0,
+      "trials": 10,
+      "successes": 10,
+      "reference": "disturbances.csv",
+      "reference_differences": [
+        {
+          "trial": 3,
+          "field": "position_error_mm",
+          "archive": 5.05,
+          "rerun": 5.08
+        },
+        {
+          "trial": 3,
+          "field": "yaw_error_deg",
+          "archive": 0.01,
+          "rerun": 0.02
+        },
+        {
+          "trial": 5,
+          "field": "position_error_mm",
+          "archive": 6.09,
+          "rerun": 6.1
+        },
+        {
+          "trial": 5,
+          "field": "yaw_error_deg",
+          "archive": 0.07,
+          "rerun": 0.08
+        }
+      ],
+      "mean_sim_seconds": 18.357,
+      "mean_position_error_mm": 5.837,
+      "mean_yaw_error_deg": 0.261
+    }
+  ],
+  "stress_controls": {
+    "observation_available_s": 1.2,
+    "carry_pulse_start_s": 1.3,
+    "pulse_duration_s": 0.18,
+    "seeds": [
+      5058,
+      5059,
+      5060
+    ],
+    "world_y_directions": [
+      -1,
+      1
+    ]
+  },
+  "stress_by_force_n": {
+    "14": {
+      "trials": 6,
+      "successes": 6,
+      "phase_counts": {
+        "done": 6
+      }
+    },
+    "25": {
+      "trials": 6,
+      "successes": 6,
+      "phase_counts": {
+        "done": 6
+      }
+    },
+    "35": {
+      "trials": 6,
+      "successes": 3,
+      "phase_counts": {
+        "done": 3,
+        "carry": 2,
+        "final_check": 1
+      }
+    },
+    "45": {
+      "trials": 6,
+      "successes": 0,
+      "phase_counts": {
+        "carry": 6
+      }
+    }
+  }
+}

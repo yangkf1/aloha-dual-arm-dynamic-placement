@@ -1,0 +1,13 @@
+condition,controller,phase,reason,count
+dropout,no_vision_recovery,Orient above guides,orientation stopped by stale camera pose,10
+push,full,Transfer load to shelf,shelf stopped carrying the load during transfer,6
+push,no_trim,Transfer load to shelf,shelf stopped carrying the load during transfer,3
+push,no_trim,Verify dock clearance,visual footprint did not clear both guides,1
+push,no_vision_recovery,Transfer load to shelf,shelf stopped carrying the load during transfer,6
+push,fixed_preload,Verify dock clearance,visual footprint did not clear both guides,2
+push,baseline,Transfer load to shelf,shelf stopped carrying the load during transfer,5
+push,baseline,Verify dock clearance,visual footprint did not clear both guides,2
+combined,full,Transfer load to shelf,shelf stopped carrying the load during transfer,3
+combined,no_trim,Transfer load to shelf,shelf stopped carrying the load during transfer,3
+combined,no_trim,Verify dock clearance,visual footprint did not clear both guides,2
+combined,no_vision_recovery,Orient above guides,orientation stopped by stale camera pose,10
