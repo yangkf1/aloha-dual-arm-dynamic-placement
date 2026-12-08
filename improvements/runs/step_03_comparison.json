@@ -1,0 +1,525 @@
+{
+  "reports": {
+    "baseline": "step_02_final/report.json",
+    "supervised_full": "step_03_replan_verify/report.json",
+    "supervised_pregrasp_check": "step_03_pregrasp_check/report.json"
+  },
+  "default_safety_profile": "baseline",
+  "supervised_full": [
+    {
+      "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_middle",
+      "baseline": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 539,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 8.732
+      },
+      "supervised": {
+        "success": false,
+        "failure": "visual observation unavailable",
+        "phase": "Protected stop",
+        "contact_steps": 966,
+        "sim_time_s": 14.214000000001416,
+        "measured_carry_pause_s": 0.5
+      },
+      "first_supervised_contact": {
+        "time_s": "11.39",
+        "obstacle": "cart_c",
+        "member": "tote",
+        "penetration_mm": "0.01938958215059669",
+        "phase": "Carry and avoid",
+        "motion_state": "safety-hold"
+      },
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 140,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 247,
+        "Protected stop": 59
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+      "baseline": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 56,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 13.968
+      },
+      "supervised": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 0,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 0.5359999999999996
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 114,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 279,
+        "Align and lower": 463,
+        "Protected stop": 38
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_04",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 31.981999999993153,
+        "measured_carry_pause_s": 3.5340000000000007
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.209999999996352,
+        "measured_carry_pause_s": 0.16800000000000104
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 106,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 155,
+        "Align and lower": 203,
+        "Open grippers": 18,
+        "Withdraw": 38,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "14_fast_target_multi_obstacle/fast_tray__three_obstacles__adaptive__trial_01",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.55799999999616,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.55799999999616,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 106,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 238,
+        "Align and lower": 127,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "09_single_cart_avoidance/cross__detour",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 19.328000000000166,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 19.328000000000166,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 104,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 117,
+        "Align and lower": 97,
+        "Open grippers": 18,
+        "Withdraw": 38,
+        "Complete": 38
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_01",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 23.58199999999781,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 23.58199999999781,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 105,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 118,
+        "Align and lower": 168,
+        "Open grippers": 18,
+        "Withdraw": 38,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_02",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 20.36599999999959,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 20.521999999999505,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 142,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 115,
+        "Align and lower": 83,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_03",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 27.397999999995694,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": false,
+        "failure": "obstacle contact",
+        "phase": "Complete",
+        "contact_steps": 197,
+        "sim_time_s": 27.49399999999564,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": {
+        "time_s": "0.852",
+        "obstacle": "cart_c",
+        "member": "right",
+        "penetration_mm": "0.024466988704223425",
+        "phase": "Move to pregrasp",
+        "motion_state": "safety-hold"
+      },
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 158,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 259,
+        "Align and lower": 134,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_05",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 21.121999999999172,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 21.121999999999172,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 104,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 121,
+        "Align and lower": 96,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    }
+  ],
+  "supervised_pregrasp_check": [
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_03",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 27.397999999995694,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": false,
+        "failure": "obstacle contact",
+        "phase": "Complete",
+        "contact_steps": 204,
+        "sim_time_s": 27.49399999999564,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": {
+        "time_s": "0.848",
+        "obstacle": "cart_c",
+        "member": "right",
+        "penetration_mm": "0.07272948984760746",
+        "phase": "Move to pregrasp",
+        "motion_state": "safety-hold"
+      },
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 191,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 228,
+        "Align and lower": 135,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "14_fast_target_multi_obstacle/fast_tray__three_obstacles__adaptive__trial_01",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.55799999999616,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.55799999999616,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 106,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 238,
+        "Align and lower": 127,
+        "Open grippers": 18,
+        "Withdraw": 41,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_middle",
+      "baseline": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 539,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 8.732
+      },
+      "supervised": {
+        "success": false,
+        "failure": "visual observation unavailable",
+        "phase": "Protected stop",
+        "contact_steps": 966,
+        "sim_time_s": 14.214000000001416,
+        "measured_carry_pause_s": 0.5
+      },
+      "first_supervised_contact": {
+        "time_s": "11.39",
+        "obstacle": "cart_c",
+        "member": "tote",
+        "penetration_mm": "0.019389627878608345",
+        "phase": "Carry and avoid",
+        "motion_state": "safety-hold"
+      },
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 104,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 247,
+        "Protected stop": 59
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+      "baseline": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 56,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 13.968
+      },
+      "supervised": {
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "phase": "Protected stop",
+        "contact_steps": 0,
+        "sim_time_s": 33.653999999995165,
+        "measured_carry_pause_s": 0.5359999999999996
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 104,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 281,
+        "Align and lower": 455,
+        "Protected stop": 38
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_04",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 31.981999999993153,
+        "measured_carry_pause_s": 3.5340000000000007
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 26.209999999996352,
+        "measured_carry_pause_s": 0.16800000000000104
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 106,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 155,
+        "Align and lower": 203,
+        "Open grippers": 18,
+        "Withdraw": 38,
+        "Complete": 84
+      }
+    },
+    {
+      "clip": "09_single_cart_avoidance/cross__detour",
+      "baseline": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 19.328000000000166,
+        "measured_carry_pause_s": 0.0
+      },
+      "supervised": {
+        "success": true,
+        "failure": null,
+        "phase": "Complete",
+        "contact_steps": 0,
+        "sim_time_s": 19.328000000000166,
+        "measured_carry_pause_s": 0.0
+      },
+      "first_supervised_contact": null,
+      "safety_checks_by_phase": {
+        "Observe": 10,
+        "Move to pregrasp": 104,
+        "Descend outside box": 37,
+        "Align to visual handles": 26,
+        "Confirm grasp from motors": 6,
+        "Lift": 49,
+        "Carry and avoid": 117,
+        "Align and lower": 97,
+        "Open grippers": 18,
+        "Withdraw": 38,
+        "Complete": 38
+      }
+    }
+  ]
+}

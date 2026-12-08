@@ -1,0 +1,9 @@
+time_s,phase,action,reason,margin_mm
+0.36,Move to pregrasp,safe pregrasp waypoint,hold and direct approach forecast conflict,13.359
+0.372,Move to pregrasp,pause pregrasp,measured obstacle approaches the joint trajectory,
+11.904,Carry and avoid,limited-clearance escape,predicted clearance or reachability,-62.594
+14.508,Carry and avoid,escape-right,predicted clearance or reachability,6.303
+14.976,Carry and avoid,limited-clearance escape,forecast sweep through stationary pose,-42.748
+16.86,Carry and avoid,escape-short,predicted clearance or reachability,15.29
+26.112,Align and lower,limited-clearance escape,docking trajectory failed clearance or reachability,-44.376
+27.18,Align and lower,brake,nominal brake with ongoing review,-58.64

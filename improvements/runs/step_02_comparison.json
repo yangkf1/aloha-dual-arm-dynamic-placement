@@ -1,0 +1,641 @@
+{
+  "forecast_horizon_s": 0.2,
+  "matched_trials": [
+    {
+      "clip": "14_fast_target_multi_obstacle/fast_tray__three_obstacles__adaptive__trial_01",
+      "linear": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 24.505999999997297,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 736,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.3055036962124962,
+            "forecasts": 730,
+            "forecast_p95_mm": 54.29461602890829
+          },
+          "cart": {
+            "measurements": 736,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1499619086771196,
+            "forecasts": 730,
+            "forecast_p95_mm": 8.675514030702281
+          },
+          "cart_b": {
+            "measurements": 736,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.9844364892121741,
+            "forecasts": 730,
+            "forecast_p95_mm": 7.3294700482761845
+          },
+          "cart_c": {
+            "measurements": 736,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1540877677608727,
+            "forecasts": 730,
+            "forecast_p95_mm": 11.944587543280209
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 26.55799999999616,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 795,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.28385425350299,
+            "forecasts": 789,
+            "forecast_p95_mm": 42.778252272752056
+          },
+          "cart": {
+            "measurements": 797,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1384130467706484,
+            "forecasts": 791,
+            "forecast_p95_mm": 6.432901194702314
+          },
+          "cart_b": {
+            "measurements": 797,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.9963631171097418,
+            "forecasts": 791,
+            "forecast_p95_mm": 5.433223645067702
+          },
+          "cart_c": {
+            "measurements": 797,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1902184941156315,
+            "forecasts": 791,
+            "forecast_p95_mm": 9.06637994936273
+          }
+        }
+      }
+    },
+    {
+      "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_middle",
+      "linear": {
+        "phase": "Protected stop",
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "contact_steps": 7949,
+        "sim_time_s": 33.66599999999518,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.9195287287498999,
+            "forecasts": 1004,
+            "forecast_p95_mm": 13.834219904492452
+          },
+          "cart": {
+            "measurements": 990,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.7777558577204275,
+            "forecasts": 993,
+            "forecast_p95_mm": 4.225385919223579
+          },
+          "cart_b": {
+            "measurements": 996,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0935992842063744,
+            "forecasts": 1004,
+            "forecast_p95_mm": 4.403975432079084
+          },
+          "cart_c": {
+            "measurements": 991,
+            "measurement_over_50_mm": 17,
+            "measurement_p95_mm": 1.1533902665993105,
+            "forecasts": 1003,
+            "forecast_p95_mm": 64.22802938468529
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Protected stop",
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "contact_steps": 539,
+        "sim_time_s": 33.653999999995165,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 1008,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7089231809449326,
+            "forecasts": 1002,
+            "forecast_p95_mm": 2.387539755758054
+          },
+          "cart": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0239006456715236,
+            "forecasts": 1004,
+            "forecast_p95_mm": 3.021439827575846
+          },
+          "cart_b": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.9993648504582704,
+            "forecasts": 1004,
+            "forecast_p95_mm": 3.205798923410793
+          },
+          "cart_c": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0546101326750217,
+            "forecasts": 1004,
+            "forecast_p95_mm": 7.796586794004309
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_01",
+      "linear": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 23.077999999998088,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 693,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.8747361301182571,
+            "forecasts": 687,
+            "forecast_p95_mm": 1.6293718067205685
+          },
+          "cart": {
+            "measurements": 693,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0244357305685066,
+            "forecasts": 687,
+            "forecast_p95_mm": 4.827113330653389
+          },
+          "cart_b": {
+            "measurements": 693,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0253567725046768,
+            "forecasts": 687,
+            "forecast_p95_mm": 4.335022802942921
+          },
+          "cart_c": {
+            "measurements": 693,
+            "measurement_over_50_mm": 5,
+            "measurement_p95_mm": 0.9991237888044741,
+            "forecasts": 687,
+            "forecast_p95_mm": 13.34222680630309
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 23.58199999999781,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 706,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7369699911919807,
+            "forecasts": 700,
+            "forecast_p95_mm": 1.5776746595149018
+          },
+          "cart": {
+            "measurements": 708,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.03619391200456,
+            "forecasts": 702,
+            "forecast_p95_mm": 3.677280233066669
+          },
+          "cart_b": {
+            "measurements": 708,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.9977807494626716,
+            "forecasts": 702,
+            "forecast_p95_mm": 3.1942875182010178
+          },
+          "cart_c": {
+            "measurements": 708,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0080900807695636,
+            "forecasts": 702,
+            "forecast_p95_mm": 9.24205103973959
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_02",
+      "linear": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 30.78199999999382,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 924,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.8309937169365529,
+            "forecasts": 918,
+            "forecast_p95_mm": 1.6049702638586332
+          },
+          "cart": {
+            "measurements": 924,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1138283564541442,
+            "forecasts": 918,
+            "forecast_p95_mm": 4.689707823071127
+          },
+          "cart_b": {
+            "measurements": 924,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1264863476569773,
+            "forecasts": 918,
+            "forecast_p95_mm": 4.770004870619102
+          },
+          "cart_c": {
+            "measurements": 924,
+            "measurement_over_50_mm": 13,
+            "measurement_p95_mm": 1.062928900388174,
+            "forecasts": 918,
+            "forecast_p95_mm": 115.3457971077034
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 20.36599999999959,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 609,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7937412806043121,
+            "forecasts": 603,
+            "forecast_p95_mm": 1.3587471688753303
+          },
+          "cart": {
+            "measurements": 611,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0997604981037505,
+            "forecasts": 605,
+            "forecast_p95_mm": 3.7768984552168283
+          },
+          "cart_b": {
+            "measurements": 611,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0064731045818163,
+            "forecasts": 605,
+            "forecast_p95_mm": 3.6826003590469827
+          },
+          "cart_c": {
+            "measurements": 611,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0285140392663168,
+            "forecasts": 605,
+            "forecast_p95_mm": 8.44120574618666
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_03",
+      "linear": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 27.42199999999568,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 823,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.9576536157007703,
+            "forecasts": 817,
+            "forecast_p95_mm": 3.8387768567092153
+          },
+          "cart": {
+            "measurements": 823,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1082032540038511,
+            "forecasts": 817,
+            "forecast_p95_mm": 4.617983216066367
+          },
+          "cart_b": {
+            "measurements": 823,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0067181416970987,
+            "forecasts": 817,
+            "forecast_p95_mm": 4.840188361840488
+          },
+          "cart_c": {
+            "measurements": 823,
+            "measurement_over_50_mm": 5,
+            "measurement_p95_mm": 1.078754157005111,
+            "forecasts": 817,
+            "forecast_p95_mm": 13.412556940487226
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 27.397999999995694,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 820,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7739849387408638,
+            "forecasts": 814,
+            "forecast_p95_mm": 2.736263496713542
+          },
+          "cart": {
+            "measurements": 822,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0495046022213947,
+            "forecasts": 816,
+            "forecast_p95_mm": 3.5340657745820403
+          },
+          "cart_b": {
+            "measurements": 821,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0307804630979636,
+            "forecasts": 816,
+            "forecast_p95_mm": 3.901445374790585
+          },
+          "cart_c": {
+            "measurements": 822,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.007853357092535,
+            "forecasts": 816,
+            "forecast_p95_mm": 9.754310414923962
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_04",
+      "linear": {
+        "phase": "Complete",
+        "success": false,
+        "failure": "obstacle contact",
+        "contact_steps": 93,
+        "sim_time_s": 31.693999999993313,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 951,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.837840216990564,
+            "forecasts": 945,
+            "forecast_p95_mm": 3.199468154300617
+          },
+          "cart": {
+            "measurements": 951,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0417330177706732,
+            "forecasts": 945,
+            "forecast_p95_mm": 4.118534509202362
+          },
+          "cart_b": {
+            "measurements": 951,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0004135561422496,
+            "forecasts": 945,
+            "forecast_p95_mm": 4.502108244898888
+          },
+          "cart_c": {
+            "measurements": 951,
+            "measurement_over_50_mm": 7,
+            "measurement_p95_mm": 1.0986964987808037,
+            "forecasts": 945,
+            "forecast_p95_mm": 27.302206403590084
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 31.981999999993153,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 958,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7390982364831629,
+            "forecasts": 952,
+            "forecast_p95_mm": 2.140420960138722
+          },
+          "cart": {
+            "measurements": 960,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1065974142261235,
+            "forecasts": 954,
+            "forecast_p95_mm": 3.22555561772131
+          },
+          "cart_b": {
+            "measurements": 960,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0569740275873247,
+            "forecasts": 954,
+            "forecast_p95_mm": 3.456113419735151
+          },
+          "cart_c": {
+            "measurements": 960,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0347397722202614,
+            "forecasts": 954,
+            "forecast_p95_mm": 9.142808837172492
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_05",
+      "linear": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 21.193999999999132,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 636,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.718278565493759,
+            "forecasts": 630,
+            "forecast_p95_mm": 1.8921445653972384
+          },
+          "cart": {
+            "measurements": 636,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0669810243604247,
+            "forecasts": 630,
+            "forecast_p95_mm": 4.3237199628635725
+          },
+          "cart_b": {
+            "measurements": 636,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.025724728977129,
+            "forecasts": 630,
+            "forecast_p95_mm": 4.673008702259143
+          },
+          "cart_c": {
+            "measurements": 636,
+            "measurement_over_50_mm": 1,
+            "measurement_p95_mm": 1.0169588677834716,
+            "forecasts": 630,
+            "forecast_p95_mm": 12.287203323625741
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Complete",
+        "success": true,
+        "failure": null,
+        "contact_steps": 0,
+        "sim_time_s": 21.121999999999172,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 632,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.6896372969127336,
+            "forecasts": 626,
+            "forecast_p95_mm": 1.065296298271584
+          },
+          "cart": {
+            "measurements": 634,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.051984882367745,
+            "forecasts": 628,
+            "forecast_p95_mm": 3.054065195632045
+          },
+          "cart_b": {
+            "measurements": 634,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1070461537629244,
+            "forecasts": 628,
+            "forecast_p95_mm": 3.48410439306996
+          },
+          "cart_c": {
+            "measurements": 634,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.04442619111351,
+            "forecasts": 628,
+            "forecast_p95_mm": 8.934670655992043
+          }
+        }
+      }
+    },
+    {
+      "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+      "linear": {
+        "phase": "Protected stop",
+        "success": false,
+        "failure": "visual observation unavailable",
+        "contact_steps": 4773,
+        "sim_time_s": 23.503999999997852,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 706,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.8953860139610937,
+            "forecasts": 700,
+            "forecast_p95_mm": 1.627015502668984
+          },
+          "cart": {
+            "measurements": 706,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1350114815749222,
+            "forecasts": 700,
+            "forecast_p95_mm": 4.7391791709515445
+          },
+          "cart_b": {
+            "measurements": 689,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.2408020390289336,
+            "forecasts": 690,
+            "forecast_p95_mm": 4.7634626038278505
+          },
+          "cart_c": {
+            "measurements": 706,
+            "measurement_over_50_mm": 33,
+            "measurement_p95_mm": 3.0059095105405964,
+            "forecasts": 700,
+            "forecast_p95_mm": 285.92858956680317
+          }
+        }
+      },
+      "kalman": {
+        "phase": "Protected stop",
+        "success": false,
+        "failure": "placement was not verified within the execution budget",
+        "contact_steps": 56,
+        "sim_time_s": 33.653999999995165,
+        "tracking_metrics": {
+          "rack": {
+            "measurements": 1008,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 0.7010661307194431,
+            "forecasts": 1002,
+            "forecast_p95_mm": 1.1444517717519
+          },
+          "cart": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0164546045762626,
+            "forecasts": 1004,
+            "forecast_p95_mm": 3.4999558477450106
+          },
+          "cart_b": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.0515023661948706,
+            "forecasts": 1004,
+            "forecast_p95_mm": 3.2694097177811283
+          },
+          "cart_c": {
+            "measurements": 1010,
+            "measurement_over_50_mm": 0,
+            "measurement_p95_mm": 1.1248861698669537,
+            "forecasts": 1004,
+            "forecast_p95_mm": 9.61917219859966
+          }
+        }
+      }
+    }
+  ],
+  "stage17": {
+    "linear": {
+      "successful_placements": 4,
+      "trials_with_contact": 2,
+      "yellow_observations": 4733,
+      "yellow_observations_over_50_mm": 64,
+      "median_of_trial_yellow_forecast_p95_mm": 20.357381672038656
+    },
+    "kalman": {
+      "successful_placements": 5,
+      "trials_with_contact": 1,
+      "yellow_observations": 4745,
+      "yellow_observations_over_50_mm": 0,
+      "median_of_trial_yellow_forecast_p95_mm": 9.19242993845604
+    }
+  },
+  "reports": {
+    "linear": "step_02_linear/report.json",
+    "kalman": "step_02_final/report.json"
+  }
+}

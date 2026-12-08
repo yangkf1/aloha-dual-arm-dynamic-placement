@@ -1,0 +1,276 @@
+{
+  "holdout_failures": [
+    {
+      "mode": "rolling",
+      "clip": "17_unseen_motion_validation/formal__trial_09",
+      "success": false,
+      "failure": "placement was not verified within the execution budget",
+      "contact_steps": 0,
+      "first_contact_context": null,
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.10399999999977",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.411999999999626",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.323999999999526",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.539999999999502",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.291999999999438",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "32.303999999993515",
+          "phase": "Protected stop"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "10.5",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-95.248"
+        },
+        {
+          "time_s": "10.74",
+          "phase": "Carry and avoid",
+          "action": "limited-clearance escape",
+          "reason": "continued risk during hold",
+          "margin_mm": "-17.843"
+        },
+        {
+          "time_s": "12.696",
+          "phase": "Carry and avoid",
+          "action": "escape-back",
+          "reason": "predicted clearance or reachability",
+          "margin_mm": "6.614"
+        },
+        {
+          "time_s": "14.748",
+          "phase": "Carry and avoid",
+          "action": "retreat-up",
+          "reason": "predicted clearance or reachability",
+          "margin_mm": "6.154"
+        }
+      ],
+      "deadline_misses": 8,
+      "align_to_release_s": null
+    },
+    {
+      "mode": "docking",
+      "clip": "17_unseen_motion_validation/formal__trial_11",
+      "success": false,
+      "failure": "obstacle contact",
+      "contact_steps": 23,
+      "first_contact_context": {
+        "time_s": "0.97",
+        "obstacle": "cart_c",
+        "member": "right",
+        "penetration_mm": "0.0073940416465967385",
+        "phase": "Observe",
+        "frame_route": "none",
+        "last_safety_events": [
+          {
+            "time_s": "0.78",
+            "phase": "Observe",
+            "action": "defer pregrasp",
+            "reason": "predicted conflict before first safe waypoint",
+            "margin_mm": ""
+          },
+          {
+            "time_s": "0.864",
+            "phase": "Observe",
+            "action": "defer pregrasp",
+            "reason": "predicted conflict before first safe waypoint",
+            "margin_mm": ""
+          },
+          {
+            "time_s": "0.948",
+            "phase": "Observe",
+            "action": "defer pregrasp",
+            "reason": "predicted conflict before first safe waypoint",
+            "margin_mm": ""
+          }
+        ]
+      },
+      "gate_history": [
+        {
+          "time_s": "1.2000000000000008",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.955999999999676",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "6.263999999999532",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "7.175999999999432",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "7.391999999999408",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "9.143999999999723",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "13.200000000001078",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "19.488000000000078",
+          "phase": "Open grippers"
+        },
+        {
+          "time_s": "20.111999999999732",
+          "phase": "Withdraw"
+        },
+        {
+          "time_s": "21.599999999998907",
+          "phase": "Complete"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "0.948",
+          "phase": "Observe",
+          "action": "defer pregrasp",
+          "reason": "predicted conflict before first safe waypoint",
+          "margin_mm": ""
+        },
+        {
+          "time_s": "1.032",
+          "phase": "Observe",
+          "action": "defer pregrasp",
+          "reason": "predicted conflict before first safe waypoint",
+          "margin_mm": ""
+        },
+        {
+          "time_s": "1.116",
+          "phase": "Observe",
+          "action": "defer pregrasp",
+          "reason": "predicted conflict before first safe waypoint",
+          "margin_mm": ""
+        },
+        {
+          "time_s": "15.732",
+          "phase": "Align and lower",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-33.325"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": 6.911999999998654
+    }
+  ],
+  "load_failures": [],
+  "matching_obstacle_frames": {
+    "holdout": 8766,
+    "load": 2444
+  },
+  "docking_tray_travel_while_opening_minmax_mm": [
+    1.888251320700173,
+    10.216850718011743
+  ],
+  "successful_paired_comparisons": [
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_01",
+      "rolling_xy_mm": 2.468827332818125,
+      "docking_xy_mm": 7.55603167497886,
+      "rolling_release_s": 16.23600000000188,
+      "docking_release_s": 16.116000000001947
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_02",
+      "docking_xy_mm": 9.561449407653216,
+      "rolling_xy_mm": 9.791287726581148,
+      "docking_release_s": 30.67199999999388,
+      "rolling_release_s": 23.771999999997703
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_03",
+      "rolling_xy_mm": 2.83544537252014,
+      "docking_xy_mm": 2.3668691171648164,
+      "rolling_release_s": 21.46799999999898,
+      "docking_release_s": 21.671999999998867
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_04",
+      "docking_xy_mm": 2.4127171749966547,
+      "rolling_xy_mm": 3.1582935856626433,
+      "docking_release_s": 14.880000000001639,
+      "rolling_release_s": 15.072000000001703
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_05",
+      "rolling_xy_mm": 2.817289794397499,
+      "docking_xy_mm": 3.5493511711060184,
+      "rolling_release_s": 18.70800000000051,
+      "docking_release_s": 16.572000000001694
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_06",
+      "docking_xy_mm": 7.149660239986245,
+      "rolling_xy_mm": 4.871882706383588,
+      "docking_release_s": 25.283999999996865,
+      "rolling_release_s": 27.611999999995575
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_07",
+      "rolling_xy_mm": 5.0772767254587965,
+      "docking_xy_mm": 9.822044807621554,
+      "rolling_release_s": 20.339999999999606,
+      "docking_release_s": 25.211999999996905
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_08",
+      "docking_xy_mm": 3.073946836512134,
+      "rolling_xy_mm": 5.06667085667779,
+      "docking_release_s": 26.37599999999626,
+      "rolling_release_s": 16.23600000000188
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_10",
+      "docking_xy_mm": 2.4754525875990687,
+      "rolling_xy_mm": 2.9388246008900603,
+      "docking_release_s": 24.179999999997477,
+      "rolling_release_s": 21.46799999999898
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_12",
+      "docking_xy_mm": 4.657196592270781,
+      "rolling_xy_mm": 9.440019935743681,
+      "docking_release_s": 23.50799999999785,
+      "rolling_release_s": 23.711999999997737
+    }
+  ],
+  "matched_median_xy_mm": {
+    "rolling": 4.015088146023116,
+    "docking": 4.103273881688399
+  },
+  "matched_median_release_time_s": {
+    "rolling": 20.903999999999293,
+    "docking": 23.843999999997664
+  },
+  "analysis_utc": "2026-12-08T19:30:42.960488+00:00"
+}

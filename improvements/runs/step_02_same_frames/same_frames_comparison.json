@@ -1,0 +1,18 @@
+{
+  "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+  "frames": 1010,
+  "forecast_horizon_s": 0.2,
+  "linear": {
+    "measurements": 1010,
+    "measurement_over_50_mm": 1,
+    "forecasts": 1004,
+    "forecast_p95_mm": 12.920532011539045
+  },
+  "kalman": {
+    "measurements": 1010,
+    "measurement_over_50_mm": 0,
+    "measurement_p95_mm": 1.0444247254913215,
+    "forecasts": 1004,
+    "forecast_p95_mm": 9.691646256483342
+  }
+}

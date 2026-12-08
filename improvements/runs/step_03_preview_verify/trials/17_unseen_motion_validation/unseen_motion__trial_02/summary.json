@@ -1,0 +1,128 @@
+{
+  "protocol": "rgbd_motor_v2",
+  "clip": "17_unseen_motion_validation/unseen_motion__trial_02",
+  "stage": "17_unseen_motion_validation",
+  "case": "unseen_motion",
+  "source_mode": "adaptive",
+  "seed": 729177,
+  "trial": 2,
+  "initial_state_sha256": "5181d997316113340dfe31a90f02f5680ebb12dc1c83fde8852e5c3b83be0f0c",
+  "scene_settings": {
+    "obstacles": 3,
+    "tray_moves": true,
+    "force": null,
+    "dropout": "",
+    "route_limit": "",
+    "trim": true,
+    "grip": "adaptive",
+    "delayed_arm": "",
+    "arm_delay_s": 0.0,
+    "motion_pattern": "unseen_motion",
+    "freeze_target": false,
+    "yellow_start": "middle"
+  },
+  "controller_settings": {
+    "trim": true,
+    "grip": "adaptive",
+    "freeze_target": false,
+    "recover_vision": true,
+    "detour": true,
+    "fixed_approach": false,
+    "elevated_carry": false,
+    "low_clearance": false,
+    "flight_guard": true,
+    "use_obstacles": true
+  },
+  "controller_inputs": [
+    "RGB-D",
+    "joint_position",
+    "joint_velocity",
+    "jaw_encoder",
+    "grip_motor_effort"
+  ],
+  "sim_time_s": 34.49399999999619,
+  "phase": "Protected stop",
+  "release_s": null,
+  "success": false,
+  "failure": "placement was not verified within the execution budget",
+  "contact_steps": 2340,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "final_xy_error_mm": 97.02559626113037,
+  "final_z_error_mm": 54.48813600378099,
+  "final_yaw_error_deg": 4.716474320199328,
+  "obstacles_detected": 3,
+  "obstacles_used": 3,
+  "detour_candidates": 776,
+  "dropout_frames": 0,
+  "dropout_first_s": null,
+  "dropout_last_s": null,
+  "box_seen_during_fault_frames": 0,
+  "planning_deadline_misses": 0,
+  "tracking_profile": "kalman",
+  "forecast_horizon_s": 0.2,
+  "safety_profile": "supervised",
+  "safety_checks_by_phase": {
+    "Observe": 10,
+    "Move to pregrasp": 172,
+    "Descend outside box": 37,
+    "Align to visual handles": 26,
+    "Confirm grasp from motors": 6,
+    "Lift": 49,
+    "Carry and avoid": 667,
+    "Align and lower": 341,
+    "Protected stop": 38
+  },
+  "safety_interventions": 63,
+  "tracking_metrics": {
+    "rack": {
+      "measurements": 1033,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.8263315598722443,
+      "forecasts": 1027,
+      "forecast_p95_mm": 1.3391084107522047
+    },
+    "cart": {
+      "measurements": 1035,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.0950819562937106,
+      "forecasts": 1029,
+      "forecast_p95_mm": 3.4698568694399916
+    },
+    "cart_b": {
+      "measurements": 1035,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.9863142414478638,
+      "forecasts": 1029,
+      "forecast_p95_mm": 3.7103593487501985
+    },
+    "cart_c": {
+      "measurements": 1035,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.0182397840208854,
+      "forecasts": 1029,
+      "forecast_p95_mm": 9.523864030648559
+    }
+  },
+  "tracking_rejected_candidates": {
+    "tray": 0,
+    "purple": 5,
+    "red": 0,
+    "yellow": 17
+  },
+  "yellow_start": "middle",
+  "initial_tool_z_m": 0.32524416795441313,
+  "yellow_initial_z_mm": 200.12208397720656,
+  "yellow_max_z_mm": 375.24407134436797,
+  "yellow_vertical_travel_mm": 350.2439375028359,
+  "planning_attempts": 176,
+  "ranked_decisions_audited": 125,
+  "measured_carry_pauses": 1,
+  "measured_carry_pause_s": 0.40000000000000036,
+  "cart_final_window_travel_mm": 48.67471592251743,
+  "tray_final_window_travel_mm": 3.009362348513317,
+  "tray_peak_lateral_speed_mm_s": 31.337580465647694
+}

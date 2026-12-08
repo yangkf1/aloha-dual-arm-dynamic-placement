@@ -1,0 +1,30 @@
+{
+  "clip": {
+    "stage": "17_unseen_motion_validation",
+    "name": "unseen_motion__trial_04",
+    "kind": "markerless",
+    "scene": "unseen_motion",
+    "mode": "adaptive",
+    "seed": 913387,
+    "trial": 4,
+    "source": "",
+    "yellow_start": "middle"
+  },
+  "reference": "fixed",
+  "accepted_for_release": true,
+  "video": "cases/17_unseen_motion_validation/unseen_motion__trial_04/placement.mp4",
+  "video_sha256": "7db149132331f8bb93aa439d9336a8b609ee1beb8180f17a584f5b399fc3ca1d",
+  "evidence_directory": "cases/17_unseen_motion_validation/unseen_motion__trial_04",
+  "frame_count": 772,
+  "fps": 30,
+  "decoded_duration_s": 25.73,
+  "initial_state_sha256": "63025ff26794d3b36bf8572b423101b95d388fbe7eb53c39121fdd494bbe9fb3",
+  "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+  "contact_steps": 0,
+  "final_xy_error_mm": 5.661418244863552,
+  "final_z_error_mm": 0.11892317086095727,
+  "final_yaw_error_deg": 2.0368697098278346,
+  "release_s": 21.239999999999107,
+  "tray_travel_while_opening_mm": 3.1570051511168082,
+  "failure": null
+}

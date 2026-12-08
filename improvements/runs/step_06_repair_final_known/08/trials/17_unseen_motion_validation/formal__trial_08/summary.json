@@ -1,0 +1,133 @@
+{
+  "protocol": "rgbd_motor_v2",
+  "clip": "17_unseen_motion_validation/formal__trial_08",
+  "stage": "17_unseen_motion_validation",
+  "case": "unseen_motion",
+  "source_mode": "adaptive",
+  "seed": 286296456,
+  "trial": 8,
+  "initial_state_sha256": "dab32b09c0fd20c1cb445b193f3958ccf255837b399d0f412cd15e2c9d040ea9",
+  "scene_settings": {
+    "obstacles": 3,
+    "tray_moves": true,
+    "force": null,
+    "dropout": "",
+    "route_limit": "",
+    "trim": true,
+    "grip": "adaptive",
+    "delayed_arm": "",
+    "arm_delay_s": 0.0,
+    "motion_pattern": "unseen_motion",
+    "freeze_target": false,
+    "yellow_start": "middle"
+  },
+  "controller_settings": {
+    "trim": true,
+    "grip": "adaptive",
+    "freeze_target": false,
+    "recover_vision": true,
+    "detour": true,
+    "fixed_approach": false,
+    "elevated_carry": false,
+    "low_clearance": false,
+    "flight_guard": true,
+    "use_obstacles": true
+  },
+  "controller_inputs": [
+    "RGB-D",
+    "joint_position",
+    "joint_velocity",
+    "jaw_encoder",
+    "grip_motor_effort"
+  ],
+  "sim_time_s": 25.555999999996715,
+  "phase": "Protected stop",
+  "release_s": 20.699999999999406,
+  "success": false,
+  "failure": "placement could not be confirmed after withdrawal",
+  "contact_steps": 0,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "final_xy_error_mm": 8.193980875478402,
+  "final_z_error_mm": 6.457880937276804,
+  "final_yaw_error_deg": 7.459396912390999,
+  "obstacles_detected": 3,
+  "obstacles_used": 3,
+  "detour_candidates": 307,
+  "dropout_frames": 0,
+  "dropout_first_s": null,
+  "dropout_last_s": null,
+  "box_seen_during_fault_frames": 0,
+  "planning_deadline_misses": 0,
+  "tracking_profile": "kalman",
+  "forecast_horizon_s": 0.2,
+  "safety_profile": "supervised",
+  "planner_profile": "docking",
+  "planning_switches": 0,
+  "planning_p95_ms": 379.2755352333188,
+  "safety_checks_by_phase": {
+    "Observe": 10,
+    "Move to pregrasp": 131,
+    "Descend outside box": 37,
+    "Align to visual handles": 26,
+    "Confirm grasp from motors": 6,
+    "Lift": 49,
+    "Carry and avoid": 135,
+    "Align and lower": 170,
+    "Open grippers": 15,
+    "Withdraw": 98,
+    "Protected stop": 38
+  },
+  "safety_interventions": 6,
+  "tracking_metrics": {
+    "rack": {
+      "measurements": 765,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.6830353041285782,
+      "forecasts": 759,
+      "forecast_p95_mm": 1.8360719493231528
+    },
+    "cart": {
+      "measurements": 767,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.043216442965091,
+      "forecasts": 761,
+      "forecast_p95_mm": 3.528562281116936
+    },
+    "cart_b": {
+      "measurements": 767,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.9929010229245796,
+      "forecasts": 761,
+      "forecast_p95_mm": 3.461960708588653
+    },
+    "cart_c": {
+      "measurements": 767,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.0438103185387368,
+      "forecasts": 761,
+      "forecast_p95_mm": 8.870662811671686
+    }
+  },
+  "tracking_rejected_candidates": {
+    "tray": 0,
+    "purple": 1,
+    "red": 0,
+    "yellow": 13
+  },
+  "yellow_start": "middle",
+  "initial_tool_z_m": 0.32524416795441313,
+  "yellow_initial_z_mm": 200.12208397720656,
+  "yellow_max_z_mm": 375.24416760650325,
+  "yellow_vertical_travel_mm": 350.2440937977098,
+  "planning_attempts": 36,
+  "ranked_decisions_audited": 31,
+  "measured_carry_pauses": 0,
+  "measured_carry_pause_s": 0.0,
+  "cart_final_window_travel_mm": 66.97552312525693,
+  "tray_final_window_travel_mm": 17.84667440838628,
+  "tray_peak_lateral_speed_mm_s": 44.72950328624836
+}

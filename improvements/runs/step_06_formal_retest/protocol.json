@@ -1,0 +1,481 @@
+{
+  "frozen_utc": "2026-12-08T19:23:38.260988+00:00",
+  "runtime": {
+    "source_sha256": "5b35f4d1853d2c1811fb3b230364323997b7607e20139c5fe13cec4fcab7bce4",
+    "files": {
+      "baseline/.video-tools/imageio_ffmpeg/__init__.py": "ba9d7d5506c18e2d57305a2d11df7aa1acd3deed7b0eaf863331d81db16a3852",
+      "baseline/.video-tools/imageio_ffmpeg/_definitions.py": "685a19c8156a4579f9569e28b04869f093e6a45c83cd930127ea089981681bee",
+      "baseline/.video-tools/imageio_ffmpeg/_io.py": "ee245283fabfb625a20fa1f10798c89ce6a0f6f39726eeb879ba140a0cae2af8",
+      "baseline/.video-tools/imageio_ffmpeg/_parsing.py": "514b583f26f3bfdbd0e2c28fc189514f268ffe4f64a0a5df97ecc8e919b8429a",
+      "baseline/.video-tools/imageio_ffmpeg/_utils.py": "7951789f2f733f78cf7de608c25e957d5f53d6fdf84bac944560bf462194345f",
+      "baseline/.video-tools/imageio_ffmpeg/binaries/__init__.py": "ce39d166833a6d050160e237d07a73229e1c934edb3b2e28c5707e6f0377356f",
+      "baseline/continuous_manipulation/controller.py": "dfaf9f7ac7f18c9082329f155704ab32cc33c0698ddb371329568e11512fc192",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_align_to_moving_tray.png": "0306eec05e9e5246b7b38926724064e5342fb54c1901e375a225f9389bca4d3f",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_align_to_visual_handles.png": "2e6ec6daad5c7a45433a0a34066cd4cda4ea80c322d7d6e599b052a2f510a571",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_carry_above_rack.png": "f00bd99e38f2d37fe59b7e1223fd4d6e7c9f4e16c572c3f335257bf7a27ea6f8",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_confirm_in-air_grasp.png": "d98bfc57218cc7401c684e59e107f2a3a670d1bd9d4825caf3b57749914ad5cf",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_descend_outside_box.png": "f3a1f5dcaa4a279173a6ac5019fdc438e682c82bbf43e67b952c0a6622dd0eca",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_descend_with_moving_tray.png": "8666e423fae24168f7f9cd8dd4edbdf0921d637d3b51877c5d3e10bc93c43384",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_intercept_continuously_moving_tray.png": "481e896bd36187aa2c9c62b4f73fe86ebe52e5ef52be76129828432bb9baf5fb",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_lift.png": "3866c5fb62ccaa0ba6aad7223d5b1ca7c1a2c2d1f061a1b96ca318806302b22c",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_move_to_pregrasp.png": "302544adb535b0ff462f66cbcb6fc36368098c51eaec2104936c32d31893f673",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_observe.png": "d30c6d3fe0bf251a6daa25546f340bb9a80a7dbbe5ab530e1911d033ef218b63",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_release_to_moving_tray.png": "92e81ab980ad5dde3706d73539f9e0ca6da0b3977ae2f455b46ba8afdce6eed3",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_verify_continuous_pinch.png": "1f5320e1574882e53329bd88012871fade14385ef1962755596707e0122e4fe6",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_verify_tote_travels_with_the_moving_tray.png": "a5106fc703c91ccb68a01db4726f4651c2c0a4f78b719abf523a43c4b5418116",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/phase_withdraw_from_moving_tray.png": "7a501f92db3a39b5e6b7d52146e048ec817023496bcff06c54dd2594b0b72589",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/raise_100mm_advance.png": "b3b3bf9b2fa66d1e483f9d90ca1497fc51313ff8a50759c40ad279154b060413",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/raise_100mm_over_traffic.png": "ce23dbc8f122272adce812f1c6bdf80de525455fbe35cbe55e88fdeae8a19467",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/raise_95mm_advance.png": "538a04ac4eb879cafa5c5776da1c337ee6aab99eea89c9ad8c39d23937d65369",
+      "baseline/continuous_manipulation/lateral_verification/continuous_lateral_tray/adaptive/trial_01/raise_95mm_over_traffic.png": "387c6fc1dd4b7bb0d52fc1b8e3a9b5378685234ae58c46f33940383d4a3f670e",
+      "baseline/continuous_manipulation/lateral_verification/moving_target_and_obstacle.png": "b93df24d87736a7e499b612e3b8613080284717ca5845b8c26ebaa6e190c97a2",
+      "baseline/continuous_manipulation/perception.py": "c071afdee5576de4ca36c9c61b393e73652a4a3bd2b84375d2749d5b19ccf049",
+      "baseline/continuous_manipulation/run.py": "96d2b3162a9d775b1ab023fe16f3ff316fcf8baa9a6261bb40058af1b65605e4",
+      "baseline/continuous_manipulation/scene.py": "e49203071094c19e6b1e8b137d59ef9b63cdbd3e69bbc25e1b544a2513230691",
+      "baseline/continuous_manipulation/stress.py": "92d1f88473ecf65a1ae92d40b2b7a16372c98ea4caaa0154f56f6ca6b954220f",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_align_to_moving_tray.png": "cbcbe660739e17f3db1823943e4a8ae3bb8931be85237a9833e87e4d7d241853",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_align_to_visual_handles.png": "f9fc1a1a47c59a06228461928d0b0fc030fc0189dd349062717514f561c6d31c",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_carry_above_rack.png": "5bd44ed2420fb3b944ffa32bc46806b1e096728588601ca93bd628a711a72606",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_confirm_in-air_grasp.png": "d865e4d12f76f2ad524c5631ddde55a7d14fbf4702baa9e2b4802c736110bf8c",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_descend_outside_box.png": "177124f24cab9edcc23785de860a95b4e7402ce1551ebb056e75c616da03fda4",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_descend_with_moving_tray.png": "50fdaae7f5d9ec903c4c5b885013da2efa0017610a59e5bafc770e4b3d5aac25",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_lift.png": "390d7b33f3c0ca5f73b5c04793c56bd191d443a5cd2d704ccb8a19beb7db2eaa",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_move_to_pregrasp.png": "389fe4bed68f15750ec869fdd3c6a52311b4fbe374202d645db8a351528d62ae",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_observe.png": "0849c8b765550d863422c7710dff8659f58c341eb1a1b3c010af7da29619a917",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_release_to_moving_tray.png": "9cc7315b6ef1878ef773e36c9c533ffd3ac0b3e58168c3f25e9abf39198b2b49",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_verify_continuous_pinch.png": "664e5c2b10180693eca4136932927668a2c534189f73fc0c740816d49343f370",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_wait_at_safe_height_for_fast_tray.png": "be11b69f43b301754b5b98da596b45028ed0ff248e39aa372c91aefef01faaf5",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/phase_withdraw_from_moving_tray.png": "5bcbc4866ae0bb891728cde2615affdea609643e748edcfd25d7bf4be893be3b",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/raise_100mm_advance.png": "3c72b5c6edff28a313d829b017ec8241b31d9b1ef1eed651fd6a933813a312cb",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/raise_100mm_over_traffic.png": "2435c8004ae3956882e423b1351b53037a0ab6e926899b6647bdbf4ab724ae30",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/raise_95mm_advance.png": "b6e2ad8922fc9ee0d3313b10af7573a5b7e9468b50b44e9fe53c504a3eeac9d8",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/adaptive/trial_01/raise_95mm_over_traffic.png": "bb4fe6775b7075eafe4198e04e34858a10a9c419410dfcfeb8df4ceb840bf451",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/direct_advance.png": "4d32e16140fdbccf344277dbd869cd36e23edc91e3cdb137ea81f2894a81d162",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/direct_traffic_hold.png": "aaee30945938044b63dbe66c04cd62ca4053d60e69509efe6b0a1b1befb24049",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_align_to_visual_handles.png": "4707e07516adae205d45ccc108b57403df19871ba68f54884128c2f2a2a4602f",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_carry_above_rack.png": "8676b398dacaebb3bf4bf77c8bd29986e9372d3873aa47034bd23746dab76e32",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_confirm_in-air_grasp.png": "e7923ecf732a7699959fc966490c934e0c357fef576e994ce28e57e5c60bb4cd",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_descend_outside_box.png": "fe2e7112a0a19617bb15315025a5b67292e6b91c880f811af285c6dfbe84100a",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_lift.png": "b274ada3de144b0739a3c68a7e3687f14cb918d7621d5cbd4c36918bc3f8d946",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_move_to_pregrasp.png": "389fe4bed68f15750ec869fdd3c6a52311b4fbe374202d645db8a351528d62ae",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_observe.png": "a981de84f57f7ba0c7e9ec38549ae3ff4faf1f3f0b06f1e4550708f4b559e3e6",
+      "baseline/continuous_manipulation/stress_verification/fast_target_multi_obstacle/wait/trial_01/phase_verify_continuous_pinch.png": "2bc4b9ed130b11eeebc823f73d63f758a24bc71cd40c3961448aaed325f3a88c",
+      "baseline/continuous_manipulation/stress_verification/moving_target_and_obstacle.png": "7fcbb2714acdf0e61e7f9b13e4f9c49097e29ca2be0165bba4ddd22108c6a655",
+      "baseline/continuous_manipulation/verify.py": "626e2d598f540e912108ad2e94085db066c1186aa7161397fb9789438ad84410",
+      "baseline/dynamic_optimization/audit.py": "b736a066d589020035524459e12331ad21635e4dbe5dcc46547149d45caeeb8b",
+      "baseline/dynamic_optimization/control.py": "843a3f737ed98fcccef62152c182233ad4ee18de83cc3df7ce710ae36f059055",
+      "baseline/dynamic_optimization/figures.py": "ac8e4333ca13504d36389e5b1441f61edd71a732e608f0f64fde9e56678cc662",
+      "baseline/dynamic_optimization/run.py": "17e73453779323f191766fa4ff6c53f50d1ce1ae5f0f2a39f16c411a8c08e8de",
+      "baseline/dynamic_stage1/check_tilt.py": "59f8ec318516cb9d30c7455076246e4612a9995c036729cbcbf0e2820cff75dd",
+      "baseline/dynamic_stage1/control.py": "fe8da7483e6c44363944fcafacb1cdef2e6af0222c05ef95e543cb9f8b414c6e",
+      "baseline/dynamic_stage1/run.py": "bb8529c8248a1dcce51d3d1fda6be1211572d7d3ad45e190ad7f56e3aaa917f8",
+      "baseline/dynamic_stage1/verify.py": "b9f4d8291956d5e9e5413c318e9b10dbc3980314c563740bbac54636d5cccce0",
+      "baseline/dynamic_stage2/run.py": "570bc2e0a94b6960d289dcd24949bb22c75c5b58b7b0dbc68c036ae69b029ec7",
+      "baseline/dynamic_stage2/tray_control.py": "f2d48fde207affdef0a966570c6dc241838d0b3c70df0707b9afbff717709fed",
+      "baseline/dynamic_stage2/tray_scene.py": "5e66d369a32f1927beb46b8612aaf4708e0de5a089f0e64535a8246755618a26",
+      "baseline/dynamic_stage2/verify.py": "cf919445f97eab9c99881e67ed9c914613032033d4ae6fe873b75441300f3ee0",
+      "baseline/dynamic_stage3/cart_scene.py": "1ed969aa960ac2c4ca3c0c01a215c8d6a8f77833858375d61eee283069bc4f12",
+      "baseline/dynamic_stage3/cart_track.py": "0160c55c0c205fe5a466f8dc0245f828c92f5670838424b2ede897212081da51",
+      "baseline/dynamic_stage3/validate.py": "9e8cce624319e2a2d36bae82bcdaf2725c880a42f8199b70166e40ea9163fe70",
+      "baseline/dynamic_stage3/verify.py": "bb7b8ea0def1693924b38c57f631d92d03eb4e16214ffe2772adffb08b6791b8",
+      "baseline/dynamic_stage4/controller.py": "c2f0bba2e1815885508f1235a349969cc14db2c3beb68fb27703357e4eb3a65c",
+      "baseline/dynamic_stage4/obstacle.py": "559d33e4c9a94fddf715c5ec19b4e4727d5d47ab843090720a685151c60f775a",
+      "baseline/dynamic_stage4/run.py": "c77a0481c2b86b22da01d312013e0a63f4dc69a36cce1c4b22f6d36f2c8dad15",
+      "baseline/dynamic_stage4/verify.py": "6e29ba2d77174ed8ae4d403bcb820d365766f9de756b83fa8f6eaca4df5e09ef",
+      "baseline/dynamic_stage5/planner.py": "14ed8f598a3a8cf7b50edc5d9910bdcef610301a0ac3758921cc512c0724aad1",
+      "baseline/dynamic_stage5/run.py": "3a56ad05d124dc166548f668813c9c9d03cb77f1768a812f9bfb7c4b4276ced5",
+      "baseline/dynamic_stage5/traffic_geometry.py": "57139c906bd52f2abdb5672c4aa97f3f32a65adbdfce214f5226a76ee003d254",
+      "baseline/dynamic_stage5/traffic_scene.py": "a2d95a899c12d5441db4a3e72cf6de851816ad7fe544f678c3b204779eb72c46",
+      "baseline/dynamic_stage5/verify.py": "5bb763b975a10ec6af1ea3d5788400d911b24591405f6b54267695ae7dc4cdf8",
+      "baseline/dynamic_stage6/audit.py": "f336cf4ceb0fa68cf89a6971439ac8a2db02b5d1b594a417665325a4bef3f8ca",
+      "baseline/dynamic_stage6/evaluate.py": "95a667d2fe492a82fadf3448d6ab88eb0802c5b934b147f93c7bcb80e28e17ad",
+      "baseline/dynamic_stage6/figures.py": "613ec096f4c08b5b8735603218ace85e87d8ce3858d431bd1d8d2ebc2395cdcf",
+      "baseline/dynamic_stage6/package.py": "59cd418aec6d3c31bb083f3c6197c98d154b3f1e6e82139a6c92c9cd2214f937",
+      "baseline/reproduce.py": "8f2e2d2bdc57c1206809dc83c6852b9411f9dae72a6da0a99ff73e4e0db60137",
+      "baseline/simulation_videos/record.py": "e5adf28be3ed44c71a8d7066bb3c2e2bcb074a88fbbad40e3125192ec38db332",
+      "baseline/simulation_videos/remake.py": "fb7feb079ab220dfda369ab624288d385b2071510567beec157ce6beec1dc049",
+      "baseline/simulation_videos/renewed.py": "346bf7ffb5c572655ff52191b477f7daa7f42e04b1d3c93406cb480a69a178f3",
+      "baseline/simulation_videos/visual_control.py": "26b052b98c26c7d3c4f52a506e5866edd862a3d459218a0f77ffaf7958365fb9",
+      "baseline/simulation_videos/visual_perception.py": "877c7ab2433a644fcc3df66b37c5e9c2835865e3bf77348522ddbe88b58ec42b",
+      "baseline/simulation_videos/visual_replay.py": "a562d176ec0585163b32db60bc7bf5ab5828d5f40472e1b2833ef735ddac543b",
+      "baseline/simulation_videos/visual_validation_scene.py": "d2df3ab8975c4222166adae3a7e9e5d6cc1b4ce9fe6c8a90b32c44a37decf6c4",
+      "baseline/stage1_audit/failure_diagnostics.png": "9416e779aadc6b07bf8f9b028c78831fc8cb33462226b1ac08cb4e29b0cd7c14",
+      "baseline/stage1_audit/plot_diagnostics.py": "0844b63874369e6dbeef0f063e724ca6f633e8d041e01e2fa0644f04a145bb72",
+      "baseline/stage1_audit/run_audit.py": "8420b3f02c66c1f2c6f58fcf5ece7a0f50f3d21d57ab60cfcf0d5ad2cf357b6d",
+      "baseline/stage2_design/scene.xml": "f929793983c831ada6de9a24348e5925cb884f46a9ffa77ac0f02f4bcd272d3f",
+      "baseline/stage2_design/validate_scene.py": "ee8ba6a820b534710f35a9ae6bc0a8a7636cc0b2a74f0d46a2bf1c1f017d0613",
+      "baseline/stage3_vision/check_pose.py": "8d530716d88f5883c73a5a041a16e346d65b9a1fd15b0b843cbfffd0355e0dc9",
+      "baseline/stage3_vision/demo.py": "f412edcaf6aa4b981e8e3d031249d21619b1c0e4d96d5cfa37adba04ab50ee7f",
+      "baseline/stage3_vision/vision.py": "7c4b76141fe02ab23d4e1260769f6986f6492748687c75e0710698661799284c",
+      "baseline/stage4_control/experiment.py": "9cc4c1db1c7cc482a8a4148a628d7c216cbf5f31e608e2c52963b35cd13406d2",
+      "baseline/stage4_control/feedback.py": "8d2faf127ed02a9ddf85b67b263a4536db209842da5bc38fb8c0a201f9ecb449",
+      "baseline/stage5_experiments/analyze.py": "7f2e93544c7a172952cee9c2bb837519b093407f0b68d8c9b3ace768e348327f",
+      "baseline/stage5_experiments/batch.py": "286eed94febd11eaf8606695e608f0d4130db7333e18a974175cd8581af4f121",
+      "baseline/stage5_experiments/check_push_direction.py": "d81b49cd9f6266afce0255dcc379ad610c6ce3dce05933c1b2e89c16c1c968bb",
+      "baseline/stage5_experiments/direction_check/direction_results.png": "628f6edb6fb8ac9a7f99547e8bf3550819fbbda6ec1b906011f1435e20ea922c",
+      "baseline/stage5_experiments/plot_results.py": "82957d5b5ddb5b62439012bf1a9258d19aad7f53686e7803dc32f67d7b4c9c08",
+      "baseline/stage5_experiments/replay.py": "03fb94f418032c0a2374fd6150eda0cab306df403b7fffe069a274907dca9946",
+      "baseline/stage5_experiments/trial.py": "d8b9a07ad71dfae0de98511f96824a090135d001c545584c15a7e0b0dcd175bf",
+      "baseline/transfer_project/ALOHA/aloha.png": "821b9ba1baf427e4b4cef4279208614ebb4d705eb836bc3685317466554ce809",
+      "baseline/transfer_project/ALOHA/aloha.xml": "d49d3975b31e1e60a93fa1a77c5e952c8596be9949e5f68be1790cb97ce54c3c",
+      "baseline/transfer_project/ALOHA/aloha_wrist.png": "fa82875ea4f06b027c067659a55dccc62799b4f8509f5d0756790a6183e1f7d7",
+      "baseline/transfer_project/ALOHA/assets/angled_extrusion.stl": "10e6e10a1a5c1efcf743884f7f0dad14c6cc3e15790695bfe5b7038c43f8a4c4",
+      "baseline/transfer_project/ALOHA/assets/corner_bracket.stl": "75e40b0b807f51d238638cd44e787413d8590c1fcd28dff7beaa549c126f1fd0",
+      "baseline/transfer_project/ALOHA/assets/d405_solid.stl": "8a9a84dd9c9a67687e5ad0b37a7ed334dbfea6b0f995fef28524cc8da5f21ed2",
+      "baseline/transfer_project/ALOHA/assets/extrusion_1000.stl": "7a8b99ef84ffd7e91382af9aa733f815a7747c207f64e0499c5889a58d58c8de",
+      "baseline/transfer_project/ALOHA/assets/extrusion_1220.stl": "5b5203c92dfe03b94ed5a679c6cec1f61e48d6d202b5fa03abb032d63313676e",
+      "baseline/transfer_project/ALOHA/assets/extrusion_150.stl": "39029c2f95faef3dab1340e4beec221d6866e694e4df0b22795eed6f00b5f893",
+      "baseline/transfer_project/ALOHA/assets/extrusion_2040_1000.stl": "acaff3be15f686064b6ec8b985758866b2bf51aed0a9b793d8c8242dde43ee0a",
+      "baseline/transfer_project/ALOHA/assets/extrusion_2040_880.stl": "3bb04a77ca20a14178aa59f8ef1ef50d26695e748639677b24f0be11efc016d8",
+      "baseline/transfer_project/ALOHA/assets/extrusion_600.stl": "25c87bd6a975f1a561e547e8c490ffe4b59d8a962634548242b1f4a5c6607268",
+      "baseline/transfer_project/ALOHA/assets/interbotix_black.png": "4cd224156bbaab1ddf1b92b90d46c54835a8b41f61bc258b2f216c2618e062cf",
+      "baseline/transfer_project/ALOHA/assets/overhead_mount.stl": "54d031aae8599f7ae69adaa834bd5435928484e5815ce4acce964522a115c2db",
+      "baseline/transfer_project/ALOHA/assets/small_meta_table_diffuse.png": "25b1b7e25fb1066686a15538d6f01caba168a888e5be29679533f789e3da745d",
+      "baseline/transfer_project/ALOHA/assets/tablelegs.obj": "5e2b86a99f0ba2cd5d7e426a3ccaca41da11f24aa77b7e74cfc9d493161af303",
+      "baseline/transfer_project/ALOHA/assets/tabletop.obj": "430f2c1b3db62f70ec79206cf2274573d65e1f24d706a2681b44ad28db83210c",
+      "baseline/transfer_project/ALOHA/assets/vx300s_1_base.stl": "d100cafe656671ca8fde98fb6a4cf2d1b746995c51c61c25ad9ea2715635d146",
+      "baseline/transfer_project/ALOHA/assets/vx300s_2_shoulder.stl": "139745a74055cb0b23430bb5bc032bf68cf7bea5e4975c8f4c04107ae005f7f0",
+      "baseline/transfer_project/ALOHA/assets/vx300s_3_upper_arm.stl": "900f236320dd3d500870c5fde763b2d47502d51e043a5c377875e70237108729",
+      "baseline/transfer_project/ALOHA/assets/vx300s_4_upper_forearm.stl": "4104fc54bbfb8a9b533029f1e7e3ade3d54d638372b3195daa0c98f57e0295b5",
+      "baseline/transfer_project/ALOHA/assets/vx300s_5_lower_forearm.stl": "66814e27fa728056416e25e02e89eb7d34c51d51c51e7c3df873829037ddc6b8",
+      "baseline/transfer_project/ALOHA/assets/vx300s_6_wrist.stl": "90eb145c85627968c3776ae6de23ccff7e112c9dd713c46bc9acdfdaa859a048",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper.stl": "786c1077bfd226f14219581b11d5f19464ca95b17132e0bb7532503568f5af90",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper_bar.stl": "b76420544e84102b1cd30745f3c6c2675f9bf08a656808101f32b6466a33f2ee",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper_camera.stl": "2c6e9cbe7ea071b375255bc2bb21e0bbb3fcdf021148d30caaccb3a0cbb4943e",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper_prop.stl": "4536e8975278953841f25391dccef10907859e69c71b9f06f794fef6dfc5959c",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper_prop_bar.stl": "4405d670c359652c5d373af9d90326c143b57b0860c3046f7d831826dc1d5b4d",
+      "baseline/transfer_project/ALOHA/assets/vx300s_7_gripper_wrist_mount.stl": "50c54e0486d3e349785163dbce209313f7b4b3feadc252ab2e2c9e55a5d0e7ef",
+      "baseline/transfer_project/ALOHA/assets/vx300s_8_custom_finger_left.stl": "5853af5b66dd9fc954b6705a883d8569c96536d86775d094f3670befaff67a93",
+      "baseline/transfer_project/ALOHA/assets/vx300s_8_custom_finger_right.stl": "9a1bbd942b887f27e2680b4c99dd3b3d2f73578fa9a87cc0f4dd1da3cf88b2e2",
+      "baseline/transfer_project/ALOHA/assets/wormseye_mount.stl": "0c939865a1adfc8a148817d6e12d8a04541a192ab9b6af37c94e3cae8330aa64",
+      "baseline/transfer_project/ALOHA/filtered_cartesian_actuators.xml": "2771a9dce5e4a9d700ac5e3d1c9aaa33c9298bca3f6a1bda9ce1826dd8f0bf55",
+      "baseline/transfer_project/ALOHA/joint_position_actuators.xml": "574fc2bb1a85f8c728ee7e2a77f8428ed6cfd16c75c84388e8716559ee458351",
+      "baseline/transfer_project/ALOHA/keyframe_ctrl.xml": "af0ca5d220ee67e7ae61375b1f7de185451a8a08c6c14fa4037fcbd1c50c5e8c",
+      "baseline/transfer_project/ALOHA/keyframe_no_act.xml": "d5befe2427030da5d5997581460341e6a241865d48dcffdb5ac9d041569ca5cb",
+      "baseline/transfer_project/ALOHA/scene.xml": "bc490c57e1ec6b249ec3100d18a429b729e2f8ad57be9cca730e4640bdb7cf2d",
+      "baseline/transfer_project/Carry-Lab/check_lift.py": "c68736303faef30f9f99cc7df77281824e3804d2f8473e220d48f54cf5ae2a5e",
+      "baseline/transfer_project/Carry-Lab/check_workspace.py": "89f3727974aa328a3224b9311bf124fe79c921a118f35e71bd5b970e71fb8a44",
+      "baseline/transfer_project/Carry-Lab/lift-preview.png": "57c63ce5062b36b8b44cbb5c18ec80a6475b0a7b7b1003638d9ba9b9a7902609",
+      "baseline/transfer_project/Carry-Lab/run_transfer.py": "096e1dc7966bec9238ccd85558827b6506ad254bb084a43d404b0af7bc3e4bc5",
+      "baseline/transfer_project/Carry-Lab/scene.xml": "e698634d0afc72f92e79215a3283b77bb33508c234360eb4bbedfc0048529518",
+      "improvements/controller/docking.py": "b818228f8d9150878da1c7e29c0c7d38a33742b82a0178c85e70c78fc652a1a3",
+      "improvements/controller/live.py": "8ddddfc289c6e1fbcbe46df29846d410437afba3c1977bc179eacbfcf1356573",
+      "improvements/controller/multiview.py": "57f4ddd5f9a500609d6a5d778a7eb53081e122c242744b744188a4320e4b4588",
+      "improvements/controller/rolling.py": "2a5ed1a3d3bca4075dae7e4d62a4cc8f4e50391dc66b32c421c5c2a3dfd8f64d",
+      "improvements/controller/safety.py": "03e2fa0b4e496cf3d44677844e8ca6e55423129ee63f3b4cfe92a5dba6796b7c",
+      "improvements/controller/sensor_input.py": "ef56794d56d0d9e25e482b38314bbbc678cebb390c21a7984ef32d862dc64dc6",
+      "improvements/controller/tracking.py": "5b2131086942ffc73822f85031f6825114638bb376ceb4ef70279bf1b68361f5",
+      "improvements/controller/trajectory_control.py": "63955ee9e5c3c42bad396a69bdf30d07b47de649c1a682e4bf0c6ac09e7d12ea",
+      "improvements/evaluation/formal_acceptance.py": "a7c01834497d046d1abd38c0076086547a3d68c5d06abd350173acd08481de81",
+      "improvements/evaluation/report.py": "4d525b093e43180aed06dbc2a6ec22751d9007a6d4e6bbc3c3fd428ee20f31bf",
+      "improvements/evaluation/test_docking.py": "7d25d05c039c2c6098f7520c69d9d493ecaf05fa5d5d7a1be4e70840188ad51c",
+      "improvements/evaluation/test_protocol.py": "f5ca39f3c82bae5eded3fd31f3edfda93a53adffe0d62c089ab7cd3b9e3bef2a",
+      "improvements/evaluation/test_rolling.py": "6d52da7dbc7c9dad91a19017f473808d06663430b8a327b33116e231e2b22740",
+      "improvements/evaluation/test_safety.py": "ebbf00e3dcbf342b05a9231240a7e09b0bfafa9faffd9654e8275b1f435cb252",
+      "improvements/evaluation/test_tracking.py": "95bf6eff4ced6762017426a7d0ac003e98850643c8719b88ec66ff801e2758f2",
+      "improvements/experiments/cases.py": "2f61c6da4496444eb99b9ca8b5199eca1d66819b3e4d4db8a2786f26bb06521d",
+      "improvements/reference.py": "0eec90d8cc5d9241948efb8cd9a6c7f564dfa4239ab40a58ee6367399d874611",
+      "improvements/run.py": "5a7a2dcfdb6d4f700d8bf3fe27807dbfbb5e3d22fc6e01be39b6bdd06f30fb00",
+      "improvements/simulation/reference.py": "f52e29d4911f487b5c4d2b7e26592cdaab1f1e58df445ef4dd333778e61db26b",
+      "improvements/simulation/run_trial.py": "a4bfa57e7c93619f0479fb88a5f2bb97fdf4426522716f9b4565068a0a36495f",
+      "requirements.txt": "095ff54f35def5718eae20fd5f1a28e15ba6ef2aa8a07769bc02ddaddd358278"
+    },
+    "python": "3.13.18",
+    "packages": {
+      "mujoco": "4.1.0",
+      "numpy": "2.5.5",
+      "ruckig": "0.19.4",
+      "opencv": "4.13.0"
+    },
+    "rendering": {
+      "MUJOCO_GL": "egl",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "profiles": {
+    "tracking": "kalman",
+    "safety": "supervised",
+    "control": "rolling",
+    "candidate": "docking"
+  },
+  "criteria": {
+    "holdout_passes": 10,
+    "passes_per_yellow_start": 3,
+    "candidate_contact_trials_max": 0,
+    "candidate_passes_at_least_control": true,
+    "middle_all_load_repeats_pass": true,
+    "placement_xy_mm_max": 12,
+    "placement_z_mm_max": 6,
+    "placement_yaw_deg_max": 5
+  },
+  "holdout": [
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_01",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 155428999,
+        "trial": 1,
+        "source": "",
+        "yellow_start": "bottom"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_02",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1608119881,
+        "trial": 2,
+        "source": "",
+        "yellow_start": "middle"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_03",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1830218834,
+        "trial": 3,
+        "source": "",
+        "yellow_start": "top"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_04",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1759163975,
+        "trial": 4,
+        "source": "",
+        "yellow_start": "bottom"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_05",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 467448599,
+        "trial": 5,
+        "source": "",
+        "yellow_start": "middle"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_06",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 547289704,
+        "trial": 6,
+        "source": "",
+        "yellow_start": "top"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_07",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 228865416,
+        "trial": 7,
+        "source": "",
+        "yellow_start": "bottom"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_08",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1275244959,
+        "trial": 8,
+        "source": "",
+        "yellow_start": "middle"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_09",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1311471165,
+        "trial": 9,
+        "source": "",
+        "yellow_start": "top"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_10",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 938014595,
+        "trial": 10,
+        "source": "",
+        "yellow_start": "bottom"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_11",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1310992938,
+        "trial": 11,
+        "source": "",
+        "yellow_start": "middle"
+      },
+      "profiles": [
+        "rolling",
+        "docking"
+      ]
+    },
+    {
+      "clip": {
+        "stage": "17_unseen_motion_validation",
+        "name": "formal__trial_12",
+        "kind": "markerless",
+        "scene": "unseen_motion",
+        "mode": "adaptive",
+        "seed": 1510523962,
+        "trial": 12,
+        "source": "",
+        "yellow_start": "top"
+      },
+      "profiles": [
+        "docking",
+        "rolling"
+      ]
+    }
+  ],
+  "load": {
+    "clip": {
+      "stage": "16_expanded_obstacle_motion",
+      "name": "expanded_obstacle_motion__yellow_middle",
+      "kind": "markerless",
+      "scene": "expanded_obstacle_motion",
+      "mode": "adaptive",
+      "seed": 175058,
+      "trial": 1,
+      "source": "",
+      "yellow_start": "middle"
+    },
+    "replicates": [
+      {
+        "replicate": 1,
+        "conditions": [
+          "nominal",
+          "contended"
+        ],
+        "cpus": [
+          126,
+          127
+        ]
+      },
+      {
+        "replicate": 2,
+        "conditions": [
+          "contended",
+          "nominal"
+        ],
+        "cpus": [
+          124,
+          125
+        ]
+      },
+      {
+        "replicate": 3,
+        "conditions": [
+          "nominal",
+          "contended"
+        ],
+        "cpus": [
+          122,
+          123
+        ]
+      }
+    ],
+    "contending_workers": 1
+  },
+  "holdout_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

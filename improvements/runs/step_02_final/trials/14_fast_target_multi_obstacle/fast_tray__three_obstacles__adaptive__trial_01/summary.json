@@ -1,0 +1,110 @@
+{
+  "protocol": "rgbd_motor_v2",
+  "clip": "14_fast_target_multi_obstacle/fast_tray__three_obstacles__adaptive__trial_01",
+  "stage": "14_fast_target_multi_obstacle",
+  "case": "fast_target_multi_obstacle",
+  "source_mode": "adaptive",
+  "seed": 165058,
+  "trial": 1,
+  "initial_state_sha256": "24346588451dfef8320b408b2162121264d9d886d8759ea10614fb4af110b921",
+  "scene_settings": {
+    "obstacles": 3,
+    "tray_moves": true,
+    "force": null,
+    "dropout": "",
+    "route_limit": "",
+    "trim": true,
+    "grip": "adaptive",
+    "delayed_arm": "",
+    "arm_delay_s": 0.0,
+    "motion_pattern": "fast_target_multi_obstacle",
+    "freeze_target": false,
+    "yellow_start": ""
+  },
+  "controller_settings": {
+    "trim": true,
+    "grip": "adaptive",
+    "freeze_target": false,
+    "recover_vision": true,
+    "detour": true,
+    "fixed_approach": false,
+    "elevated_carry": false,
+    "low_clearance": false,
+    "flight_guard": true,
+    "use_obstacles": true
+  },
+  "controller_inputs": [
+    "RGB-D",
+    "joint_position",
+    "joint_velocity",
+    "jaw_encoder",
+    "grip_motor_effort"
+  ],
+  "sim_time_s": 26.55799999999616,
+  "phase": "Complete",
+  "release_s": 22.103999999998628,
+  "success": true,
+  "failure": null,
+  "contact_steps": 0,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "final_xy_error_mm": 7.218668975535203,
+  "final_z_error_mm": 0.11886810927921876,
+  "final_yaw_error_deg": 1.3836545602561308,
+  "obstacles_detected": 3,
+  "obstacles_used": 3,
+  "detour_candidates": 583,
+  "dropout_frames": 0,
+  "dropout_first_s": null,
+  "dropout_last_s": null,
+  "box_seen_during_fault_frames": 0,
+  "planning_deadline_misses": 0,
+  "tracking_profile": "kalman",
+  "forecast_horizon_s": 0.2,
+  "tracking_metrics": {
+    "rack": {
+      "measurements": 795,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.28385425350299,
+      "forecasts": 789,
+      "forecast_p95_mm": 42.778252272752056
+    },
+    "cart": {
+      "measurements": 797,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.1384130467706484,
+      "forecasts": 791,
+      "forecast_p95_mm": 6.432901194702314
+    },
+    "cart_b": {
+      "measurements": 797,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.9963631171097418,
+      "forecasts": 791,
+      "forecast_p95_mm": 5.433223645067702
+    },
+    "cart_c": {
+      "measurements": 797,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 1.1902184941156315,
+      "forecasts": 791,
+      "forecast_p95_mm": 9.06637994936273
+    }
+  },
+  "tracking_rejected_candidates": {
+    "tray": 0,
+    "purple": 0,
+    "red": 0,
+    "yellow": 4
+  },
+  "planning_attempts": 104,
+  "ranked_decisions_audited": 95,
+  "measured_carry_pauses": 0,
+  "measured_carry_pause_s": 0.0,
+  "cart_final_window_travel_mm": 46.83748267590364,
+  "tray_final_window_travel_mm": 143.50219702640803,
+  "tray_peak_lateral_speed_mm_s": 370.8797051078718
+}

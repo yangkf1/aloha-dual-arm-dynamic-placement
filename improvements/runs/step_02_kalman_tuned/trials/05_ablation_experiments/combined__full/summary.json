@@ -1,0 +1,86 @@
+{
+  "protocol": "rgbd_motor_v2",
+  "clip": "05_ablation_experiments/combined__full",
+  "stage": "05_ablation_experiments",
+  "case": "combined",
+  "source_mode": "full",
+  "seed": 15058,
+  "trial": 1,
+  "initial_state_sha256": "99530fe254d885764fe335234bf671b3176bb2c2094d6d8172a7766579fbdeee",
+  "scene_settings": {
+    "obstacles": 0,
+    "tray_moves": false,
+    "force": 35.0,
+    "dropout": "tote_transient",
+    "route_limit": "",
+    "trim": true,
+    "grip": "adaptive",
+    "delayed_arm": "",
+    "arm_delay_s": 0.0,
+    "motion_pattern": "combined",
+    "freeze_target": false,
+    "yellow_start": ""
+  },
+  "controller_settings": {
+    "trim": true,
+    "grip": "adaptive",
+    "freeze_target": false,
+    "recover_vision": true,
+    "detour": true,
+    "fixed_approach": false,
+    "elevated_carry": false,
+    "low_clearance": false,
+    "flight_guard": false,
+    "use_obstacles": true
+  },
+  "controller_inputs": [
+    "RGB-D",
+    "joint_position",
+    "joint_velocity",
+    "jaw_encoder",
+    "grip_motor_effort"
+  ],
+  "sim_time_s": 16.36200000000181,
+  "phase": "Complete",
+  "release_s": 13.644000000001226,
+  "success": true,
+  "failure": null,
+  "contact_steps": 0,
+  "final_shelf_contact": true,
+  "final_pad_contact": [
+    false,
+    false
+  ],
+  "final_xy_error_mm": 5.619980751517587,
+  "final_z_error_mm": 0.1189081856095009,
+  "final_yaw_error_deg": 0.4721461756752874,
+  "obstacles_detected": 0,
+  "obstacles_used": 0,
+  "detour_candidates": 0,
+  "dropout_frames": 14,
+  "dropout_first_s": 9.168,
+  "dropout_last_s": 9.6,
+  "box_seen_during_fault_frames": 0,
+  "planning_deadline_misses": 0,
+  "tracking_profile": "kalman",
+  "forecast_horizon_s": 0.2,
+  "tracking_metrics": {
+    "rack": {
+      "measurements": 489,
+      "measurement_over_50_mm": 0,
+      "measurement_p95_mm": 0.44174798205471055,
+      "forecasts": 483,
+      "forecast_p95_mm": 0.8681312328158003
+    }
+  },
+  "tracking_rejected_candidates": {
+    "tray": 0,
+    "purple": 0,
+    "red": 0,
+    "yellow": 0
+  },
+  "planning_attempts": 52,
+  "ranked_decisions_audited": 52,
+  "measured_carry_pauses": 0,
+  "measured_carry_pause_s": 0.0
+}

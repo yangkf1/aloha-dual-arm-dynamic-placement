@@ -1,0 +1,30 @@
+{
+  "clip": {
+    "stage": "16_expanded_obstacle_motion",
+    "name": "expanded_obstacle_motion__yellow_bottom",
+    "kind": "markerless",
+    "scene": "expanded_obstacle_motion",
+    "mode": "adaptive",
+    "seed": 175058,
+    "trial": 1,
+    "source": "",
+    "yellow_start": "bottom"
+  },
+  "reference": "fixed",
+  "accepted_for_release": true,
+  "video": "cases/16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_bottom/placement.mp4",
+  "video_sha256": "2e72eecf286055c33c1d3a8d0838ad3b0f6294580bebcb3cf0b39baca5260df1",
+  "evidence_directory": "cases/16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_bottom",
+  "frame_count": 640,
+  "fps": 30,
+  "decoded_duration_s": 21.33,
+  "initial_state_sha256": "7faa36e48a9da0e3592bdd49408b1ff5ba5cf25a052f3ade67d40ee27c96f710",
+  "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+  "contact_steps": 0,
+  "final_xy_error_mm": 3.0706031594832353,
+  "final_z_error_mm": 0.11889520858723163,
+  "final_yaw_error_deg": 1.3493832515006012,
+  "release_s": 16.836000000001548,
+  "tray_travel_while_opening_mm": 11.846052265983603,
+  "failure": null
+}

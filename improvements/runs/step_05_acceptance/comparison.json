@@ -1,0 +1,568 @@
+{
+  "control_report": "stage16_adaptive_recovery_validation/report.json",
+  "moving_placement_report": "step_05_acceptance/report.json",
+  "summary": {
+    "15": {
+      "rolling": {
+        "placements": 3,
+        "contact_trials": 0
+      },
+      "docking": {
+        "placements": 3,
+        "contact_trials": 0
+      }
+    },
+    "16": {
+      "rolling": {
+        "placements": 1,
+        "contact_trials": 0
+      },
+      "docking": {
+        "placements": 3,
+        "contact_trials": 0
+      },
+      "original_recording": {
+        "placements": 2,
+        "contact_trials": 0
+      }
+    },
+    "17": {
+      "rolling": {
+        "placements": 6,
+        "contact_trials": 0
+      },
+      "docking": {
+        "placements": 5,
+        "contact_trials": 0
+      }
+    }
+  },
+  "paired_trials": {
+    "15": [
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_01",
+        "initial_state_sha256": "ac7195996291d8f5997d8a8787c8a1236cca0198b8801348921c47fbfe26480b",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 19.64399999999999,
+          "final_xy_error_mm": 9.20527555828052,
+          "final_z_error_mm": 0.11889522886158327,
+          "final_yaw_error_deg": 1.206174212770126,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 6.972000000002328,
+          "alignment_to_release_s": 4.36799999999822,
+          "tray_travel_during_opening_mm": 16.12526040161583
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 17.80800000000101,
+          "final_xy_error_mm": 3.9497208511182733,
+          "final_z_error_mm": 0.11889508016964256,
+          "final_yaw_error_deg": 1.4744276332805568,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 6.16800000000206,
+          "alignment_to_release_s": 3.3359999999995065,
+          "tray_travel_during_opening_mm": 6.342599611591645,
+          "release_check": {
+            "time_s": "17.808",
+            "event": "release verified",
+            "xy_mm": "4.159477138106586",
+            "z_mm": "0.8760190660224154",
+            "yaw_deg": "1.4845838406927772",
+            "xy_speed_mm_s": "2.5849789919370916"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_02",
+        "initial_state_sha256": "f73a224dbd7d91d23958df89126f0fc6839cde2fd0efc3197e508249e6f3b1e9",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 27.071999999995874,
+          "final_xy_error_mm": 8.823026718592454,
+          "final_z_error_mm": 0.1189139750039786,
+          "final_yaw_error_deg": 0.6811003952105665,
+          "planning_deadline_misses": 46,
+          "measured_carry_pause_s": 3.9999999999999982,
+          "carry_to_alignment_s": 11.988000000000147,
+          "alignment_to_release_s": 6.731999999996269,
+          "tray_travel_during_opening_mm": 16.6584070162229
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 23.243999999997996,
+          "final_xy_error_mm": 2.0979834287320758,
+          "final_z_error_mm": 0.11891402420537156,
+          "final_yaw_error_deg": 2.3661782806084766,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.6880000000018995,
+          "alignment_to_release_s": 9.203999999996638,
+          "tray_travel_during_opening_mm": 14.191744518091445,
+          "release_check": {
+            "time_s": "23.244",
+            "event": "release verified",
+            "xy_mm": "1.9298336057159502",
+            "z_mm": "0.866378605624829",
+            "yaw_deg": "-2.4277332659036017",
+            "xy_speed_mm_s": "21.872625564913353"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_03",
+        "initial_state_sha256": "0e04d34131fc53730f75a03461e261c83b313e2023d915dd9de6e5ff5653edea",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 26.507999999996187,
+          "final_xy_error_mm": 7.208413714090932,
+          "final_z_error_mm": 0.11890560995576893,
+          "final_yaw_error_deg": 0.4689924128232553,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.5560000000018555,
+          "alignment_to_release_s": 12.671999999994897,
+          "tray_travel_during_opening_mm": 15.330395596623443
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 17.24400000000132,
+          "final_xy_error_mm": 3.733141495244348,
+          "final_z_error_mm": 0.11890311246166851,
+          "final_yaw_error_deg": 0.0268909219768283,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.5560000000018555,
+          "alignment_to_release_s": 3.4080000000000314,
+          "tray_travel_during_opening_mm": 15.90869415513289,
+          "release_check": {
+            "time_s": "17.244",
+            "event": "release verified",
+            "xy_mm": "4.15693517224159",
+            "z_mm": "0.8767180651071648",
+            "yaw_deg": "-0.02522416020584328",
+            "xy_speed_mm_s": "2.530153031573198"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      }
+    ],
+    "16": [
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_bottom",
+        "initial_state_sha256": "7faa36e48a9da0e3592bdd49408b1ff5ba5cf25a052f3ade67d40ee27c96f710",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 18.504000000000623,
+          "final_xy_error_mm": 2.195192897090668,
+          "final_z_error_mm": 0.11889504288784686,
+          "final_yaw_error_deg": 0.6525013895068723,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.6760000000018955,
+          "alignment_to_release_s": 4.535999999999289,
+          "tray_travel_during_opening_mm": 17.852675960272453
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 17.904000000000956,
+          "final_xy_error_mm": 4.687963056126502,
+          "final_z_error_mm": 0.11889508030522855,
+          "final_yaw_error_deg": 2.165538491295506,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.976000000001996,
+          "alignment_to_release_s": 3.6359999999995214,
+          "tray_travel_during_opening_mm": 7.124465124581929,
+          "release_check": {
+            "time_s": "17.904",
+            "event": "release verified",
+            "xy_mm": "4.632427138298939",
+            "z_mm": "-0.12503173866230607",
+            "yaw_deg": "2.2060364411781266",
+            "xy_speed_mm_s": "2.667408839498098"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        },
+        "original_recording": {
+          "success": true,
+          "contact_steps": 0,
+          "release_s": 15.876000000001971,
+          "final_xy_error_mm": 5.582594944142287
+        }
+      },
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_middle",
+        "initial_state_sha256": "9bd03520bffdb6cab7a254a625baabb609c9b6ec898486021a9658216c999e2c",
+        "rolling": {
+          "success": false,
+          "failure": "independent placement check failed",
+          "contact_steps": 0,
+          "release_s": 24.215999999997457,
+          "final_xy_error_mm": 16.807024718132173,
+          "final_z_error_mm": 0.11889515855647431,
+          "final_yaw_error_deg": 0.06723226679779364,
+          "planning_deadline_misses": 5,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 11.91600000000024,
+          "alignment_to_release_s": 4.007999999997779,
+          "tray_travel_during_opening_mm": 19.935453576488012
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 31.871999999993214,
+          "final_xy_error_mm": 3.3240678910481667,
+          "final_z_error_mm": 0.11889515294248587,
+          "final_yaw_error_deg": 0.6631624036129425,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 12.515999999999908,
+          "alignment_to_release_s": 11.063999999993868,
+          "tray_travel_during_opening_mm": 14.475835700639907,
+          "release_check": {
+            "time_s": "31.872",
+            "event": "release verified",
+            "xy_mm": "2.9264593367443763",
+            "z_mm": "-0.1238002981694443",
+            "yaw_deg": "0.6620136199086616",
+            "xy_speed_mm_s": "2.6178564908430833"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        },
+        "original_recording": {
+          "success": true,
+          "contact_steps": 0,
+          "release_s": 18.63600000000055,
+          "final_xy_error_mm": 4.617767917932578
+        }
+      },
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_top",
+        "initial_state_sha256": "a505c688d804e0f72c15a47cad95c50ae3225814dfa64938656d621d3a7ac63c",
+        "rolling": {
+          "success": false,
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 0,
+          "release_s": null,
+          "final_xy_error_mm": 45.043818440294366,
+          "final_z_error_mm": 16.029636838542487,
+          "final_yaw_error_deg": 1.6339088915920523,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 9.780000000001424
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 21.14399999999916,
+          "final_xy_error_mm": 1.2092980264376159,
+          "final_z_error_mm": 0.11889493207399571,
+          "final_yaw_error_deg": 0.5812413925136382,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 9.780000000001424,
+          "alignment_to_release_s": 3.0719999999982974,
+          "tray_travel_during_opening_mm": 15.415583139357544,
+          "release_check": {
+            "time_s": "21.144",
+            "event": "release verified",
+            "xy_mm": "1.587091081253271",
+            "z_mm": "-0.12617735644196784",
+            "yaw_deg": "-0.54734627168375",
+            "xy_speed_mm_s": "1.3325610837833624"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        },
+        "original_recording": {
+          "success": false,
+          "contact_steps": 0,
+          "release_s": null,
+          "final_xy_error_mm": 295.28302468746193
+        }
+      }
+    ],
+    "17": [
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_01",
+        "initial_state_sha256": "9433ae5457d7fa0feb58fc560e1ea601d3486caf4c9fcbfeb3679efa46a75f14",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 19.044000000000324,
+          "final_xy_error_mm": 5.602124606222078,
+          "final_z_error_mm": 0.11890951732130423,
+          "final_yaw_error_deg": 0.18936662849554373,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.772000000001928,
+          "alignment_to_release_s": 4.967999999998954,
+          "tray_travel_during_opening_mm": 4.949893133855371
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 18.876000000000417,
+          "final_xy_error_mm": 3.878929719657196,
+          "final_z_error_mm": 0.11890951886175949,
+          "final_yaw_error_deg": 1.1169494020791109,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 6.264000000002092,
+          "alignment_to_release_s": 4.3079999999988825,
+          "tray_travel_during_opening_mm": 4.891789891133143,
+          "release_check": {
+            "time_s": "18.876",
+            "event": "release verified",
+            "xy_mm": "4.41435498121795",
+            "z_mm": "-2.7770955062217175",
+            "yaw_deg": "1.1330149373097345",
+            "xy_speed_mm_s": "0.5602284071311363"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_02",
+        "initial_state_sha256": "5181d997316113340dfe31a90f02f5680ebb12dc1c83fde8852e5c3b83be0f0c",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 15.444000000001827,
+          "final_xy_error_mm": 0.4852761140896852,
+          "final_z_error_mm": 0.1188542796316111,
+          "final_yaw_error_deg": 0.4935840962462499,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 3.9120000000013064,
+          "alignment_to_release_s": 2.7000000000009017,
+          "tray_travel_during_opening_mm": 8.180043065262845
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 16.932000000001494,
+          "final_xy_error_mm": 0.9098970811438923,
+          "final_z_error_mm": 0.11885505367321969,
+          "final_yaw_error_deg": 0.4832845783786057,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 3.9120000000013064,
+          "alignment_to_release_s": 4.188000000000569,
+          "tray_travel_during_opening_mm": 7.288520913540108,
+          "release_check": {
+            "time_s": "16.932",
+            "event": "release verified",
+            "xy_mm": "2.2994841563183543",
+            "z_mm": "-0.678246422887243",
+            "yaw_deg": "0.4382350629658264",
+            "xy_speed_mm_s": "36.79592584332285"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_03",
+        "initial_state_sha256": "1d6e70d174862378065df450ed93ec8ded71a0d0d500985eefaea5301776740e",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 23.50799999999785,
+          "final_xy_error_mm": 5.788987547261594,
+          "final_z_error_mm": 0.11891121305920155,
+          "final_yaw_error_deg": 0.8236761389144085,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 11.064000000000702,
+          "alignment_to_release_s": 4.1399999999977055,
+          "tray_travel_during_opening_mm": 10.051240970155767
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 23.135999999998056,
+          "final_xy_error_mm": 2.3473647533426383,
+          "final_z_error_mm": 0.11891121104068425,
+          "final_yaw_error_deg": 2.0358164817852282,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 11.064000000000702,
+          "alignment_to_release_s": 3.7679999999979117,
+          "tray_travel_during_opening_mm": 5.47036277586759,
+          "release_check": {
+            "time_s": "23.136",
+            "event": "release verified",
+            "xy_mm": "2.1468637137288926",
+            "z_mm": "-0.12409368023252182",
+            "yaw_deg": "2.062789913413534",
+            "xy_speed_mm_s": "0.24292169859046267"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_04",
+        "initial_state_sha256": "63025ff26794d3b36bf8572b423101b95d388fbe7eb53c39121fdd494bbe9fb3",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 21.707999999998847,
+          "final_xy_error_mm": 5.309129762020322,
+          "final_z_error_mm": 0.11892316808767567,
+          "final_yaw_error_deg": 0.7332341916366323,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.136000000001715,
+          "alignment_to_release_s": 8.231999999997678,
+          "tray_travel_during_opening_mm": 3.2992757216187845
+        },
+        "docking": {
+          "success": false,
+          "failure": "placement could not be confirmed after withdrawal",
+          "contact_steps": 0,
+          "release_s": 21.6119999999989,
+          "final_xy_error_mm": 62.8955637926808,
+          "final_z_error_mm": 29.160117344077516,
+          "final_yaw_error_deg": 6.4396645167348225,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.136000000001715,
+          "alignment_to_release_s": 8.13599999999773,
+          "tray_travel_during_opening_mm": 3.5852297559036317,
+          "release_check": {
+            "time_s": "21.612",
+            "event": "release verified",
+            "xy_mm": "6.690429836214402",
+            "z_mm": "-0.11433305197987645",
+            "yaw_deg": "2.0356442900389315",
+            "xy_speed_mm_s": "5.7069123398963635"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_05",
+        "initial_state_sha256": "e77069ded8f733604271785712328743c13f4e06957fbf7b0ed56110c5639de3",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 16.77600000000158,
+          "final_xy_error_mm": 5.109571788037994,
+          "final_z_error_mm": 0.118842365337192,
+          "final_yaw_error_deg": 0.5780325512664026,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.532000000001847,
+          "alignment_to_release_s": 2.976000000000303,
+          "tray_travel_during_opening_mm": 11.675213695953778
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 17.340000000001268,
+          "final_xy_error_mm": 2.0706655764216455,
+          "final_z_error_mm": 0.11884236851315844,
+          "final_yaw_error_deg": 0.6734597131955563,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.0,
+          "carry_to_alignment_s": 5.6040000000018715,
+          "alignment_to_release_s": 3.467999999999966,
+          "tray_travel_during_opening_mm": 10.786718163278461,
+          "release_check": {
+            "time_s": "17.34",
+            "event": "release verified",
+            "xy_mm": "2.776816535599428",
+            "z_mm": "-0.1291970511074457",
+            "yaw_deg": "0.7443299123221214",
+            "xy_speed_mm_s": "1.8888993530734008"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+        "initial_state_sha256": "55af014e3fe2610bcb015e85886a8d9c6e2ba9b28a4099fd092d4ea394de0176",
+        "rolling": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 27.76799999999549,
+          "final_xy_error_mm": 4.555937899697917,
+          "final_z_error_mm": 0.11892292811540445,
+          "final_yaw_error_deg": 0.35911548227108364,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.46799999999999997,
+          "carry_to_alignment_s": 10.212000000001185,
+          "alignment_to_release_s": 9.263999999994866,
+          "tray_travel_during_opening_mm": 3.7284745789017784
+        },
+        "docking": {
+          "success": true,
+          "failure": null,
+          "contact_steps": 0,
+          "release_s": 26.543999999996167,
+          "final_xy_error_mm": 2.3234567435362115,
+          "final_z_error_mm": 0.11892292881635069,
+          "final_yaw_error_deg": 1.088159698795159,
+          "planning_deadline_misses": 0,
+          "measured_carry_pause_s": 0.46799999999999997,
+          "carry_to_alignment_s": 10.212000000001185,
+          "alignment_to_release_s": 8.039999999995544,
+          "tray_travel_during_opening_mm": 5.953525498150096,
+          "release_check": {
+            "time_s": "26.544",
+            "event": "release verified",
+            "xy_mm": "2.0863362294050383",
+            "z_mm": "-0.1574645947353577",
+            "yaw_deg": "-1.1154501600375526",
+            "xy_speed_mm_s": "4.86657070249693"
+          },
+          "protected_opening_interruptions": 0,
+          "carry_continuations_verified": 0
+        }
+      }
+    ]
+  }
+}

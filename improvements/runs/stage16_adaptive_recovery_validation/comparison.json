@@ -1,0 +1,348 @@
+{
+  "prior_run": "step_04_handoff/report.json",
+  "current_run": "stage16_adaptive_recovery_validation/report.json",
+  "summary": {
+    "15": {
+      "prior": {
+        "placements": 2,
+        "contact_trials": 0
+      },
+      "current": {
+        "placements": 3,
+        "contact_trials": 0
+      }
+    },
+    "16": {
+      "prior": {
+        "placements": 0,
+        "contact_trials": 1
+      },
+      "current": {
+        "placements": 1,
+        "contact_trials": 0
+      },
+      "recorded_original": {
+        "placements": 2,
+        "contact_trials": 0
+      }
+    },
+    "17": {
+      "prior": {
+        "placements": 6,
+        "contact_trials": 0
+      },
+      "current": {
+        "placements": 6,
+        "contact_trials": 0
+      }
+    }
+  },
+  "paired_trials": {
+    "15": [
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_01",
+        "initial_state_sha256": "ac7195996291d8f5997d8a8787c8a1236cca0198b8801348921c47fbfe26480b",
+        "prior": {
+          "success": false,
+          "phase": "Protected stop",
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 0,
+          "planning_deadline_misses": 2,
+          "planning_switches": 0,
+          "release_s": null,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 19.64399999999999,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_02",
+        "initial_state_sha256": "f73a224dbd7d91d23958df89126f0fc6839cde2fd0efc3197e508249e6f3b1e9",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 2,
+          "planning_switches": 0,
+          "release_s": 29.267999999994657,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 46,
+          "planning_switches": 0,
+          "release_s": 27.071999999995874,
+          "measured_carry_pause_s": 3.9999999999999982
+        }
+      },
+      {
+        "clip": "15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_03",
+        "initial_state_sha256": "0e04d34131fc53730f75a03461e261c83b313e2023d915dd9de6e5ff5653edea",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 1,
+          "planning_switches": 0,
+          "release_s": 31.13999999999362,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 26.507999999996187,
+          "measured_carry_pause_s": 0.0
+        }
+      }
+    ],
+    "16": [
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_bottom",
+        "initial_state_sha256": "7faa36e48a9da0e3592bdd49408b1ff5ba5cf25a052f3ade67d40ee27c96f710",
+        "prior": {
+          "success": false,
+          "phase": "Protected stop",
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": null,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 18.504000000000623,
+          "measured_carry_pause_s": 0.0
+        },
+        "recorded_original": {
+          "success": true,
+          "contact_steps": 0
+        }
+      },
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_middle",
+        "initial_state_sha256": "9bd03520bffdb6cab7a254a625baabb609c9b6ec898486021a9658216c999e2c",
+        "prior": {
+          "success": false,
+          "phase": "Protected stop",
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 966,
+          "planning_deadline_misses": 97,
+          "planning_switches": 0,
+          "release_s": null,
+          "measured_carry_pause_s": 16.599999999999998
+        },
+        "current": {
+          "success": false,
+          "phase": "Complete",
+          "failure": "independent placement check failed",
+          "contact_steps": 0,
+          "planning_deadline_misses": 5,
+          "planning_switches": 0,
+          "release_s": 24.215999999997457,
+          "measured_carry_pause_s": 0.0
+        },
+        "recorded_original": {
+          "success": true,
+          "contact_steps": 0
+        }
+      },
+      {
+        "clip": "16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_top",
+        "initial_state_sha256": "a505c688d804e0f72c15a47cad95c50ae3225814dfa64938656d621d3a7ac63c",
+        "prior": {
+          "success": false,
+          "phase": "Protected stop",
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": null,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": false,
+          "phase": "Protected stop",
+          "failure": "placement was not verified within the execution budget",
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": null,
+          "measured_carry_pause_s": 0.0
+        },
+        "recorded_original": {
+          "success": false,
+          "contact_steps": 0
+        }
+      }
+    ],
+    "17": [
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_01",
+        "initial_state_sha256": "9433ae5457d7fa0feb58fc560e1ea601d3486caf4c9fcbfeb3679efa46a75f14",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 19.64399999999999,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 19.044000000000324,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_02",
+        "initial_state_sha256": "5181d997316113340dfe31a90f02f5680ebb12dc1c83fde8852e5c3b83be0f0c",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 16.836000000001548,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 15.444000000001827,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_03",
+        "initial_state_sha256": "1d6e70d174862378065df450ed93ec8ded71a0d0d500985eefaea5301776740e",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 23.50799999999785,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 23.50799999999785,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_04",
+        "initial_state_sha256": "63025ff26794d3b36bf8572b423101b95d388fbe7eb53c39121fdd494bbe9fb3",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 21.707999999998847,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 21.707999999998847,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_05",
+        "initial_state_sha256": "e77069ded8f733604271785712328743c13f4e06957fbf7b0ed56110c5639de3",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 16.66800000000164,
+          "measured_carry_pause_s": 0.0
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 16.77600000000158,
+          "measured_carry_pause_s": 0.0
+        }
+      },
+      {
+        "clip": "17_unseen_motion_validation/unseen_motion__trial_06",
+        "initial_state_sha256": "55af014e3fe2610bcb015e85886a8d9c6e2ba9b28a4099fd092d4ea394de0176",
+        "prior": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 27.76799999999549,
+          "measured_carry_pause_s": 0.46799999999999997
+        },
+        "current": {
+          "success": true,
+          "phase": "Complete",
+          "failure": null,
+          "contact_steps": 0,
+          "planning_deadline_misses": 0,
+          "planning_switches": 0,
+          "release_s": 27.76799999999549,
+          "measured_carry_pause_s": 0.46799999999999997
+        }
+      }
+    ]
+  }
+}

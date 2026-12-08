@@ -1,0 +1,35 @@
+{
+  "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+  "recordings": [
+    {
+      "clip": {
+        "stage": "16_expanded_obstacle_motion",
+        "name": "expanded_obstacle_motion__yellow_top",
+        "kind": "markerless",
+        "scene": "expanded_obstacle_motion",
+        "mode": "adaptive",
+        "seed": 175058,
+        "trial": 1,
+        "source": "",
+        "yellow_start": "top"
+      },
+      "reference": "fixed",
+      "accepted_for_release": false,
+      "video": "cases/16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_top/failed_attempt.mp4",
+      "video_sha256": "50e86390c5b5d893146f9f52cd3d1a8ee7df5cd9ce9531d22fc25db772f8f7b2",
+      "evidence_directory": "cases/16_expanded_obstacle_motion/expanded_obstacle_motion__yellow_top",
+      "frame_count": 1010,
+      "fps": 30,
+      "decoded_duration_s": 33.66,
+      "initial_state_sha256": "a505c688d804e0f72c15a47cad95c50ae3225814dfa64938656d621d3a7ac63c",
+      "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+      "contact_steps": 0,
+      "final_xy_error_mm": 47.71588196896625,
+      "final_z_error_mm": 250.76780019675505,
+      "final_yaw_error_deg": 0.34455464616321546,
+      "release_s": null,
+      "tray_travel_while_opening_mm": 0.0,
+      "failure": "placement was not verified within the execution budget"
+    }
+  ]
+}

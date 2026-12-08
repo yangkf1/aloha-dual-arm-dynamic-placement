@@ -1,0 +1,30 @@
+{
+  "clip": {
+    "stage": "17_unseen_motion_validation",
+    "name": "unseen_motion__trial_02",
+    "kind": "markerless",
+    "scene": "unseen_motion",
+    "mode": "adaptive",
+    "seed": 729177,
+    "trial": 2,
+    "source": "",
+    "yellow_start": "middle"
+  },
+  "reference": "fixed",
+  "accepted_for_release": false,
+  "video": "cases/17_unseen_motion_validation/unseen_motion__trial_02/failed_attempt.mp4",
+  "video_sha256": "e257da26198c4b581b2227c485c0b51db7d711b249efc19ad181ce6da208ccc1",
+  "evidence_directory": "cases/17_unseen_motion_validation/unseen_motion__trial_02",
+  "frame_count": 1043,
+  "fps": 30,
+  "decoded_duration_s": 34.76,
+  "initial_state_sha256": "5181d997316113340dfe31a90f02f5680ebb12dc1c83fde8852e5c3b83be0f0c",
+  "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+  "contact_steps": 3912,
+  "final_xy_error_mm": 282.1368449619529,
+  "final_z_error_mm": 151.0977439701457,
+  "final_yaw_error_deg": 16.43257089017056,
+  "release_s": null,
+  "tray_travel_while_opening_mm": 0.0,
+  "failure": "placement was not verified within the execution budget"
+}

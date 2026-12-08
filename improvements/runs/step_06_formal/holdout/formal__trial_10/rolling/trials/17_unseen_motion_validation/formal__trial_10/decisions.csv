@@ -1,0 +1,850 @@
+time_s,reason,candidate,feasible,selected,cost_s,remaining_mm,remaining_s,min_margin_mm,rejection
+8.412,Carry and avoid,direct,True,True,1.252453789527699,83.91084949803756,1.1991509476003577,15.693187725845089,
+8.412,Carry and avoid,lateral clearance,True,False,1.2866952023714755,84.21590666106637,1.2020562539149178,11.101764654081359,
+8.412,Carry and avoid,vertical clearance,True,False,1.346153494675956,91.70882142704134,1.2734173469242034,12.931033402845557,
+8.412,Carry and avoid,safe left,False,False,,,,5.247899504882442,predicted clearance
+8.412,Carry and avoid,safe right,True,False,1.3222109339531334,92.19896681378505,1.2780853982265243,21.175306454428664,
+8.412,Carry and avoid,rise,True,False,1.305259104274344,83.63427714950555,1.1965169252333863,7.6692882108092695,
+8.412,Carry and avoid,rise-left,True,False,1.2596678071230167,84.63376167479545,1.2060358254742425,17.842490162626497,
+8.412,Carry and avoid,rise-right,False,False,,,,-1.1755539126854022,predicted clearance
+8.412,Carry and avoid,left,True,False,1.2600499288963924,85.7026937315808,1.2162161307769601,23.117626196511907,
+8.412,Carry and avoid,right,False,False,,,,-5.325795038782777,predicted clearance
+8.508,Carry and avoid,direct,True,True,1.1539261406084587,75.24869954493546,1.1166542813803377,20.9137267905416,
+8.508,Carry and avoid,lateral clearance,True,False,1.2162048858611256,75.40676776828697,1.1181596930313047,15.365126353870009,
+8.508,Carry and avoid,vertical clearance,True,False,1.278060586581354,81.97689506802791,1.1807323339812181,15.2155018016248,
+8.508,Carry and avoid,safe left,True,False,1.3361765223609987,81.87824829687632,1.1797928409226315,6.115098465429472,
+8.508,Carry and avoid,safe right,True,False,1.269782967288631,83.2627874217203,1.1929789278259078,23.75659303679571,
+8.508,Carry and avoid,rise,True,False,1.2267730193312223,74.8678697845628,1.1130273312815504,12.249210799527441,
+8.508,Carry and avoid,rise-left,True,False,1.1999134869961445,75.64687778103699,1.120446455057495,22.477617168115554,
+8.508,Carry and avoid,rise-right,False,False,,,,2.2246220275160407,predicted clearance
+8.508,Carry and avoid,left,True,False,1.209355028293509,76.70250394600676,1.1305000375810168,27.78879454220219,
+8.508,Carry and avoid,right,False,False,,,,-2.3519744120170105,predicted clearance
+8.604,Carry and avoid,direct,True,True,1.0663919520201346,66.60989823246838,1.0343799831663656,25.696936590817412,
+8.604,Carry and avoid,lateral clearance,True,False,1.1053495289918553,66.63069846239317,1.0345780805942209,25.693145710492665,
+8.604,Carry and avoid,vertical clearance,True,False,1.1964821058006772,76.36182206347782,1.1272554482235981,25.68184705860904,
+8.604,Carry and avoid,safe left,True,False,1.220737150262335,76.92106841585245,1.1325816039604995,15.965452686580782,
+8.604,Carry and avoid,safe right,True,False,1.2068263595217015,77.3887513353122,1.1370357270029734,34.85461537530027,
+8.604,Carry and avoid,rise,True,False,1.1018207698536029,66.13925689698306,1.029897684733172,22.790949955570404,
+8.604,Carry and avoid,rise-left,True,False,1.1121305147501384,67.25852052473873,1.040557338330845,33.53850943731705,
+8.604,Carry and avoid,rise-right,True,False,1.153468754340126,67.7733594466937,1.0454605661589875,12.230310000216834,
+8.604,Carry and avoid,left,True,False,1.127049870395875,68.73696154062165,1.0546377289583013,39.13080995385305,
+8.604,Carry and avoid,right,True,False,1.2051504170122218,69.65036011706671,1.063336763019683,7.382076612731645,
+8.7,Carry and avoid,direct,True,True,0.980869385464979,57.896728695988955,0.9513974161522758,30.15957229398357,
+8.7,Carry and avoid,lateral clearance,True,False,1.0218532192381546,57.752828126288094,0.9500269345360771,27.928108391384,
+8.7,Carry and avoid,vertical clearance,True,False,1.121793953309908,68.42594486664294,1.0516756653965995,27.905885750210885,
+8.7,Carry and avoid,safe left,True,False,1.1381654917820367,69.14607566661094,1.0585340539677233,18.706416206801286,
+8.7,Carry and avoid,safe right,True,False,1.1333789300841595,69.58355175653007,1.062700492919334,36.786931161398684,
+8.7,Carry and avoid,rise,True,False,1.0179921206794975,57.34267062175032,0.9461206725880984,25.485195080098595,
+8.7,Carry and avoid,rise-left,True,False,1.0339835404343691,58.933259440995336,0.961269137533289,36.68657024299243,
+8.7,Carry and avoid,rise-right,True,False,1.0630647040029249,59.51603569694844,0.9668193875899852,14.732778318114704,
+8.7,Carry and avoid,left,True,False,1.0545508819255571,60.992703698051,0.9808828923623906,42.627486798931635,
+8.7,Carry and avoid,right,True,False,1.1150540691168096,62.02476088368611,0.9907120084160583,9.943742856574595,
+8.796,Carry and avoid,direct,True,True,0.8986565396274657,49.55892862976262,0.8719897964739298,32.65315956995797,
+8.796,Carry and avoid,lateral clearance,True,False,0.9455626167437868,49.891042276314266,0.8751527835839454,31.942338927933108,
+8.796,Carry and avoid,vertical clearance,True,False,1.0553466168285233,61.629350793510746,0.9869461980334356,32.270021149948164,
+8.796,Carry and avoid,safe left,True,False,1.0614767542243628,62.184610602547025,0.9922343866909241,23.96107665716718,
+8.796,Carry and avoid,safe right,True,False,1.0696243576924327,63.066466653308254,1.000633015745793,40.46242689347433,
+8.796,Carry and avoid,rise,True,False,0.9358304009155937,48.858451417018145,0.8653185849239824,28.40127959864916,
+8.796,Carry and avoid,rise-left,True,False,0.9604994188068491,51.33418358735512,0.8888969865462393,39.91931319325294,
+8.796,Carry and avoid,rise-right,True,False,0.976194293982054,51.922187008361156,0.8944970191272491,18.20498747379222,
+8.796,Carry and avoid,left,True,False,0.9912719544430378,54.43855432694419,0.9184624221613733,44.0360582179868,
+8.796,Carry and avoid,right,True,False,1.0277901203865052,55.36785958447897,0.9273129484236093,13.81359575415217,
+8.892,Carry and avoid,direct,True,True,0.8141566034207065,40.97964073031686,0.7902822926696844,37.369547997871315,
+8.892,Carry and avoid,lateral clearance,True,False,0.8642265752646817,41.621885346425856,0.7963989080611986,38.12581842476297,
+8.892,Carry and avoid,vertical clearance,True,False,0.9869861074384936,54.75303733161261,0.9214574983963106,38.92079885660428,
+8.892,Carry and avoid,safe left,True,False,0.9948498526440438,55.503293540919955,0.9286027956278091,30.599134774367446,
+8.892,Carry and avoid,safe right,True,False,1.0042064470343592,56.4927793252259,0.9380264697640562,45.0,
+8.892,Carry and avoid,rise,True,False,0.8551591696934496,40.67732209590995,0.7874030675800947,34.41185656245238,
+8.892,Carry and avoid,rise-left,True,False,0.8873681805022163,43.92780559487076,0.8183600532844835,45.0,
+8.892,Carry and avoid,rise-right,True,False,0.8965924978657863,44.90944613758519,0.8277090108341447,24.368194056097302,
+8.892,Carry and avoid,left,True,False,0.9305811267257038,48.27836915223833,0.8597939919260793,45.0,
+8.892,Carry and avoid,right,True,False,0.956403973401309,50.23132290601105,0.8783935514858197,19.07981955560907,
+8.988,Carry and avoid,direct,True,True,0.8272585937646871,42.38056779546559,0.8036244551949104,30.30207862602506,
+8.988,Carry and avoid,lateral clearance,True,False,1.0777828589572056,64.31120528902737,1.0124876694193083,43.58711008627673,
+8.988,Carry and avoid,vertical clearance,True,False,1.1575068604050085,72.96016358202479,1.0948587007811885,44.828706990635624,
+8.988,Carry and avoid,safe left,True,False,1.1471791175651245,71.82846625678637,1.084080631017013,39.7303922158888,
+8.988,Carry and avoid,safe right,True,False,1.1766766468520329,74.86835329503862,1.113031936143225,45.0,
+8.988,Carry and avoid,rise,True,False,0.9391499400113805,49.7095229473014,0.8734240280695372,32.26543871458773,
+8.988,Carry and avoid,rise-left,True,False,0.9732260065361875,53.12066644740153,0.9059111090228718,37.29310448181564,
+8.988,Carry and avoid,rise-right,True,False,0.961442506295388,51.965415912471414,0.8949087229759183,28.16094378660691,
+8.988,Carry and avoid,left,True,False,1.0344442380199974,59.552063520965234,0.9671625097234784,33.47605615581303,
+8.988,Carry and avoid,right,True,False,1.0274165535500417,58.36511061692143,0.9558581963516327,19.575708073309716,
+9.084,Carry and avoid,direct,False,False,,,,2.776753577420875,predicted clearance
+9.084,Carry and avoid,lateral clearance,True,False,0.9623169858925807,52.39971624547467,0.8990449166235683,42.83415391918745,
+9.084,Carry and avoid,vertical clearance,True,False,1.0432081202915091,61.21735433475715,0.9830224222357824,43.7327126034648,
+9.084,Carry and avoid,safe left,True,False,1.0740370323778918,64.39107756655177,1.0132483577766835,41.80872241922193,
+9.084,Carry and avoid,safe right,True,False,1.0149270576954013,58.17275387212074,0.9540262273535308,44.859540952412,
+9.084,Carry and avoid,rise,True,True,0.8667311529989011,42.38672588293611,0.8036831036470107,36.2470428058449,
+9.084,Carry and avoid,rise-left,True,False,0.885413550431878,44.17913956362666,0.8207537101297778,39.04942846910307,
+9.084,Carry and avoid,rise-right,True,False,0.8834113236567014,43.98811944871422,0.8189344709401355,32.51007911736653,
+9.084,Carry and avoid,left,True,False,0.9429052157449113,50.24652223282431,0.8785383069792791,30.809390705329523,
+9.084,Carry and avoid,right,True,False,0.9420952922679493,49.810370690736434,0.8743844827689184,21.12275017480074,
+9.18,Carry and avoid,direct,False,False,,,,-12.695707851294577,predicted clearance
+9.18,Carry and avoid,lateral clearance,True,False,0.9457789409703802,50.68429354965707,0.8827075576157817,44.75495090302534,
+9.18,Carry and avoid,vertical clearance,True,False,1.0321944151956501,60.12524259402358,0.9726213580383198,45.0,
+9.18,Carry and avoid,safe left,True,False,1.0578894414305258,62.702210772754285,0.9971639121214694,42.85537007770282,
+9.18,Carry and avoid,safe right,True,False,1.0368131920663126,60.48550179272046,0.9760523980259093,45.0,
+9.18,Carry and avoid,rise,True,True,0.7641721034135829,35.32866245849932,0.7364634519857078,32.961146230422514,
+9.18,Carry and avoid,rise-left,True,False,0.8450498181742535,40.0276853637258,0.7812160510831029,40.27307462942803,
+9.18,Carry and avoid,rise-right,True,False,0.8362894964525874,39.07789096835347,0.7721703901747949,25.93225459847004,
+9.18,Carry and avoid,left,True,False,0.922811614044434,48.3373102072182,0.86035533530684,30.44992261844011,
+9.18,Carry and avoid,right,True,False,0.9207674585225868,46.9109599272069,0.8467710469257801,18.18196048653553,
+9.276,Carry and avoid,direct,True,False,0.7980064701306042,32.55069284304958,0.7100065985052342,13.314295253799541,
+9.276,Carry and avoid,lateral clearance,True,False,0.9087977290676852,46.86211228167236,0.8463058312540225,42.764723808477804,
+9.276,Carry and avoid,vertical clearance,True,False,0.989418549639353,55.67106822496615,0.9302006497615823,41.94571350946555,
+9.276,Carry and avoid,safe left,True,False,1.0240370602074322,59.14411058704761,0.9632772436861677,35.81940314420427,
+9.276,Carry and avoid,safe right,True,False,1.00740499262467,57.38442664100577,0.9465183489619597,45.0,
+9.276,Carry and avoid,rise,True,True,0.7329126081525711,32.10624092826703,0.7057737231263527,28.634032666040838,
+9.276,Carry and avoid,rise-left,True,False,0.8143412429628849,36.84670213460087,0.7509209727104844,36.480956147173515,
+9.276,Carry and avoid,rise-right,True,False,0.8109355615003581,35.71944968975338,0.7401852351405085,19.34721546028291,
+9.276,Carry and avoid,left,True,False,0.881700025371479,44.05009320156525,0.8195246971577643,33.76510638206633,
+9.276,Carry and avoid,right,True,False,0.9395028198902527,42.61345729819065,0.8058424504589586,7.24303705985882,
+9.372,Carry and avoid,direct,False,False,,,,0.9020822546510487,predicted clearance
+9.372,Carry and avoid,lateral clearance,True,False,0.8688453588209383,42.86480886719372,0.8082362749256545,37.62578141685803,
+9.372,Carry and avoid,vertical clearance,True,False,0.966122966506102,53.241564768432454,0.9070625216041187,42.77022811079756,
+9.372,Carry and avoid,safe left,True,False,1.0182779614253334,58.520707289363735,0.9573400694225118,26.320139883814818,
+9.372,Carry and avoid,safe right,True,False,1.0077865979077136,57.38312991442009,0.9465059991849533,45.0,
+9.372,Carry and avoid,rise,True,True,0.7252701908798933,31.34638699071776,0.6985370189592168,28.200182988095847,
+9.372,Carry and avoid,rise-left,True,False,0.8060751715951424,36.01802391489041,0.7430287991894327,35.136382406087506,
+9.372,Carry and avoid,rise-right,True,False,0.8238820174616397,35.18639194515797,0.7351084947157902,14.313142954624603,
+9.372,Carry and avoid,left,True,False,0.8490839662385051,40.67635675439323,0.7873938738513642,31.96010415711663,
+9.372,Carry and avoid,right,False,False,,,,0.6073058073668494,predicted clearance
+9.468,Carry and avoid,direct,False,False,,,,-2.10019345171291,predicted clearance
+9.468,Carry and avoid,lateral clearance,True,False,0.8329371262908569,39.20607213217225,0.7733911631635453,36.542878821736636,
+9.468,Carry and avoid,vertical clearance,True,False,0.9556504720611365,52.18152370926149,0.8969668924691572,39.1462897291502,
+9.468,Carry and avoid,safe left,True,False,0.9967643458410269,55.966292111350036,0.9330123058223814,20.873858083917423,
+9.468,Carry and avoid,safe right,True,False,0.9862159628415834,55.230216797359496,0.9260020647367572,45.0,
+9.468,Carry and avoid,rise,True,True,0.7413245084945245,33.0374723365171,0.7146425936811153,27.189828382617367,
+9.468,Carry and avoid,rise-left,True,False,0.819424172062559,37.42267114838796,0.7564063918894092,40.85170343719183,
+9.468,Carry and avoid,rise-right,True,False,0.8571724917192424,36.84924993232378,0.7509452374507027,11.129058336123391,
+9.468,Carry and avoid,left,True,False,0.8286655716649345,38.5428278989639,0.7670745514187038,33.62444951995454,
+9.468,Carry and avoid,right,False,False,,,,-3.457266887880332,predicted clearance
+9.564,Carry and avoid,direct,False,False,,,,-7.592847373214376,predicted clearance
+9.564,Carry and avoid,lateral clearance,True,False,3.5540307933404893,325.0835323162361,3.49603364110701,37.853189024228236,
+9.564,Carry and avoid,vertical clearance,True,False,3.5834910805130242,328.27319216880977,3.5264113539886646,36.20039771265087,
+9.564,Carry and avoid,safe left,True,False,3.5669461709258363,326.48483047132737,3.5093793378221654,30.34118757750779,
+9.564,Carry and avoid,safe right,True,False,3.5872806490647395,328.153073591232,3.5252673675355424,45.0,
+9.564,Carry and avoid,rise,True,False,3.3266971372421383,299.7905467808451,3.255148064579477,11.037330596254357,
+9.564,Carry and avoid,rise-left,True,False,3.3337791405177426,300.5171814049085,3.262068394332462,19.201740908144366,
+9.564,Carry and avoid,rise-right,True,False,3.387100989682577,299.71816602462854,3.254458724044081,7.438160779248866,
+9.564,Carry and avoid,left,True,True,3.236612646946346,286.4984198034879,3.128556379080837,11.244738789303453,
+9.564,Carry and avoid,right,False,False,,,,-6.06535418044983,predicted clearance
+9.66,Carry and avoid,direct,False,False,,,,-14.106103575170865,predicted clearance
+9.66,Carry and avoid,lateral clearance,True,False,3.3701131367388437,304.1416016425662,3.2965866823101537,16.627040210650577,
+9.66,Carry and avoid,vertical clearance,True,False,3.3772592532952,304.6037342699547,3.3009879454281403,15.75132537119478,
+9.66,Carry and avoid,safe left,True,False,3.372346172995417,303.22435678791055,3.2878510170277195,13.927357686399509,
+9.66,Carry and avoid,safe right,True,False,3.363456061786934,304.29098605558306,3.2980093910055532,19.808360129653575,
+9.66,Carry and avoid,rise,True,False,3.3042432506073216,292.8583423381982,3.189127069887602,9.721311588958587,
+9.66,Carry and avoid,rise-left,True,True,3.2881372183631195,293.7696065148329,3.1978057763317422,14.109985544323814,
+9.66,Carry and avoid,rise-right,True,False,3.307753519914338,291.76709477275153,3.178734235930967,7.807882406248204,
+9.66,Carry and avoid,left,False,False,,,,3.779327975386097,predicted clearance
+9.66,Carry and avoid,right,False,False,,,,-6.197425731660059,predicted clearance
+9.756,Carry and avoid,direct,False,False,,,,-22.38490538726824,predicted clearance
+9.756,Carry and avoid,lateral clearance,True,False,3.405777895193806,309.1254214534309,3.3440516328898178,19.816432830608452,
+9.756,Carry and avoid,vertical clearance,True,False,3.414937134772189,310.03809701847683,3.3527437811283507,18.679564826827548,
+9.756,Carry and avoid,safe left,True,False,3.3939186214109487,304.94023715820407,3.3041927348400386,12.310226345104521,
+9.756,Carry and avoid,safe right,True,False,3.4170170014022583,310.46995885558323,3.3568567510055543,28.164346634202115,
+9.756,Carry and avoid,rise,True,False,3.246886852649055,285.8773060677217,3.122641010168778,8.442298495564382,
+9.756,Carry and avoid,rise-left,True,True,3.189031307133164,286.8922346136965,3.1323069963209185,13.894794171501676,
+9.756,Carry and avoid,rise-right,True,False,3.2591037400680145,285.1764827654198,3.1159665025278076,6.067516081529945,
+9.756,Carry and avoid,left,False,False,,,,-0.2923135626002882,predicted clearance
+9.756,Carry and avoid,right,False,False,,,,-20.24044610798111,predicted clearance
+9.852,Carry and avoid,direct,False,False,,,,-5.643716612794704,predicted clearance
+9.852,Carry and avoid,safe left,True,False,3.3581527297179306,304.28192263887735,3.2979230727512125,21.605750942232827,
+9.852,Carry and avoid,safe right,True,False,3.358860583772868,304.4779059269046,3.2997895802562343,25.828832702854328,
+9.852,Carry and avoid,rise,True,False,3.1564515455667697,279.4114427629158,3.0610613596468172,13.035654653887105,
+9.852,Carry and avoid,rise-left,True,False,3.1112530471732405,280.2295587426626,3.0688529404063107,17.4615230032482,
+9.852,Carry and avoid,rise-right,True,False,3.1597655168363166,279.4985199579838,3.0618906662665117,12.683898248886354,
+9.852,Carry and avoid,left,True,True,3.087927554104425,266.76412862103734,2.940610748771784,6.014157711107429,
+9.852,Carry and avoid,right,False,False,,,,-2.757340377992183,predicted clearance
+9.948,Carry and avoid,direct,False,False,,,,-4.066381861815037,predicted clearance
+9.948,Carry and avoid,lower while advancing,True,False,3.2707977884365063,290.04228904615076,3.1623075147252453,9.81470340848703,
+9.948,Carry and avoid,safe left,True,False,3.3262169190446205,300.29543803633294,3.2599565527269805,17.764684481165776,
+9.948,Carry and avoid,safe right,True,False,3.3388437352165314,302.1206801582705,3.2773398110311476,21.475101919213078,
+9.948,Carry and avoid,rise,False,False,,,,5.856690949682969,predicted clearance
+9.948,Carry and avoid,rise-left,True,False,3.059378213785041,268.506764032374,2.9572072764988,12.67006032630738,
+9.948,Carry and avoid,rise-right,True,False,3.164948791264811,277.06964322142926,3.0387585068707548,8.083389682836618,
+9.948,Carry and avoid,left,True,True,3.037468660839952,266.7634129844039,2.9406039331847986,8.086274325738815,
+9.948,Carry and avoid,right,False,False,,,,1.7041899765289705,predicted clearance
+10.044,Carry and avoid,direct,False,False,,,,2.0410059100241797,predicted clearance
+10.044,Carry and avoid,lower while advancing,False,False,,,,-0.12148241488447314,predicted clearance
+10.044,Carry and avoid,safe left,True,False,3.1392353507882684,274.35569862201214,3.0129114154477348,7.608796624871323,
+10.044,Carry and avoid,safe right,True,False,3.1361994439275342,274.68023518971665,3.016002239902063,8.732600285075568,
+10.044,Carry and avoid,rise,True,False,3.005381094599037,262.2074258023474,2.8972135790699753,10.915561119334713,
+10.044,Carry and avoid,rise-left,True,False,3.00154801273883,262.9214717511448,2.904014016677569,12.97453999305681,
+10.044,Carry and avoid,rise-right,True,False,3.0536545254328264,268.28177758871374,2.9550645484639406,12.137651547920445,
+10.044,Carry and avoid,left,True,True,2.9515591723373595,259.4260245602919,2.8707240434313515,10.038426600704142,
+10.044,Carry and avoid,right,True,False,2.9939870787148957,258.6637312067509,2.863464106730961,7.783487522218094,
+10.14,Carry and avoid,direct,True,True,2.81945368774237,239.05889060323207,2.676751339078401,6.188002890302316,
+10.14,Carry and avoid,lower while advancing,False,False,,,,1.1208233251726596,predicted clearance
+10.14,Carry and avoid,safe left,True,False,3.093270798000062,276.0726103322938,3.029262955545655,18.798794443255108,
+10.14,Carry and avoid,safe right,True,False,3.123357947133084,279.14507571208566,3.0585245305912916,20.338263873630915,
+10.14,Carry and avoid,rise,False,False,,,,,unreachable
+10.14,Carry and avoid,rise-left,False,False,,,,,unreachable
+10.14,Carry and avoid,rise-right,True,False,2.9028157515184825,256.1615978276663,2.8396342650253934,22.741052827592547,
+10.14,Carry and avoid,left,False,False,,,,,unreachable
+10.14,Carry and avoid,right,False,False,,,,,unreachable
+10.236,Carry and avoid,direct,True,True,2.641108211598789,227.24543137895122,2.5642422036090595,10.244800054705697,
+10.236,Carry and avoid,lower while advancing,False,False,,,,-2.3952971317198477,predicted clearance
+10.236,Carry and avoid,safe left,True,False,2.981791086982023,264.09316038379785,2.9151729560361703,18.99387932438658,
+10.236,Carry and avoid,safe right,True,False,2.9720740232754332,263.0672957996617,2.905402817139635,18.272181309077457,
+10.236,Carry and avoid,rise,False,False,,,,,unreachable
+10.236,Carry and avoid,rise-left,False,False,,,,,unreachable
+10.236,Carry and avoid,rise-right,True,False,2.7558419742543343,240.1487538564198,2.68713098910876,20.391990494466327,
+10.236,Carry and avoid,left,False,False,,,,,unreachable
+10.236,Carry and avoid,right,True,False,2.678284437052289,231.60955749767427,2.60580530950166,19.91049135382942,
+10.332,Carry and avoid,direct,True,True,2.494842385043954,214.0346932885064,2.4384256503667276,13.678018472342943,
+10.332,Carry and avoid,lower while advancing,False,False,,,,-0.5711991489480012,predicted clearance
+10.332,Carry and avoid,safe left,True,False,2.8526604447528507,251.34027061836372,2.7937168630320355,23.420669542976793,
+10.332,Carry and avoid,safe right,True,False,2.8684026964830633,252.93398016475305,2.8088950491881244,22.695928508525725,
+10.332,Carry and avoid,rise,False,False,,,,,unreachable
+10.332,Carry and avoid,rise-left,False,False,,,,,unreachable
+10.332,Carry and avoid,rise-right,True,False,2.612304517560876,225.33220556604624,2.5460210053909167,25.82890052325177,
+10.332,Carry and avoid,left,False,False,,,,,unreachable
+10.332,Carry and avoid,right,True,False,2.5645822884558447,220.2361635191363,2.497487271610822,25.73136272724815,
+19.692,Carry and avoid,direct,False,False,,,,-0.6237636244524752,predicted clearance
+19.692,Carry and avoid,lateral clearance,False,False,,,,1.6255335540734106,predicted clearance
+19.692,Carry and avoid,lower while advancing,False,False,,,,2.607246789534709,predicted clearance
+19.692,Carry and avoid,safe left,True,True,3.6772302203637595,333.98096733575227,3.580771117483355,11.65121237568327,
+19.692,Carry and avoid,safe right,False,False,,,,-1.1222665096786988,predicted clearance
+19.692,Carry and avoid,rise,False,False,,,,3.602444753910493,predicted clearance
+19.692,Carry and avoid,rise-left,False,False,,,,1.0167735483252172,predicted clearance
+19.692,Carry and avoid,rise-right,False,False,,,,-11.286160602502079,predicted clearance
+19.692,Carry and avoid,left,False,False,,,,0.8273398709695636,predicted clearance
+19.692,Carry and avoid,right,False,False,,,,-12.345932596500138,predicted clearance
+19.788,Carry and avoid,direct,False,False,,,,-12.87687139425047,predicted clearance
+19.788,Carry and avoid,lateral clearance,False,False,,,,5.415633845415213,predicted clearance
+19.788,Carry and avoid,lower while advancing,False,False,,,,-5.537530980182531,predicted clearance
+19.788,Carry and avoid,safe left,True,True,3.648065360990231,335.4883378936169,3.5951270275582563,13.61892818271903,
+19.788,Carry and avoid,safe right,False,False,,,,-11.365253493205413,predicted clearance
+19.788,Carry and avoid,rise,False,False,,,,-10.34952948706249,predicted clearance
+19.788,Carry and avoid,rise-left,False,False,,,,-12.868610377870265,predicted clearance
+19.788,Carry and avoid,rise-right,False,False,,,,-1.6922611368653042,predicted clearance
+19.788,Carry and avoid,left,False,False,,,,-12.794001883591505,predicted clearance
+19.788,Carry and avoid,right,False,False,,,,-0.4472933628211981,predicted clearance
+19.884,Carry and avoid,direct,False,False,,,,-16.85797978781043,predicted clearance
+19.884,Carry and avoid,lateral clearance,True,True,3.5941469982245926,321.29189805573077,3.4599228386260075,6.918735015064563,
+19.884,Carry and avoid,lower while advancing,False,False,,,,-6.9611294995250566,predicted clearance
+19.884,Carry and avoid,safe left,True,False,3.651207185042626,337.550621975195,3.6147678283351903,17.58686270095002,
+19.884,Carry and avoid,safe right,False,False,,,,-2.693556252628959,predicted clearance
+19.884,Carry and avoid,rise,False,False,,,,-14.485075581977453,predicted clearance
+19.884,Carry and avoid,rise-left,False,False,,,,-14.883065135496427,predicted clearance
+19.884,Carry and avoid,rise-right,False,False,,,,-8.346978818327958,predicted clearance
+19.884,Carry and avoid,left,False,False,,,,-14.894076453418476,predicted clearance
+19.884,Carry and avoid,right,False,False,,,,-5.860153085419588,predicted clearance
+19.98,Carry and avoid,direct,False,False,,,,-25.841545979289435,predicted clearance
+19.98,Carry and avoid,lateral clearance,False,False,,,,5.05467029730354,predicted clearance
+19.98,Carry and avoid,lower while advancing,False,False,,,,-8.237692172281992,predicted clearance
+19.98,Carry and avoid,safe left,True,True,3.679248294899016,335.7334695234092,3.597461614508659,14.611025074739104,
+19.98,Carry and avoid,safe right,False,False,,,,-5.2096678541783685,predicted clearance
+19.98,Carry and avoid,rise,False,False,,,,-26.60705908115286,predicted clearance
+19.98,Carry and avoid,rise-left,False,False,,,,-28.272955654453007,predicted clearance
+19.98,Carry and avoid,rise-right,False,False,,,,-6.414611258225733,predicted clearance
+19.98,Carry and avoid,left,False,False,,,,-27.865841479821558,predicted clearance
+19.98,Carry and avoid,right,False,False,,,,-6.373519982530704,predicted clearance
+20.076,Carry and avoid,direct,False,False,,,,-23.037349249874218,predicted clearance
+20.076,Carry and avoid,lateral clearance,False,False,,,,1.9831383833642664,predicted clearance
+20.076,Carry and avoid,safe left,True,True,3.589877307019112,327.04320996465964,3.5146972377586634,9.809318572110925,
+20.076,Carry and avoid,safe right,False,False,,,,-7.528016328444541,predicted clearance
+20.076,Carry and avoid,rise,False,False,,,,-14.949975047689787,predicted clearance
+20.076,Carry and avoid,rise-left,False,False,,,,-22.2710729545429,predicted clearance
+20.076,Carry and avoid,rise-right,False,False,,,,-6.166026243010596,predicted clearance
+20.076,Carry and avoid,left,False,False,,,,-27.094795241870557,predicted clearance
+20.076,Carry and avoid,right,False,False,,,,-19.368403557240676,predicted clearance
+20.172,Carry and avoid,direct,False,False,,,,0.09083861197203835,predicted clearance
+20.172,Carry and avoid,lateral clearance,False,False,,,,5.531219920362526,predicted clearance
+20.172,Carry and avoid,safe left,True,True,3.5751039520433743,325.227139144023,3.4974013251811717,9.445145184217518,
+20.172,Carry and avoid,safe right,False,False,,,,2.9591853567917865,predicted clearance
+20.172,Carry and avoid,rise,False,False,,,,1.074798083496288,predicted clearance
+20.172,Carry and avoid,rise-left,False,False,,,,-0.67687584472622,predicted clearance
+20.172,Carry and avoid,rise-right,False,False,,,,2.269551901476957,predicted clearance
+20.172,Carry and avoid,left,False,False,,,,0.1063673933353812,predicted clearance
+20.172,Carry and avoid,right,False,False,,,,-0.7584597873887405,predicted clearance
+20.268,Carry and avoid,direct,False,False,,,,-14.657718560319632,predicted clearance
+20.268,Carry and avoid,lateral clearance,False,False,,,,3.8863886452140948,predicted clearance
+20.268,Carry and avoid,safe left,True,True,3.5724206218461916,325.2735062278853,3.4978429164560505,9.89656160554614,
+20.268,Carry and avoid,safe right,False,False,,,,0.14182738890174823,predicted clearance
+20.268,Carry and avoid,rise,False,False,,,,-7.062548988291402,predicted clearance
+20.268,Carry and avoid,rise-left,False,False,,,,-7.5794720191000104,predicted clearance
+20.268,Carry and avoid,rise-right,False,False,,,,-6.637828387568829,predicted clearance
+20.268,Carry and avoid,left,False,False,,,,-9.238956464631014,predicted clearance
+20.268,Carry and avoid,right,False,False,,,,-13.570536044210352,predicted clearance
+20.364,Carry and avoid,direct,False,False,,,,-25.60792208771361,predicted clearance
+20.364,Carry and avoid,lateral clearance,True,True,3.5112941213402884,312.48215583946455,3.376020531804424,6.859434116860755,
+20.364,Carry and avoid,safe left,True,False,3.569558530702499,325.83242039753804,3.503165908547982,11.16232960034344,
+20.364,Carry and avoid,safe right,False,False,,,,0.545312632481594,predicted clearance
+20.364,Carry and avoid,rise,False,False,,,,-14.539664358960493,predicted clearance
+20.364,Carry and avoid,rise-left,False,False,,,,-16.851249496413942,predicted clearance
+20.364,Carry and avoid,rise-right,False,False,,,,-10.913920786309088,predicted clearance
+20.364,Carry and avoid,left,False,False,,,,-20.560638983880885,predicted clearance
+20.364,Carry and avoid,right,False,False,,,,-17.0486885386789,predicted clearance
+20.46,Carry and avoid,direct,False,False,,,,5.091421832547106,predicted clearance
+20.46,Carry and avoid,lateral clearance,True,True,3.454257523046309,311.40307570731545,3.365743578164909,8.377108565102501,
+20.46,Carry and avoid,safe left,True,False,3.581058950184798,324.4139364341638,3.489656537468227,12.874213618875267,
+20.46,Carry and avoid,safe right,False,False,,,,-4.595189501887573,predicted clearance
+20.46,Carry and avoid,rise,False,False,,,,-22.263041957259166,predicted clearance
+20.46,Carry and avoid,rise-left,False,False,,,,-27.257665444253117,predicted clearance
+20.46,Carry and avoid,rise-right,False,False,,,,-15.450715595055398,predicted clearance
+20.46,Carry and avoid,left,False,False,,,,-34.234018605432375,predicted clearance
+20.46,Carry and avoid,right,False,False,,,,-23.03568526041793,predicted clearance
+20.556,Carry and avoid,direct,False,False,,,,-29.421529107383748,predicted clearance
+20.556,Carry and avoid,lateral clearance,False,False,,,,2.3438242009771875,predicted clearance
+20.556,Carry and avoid,safe left,True,True,3.556986194491622,321.63082706677966,3.46315073396933,12.454452522528955,
+20.556,Carry and avoid,safe right,False,False,,,,-7.334688281862809,predicted clearance
+20.556,Carry and avoid,rise,False,False,,,,-20.506753938541518,predicted clearance
+20.556,Carry and avoid,rise-left,False,False,,,,-26.32245932290612,predicted clearance
+20.556,Carry and avoid,rise-right,False,False,,,,-12.583512714541286,predicted clearance
+20.556,Carry and avoid,left,False,False,,,,-31.51885416477204,predicted clearance
+20.556,Carry and avoid,right,False,False,,,,-27.143609610805893,predicted clearance
+20.652,Carry and avoid,direct,False,False,,,,-14.645513775763549,predicted clearance
+20.652,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+20.652,Carry and avoid,safe left,True,True,3.530387875208951,319.914834998342,3.446807952365162,8.641299898086013,
+20.652,Carry and avoid,safe right,False,False,,,,0.5590636016283637,predicted clearance
+20.652,Carry and avoid,rise,False,False,,,,-9.346681044545905,predicted clearance
+20.652,Carry and avoid,rise-left,False,False,,,,-9.8528345058047,predicted clearance
+20.652,Carry and avoid,rise-right,False,False,,,,-7.624884344476931,predicted clearance
+20.652,Carry and avoid,left,False,False,,,,-10.491457939937748,predicted clearance
+20.652,Carry and avoid,right,False,False,,,,-9.231330577414397,predicted clearance
+20.748,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+20.748,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+20.748,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+20.748,Carry and avoid,safe right,False,False,,,,0.3352616894806981,predicted clearance
+20.748,Carry and avoid,rise,False,False,,,,-13.129837876202512,predicted clearance
+20.748,Carry and avoid,rise-left,False,False,,,,-16.827380560988765,predicted clearance
+20.748,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+20.748,Carry and avoid,left,False,False,,,,-22.599044018038793,predicted clearance
+20.748,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+20.748,Carry and avoid,rrt-star-1,False,False,,,,-38.02107107433032,predicted clearance
+20.748,Carry and avoid,rrt-star-3,False,False,,,,-26.534932490115708,predicted clearance
+20.844,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,safe right,False,False,,,,-3.8250289968224176,predicted clearance
+20.844,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,rise-left,False,False,,,,-22.288982039811472,predicted clearance
+20.844,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,left,False,False,,,,-31.80344919760812,predicted clearance
+20.844,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+20.844,Carry and avoid,rrt-star-1,False,False,,,,4.30258580208285,predicted clearance
+20.844,Carry and avoid,rrt-star-4,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,safe right,False,False,,,,-6.870857360041435,predicted clearance
+20.94,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,left,False,False,,,,-30.150573749455013,predicted clearance
+20.94,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+20.94,Carry and avoid,rrt-star-1,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,safe right,False,False,,,,-9.708757765521804,predicted clearance
+21.036,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,rrt-star-1,False,False,,,,,yellow lateral clearance
+21.036,Carry and avoid,rrt-star-5,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,safe right,False,False,,,,-8.07653658695289,predicted clearance
+21.132,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,rrt-star-6,False,False,,,,-16.946812449217667,predicted clearance
+21.132,Carry and avoid,rrt-star-3,False,False,,,,,yellow lateral clearance
+21.132,Carry and avoid,rrt-star-1,False,False,,,,4.657906952586652,predicted clearance
+21.132,Carry and avoid,rrt-star-7,False,False,,,,-6.377332116451501,predicted clearance
+21.924,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+21.924,Carry and avoid,lateral clearance,True,True,3.864528150004256,357.8266061563939,3.807872439584704,48.38730190290668,
+21.924,Carry and avoid,safe left,True,False,3.889826145855815,360.45650972343265,3.8329191402231677,51.011591154487135,
+21.924,Carry and avoid,safe right,True,False,3.8974447001835477,361.2564579278445,3.8405376945509,45.0,
+21.924,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+21.924,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+21.924,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+21.924,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+21.924,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,lateral clearance,True,True,3.8283239015014536,357.52214713614467,3.8049728298680443,53.08170642010627,
+22.02,Carry and avoid,safe left,True,False,3.892494172438863,360.47690542114753,3.8331133849633097,55.78617374859779,
+22.02,Carry and avoid,safe right,True,False,3.8543857306177087,357.57315330744916,3.8054586029280872,45.0,
+22.02,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.02,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.116,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.116,Carry and avoid,lateral clearance,True,True,3.8270064698499997,357.49389845398025,3.804703794799812,58.22861230216054,
+22.116,Carry and avoid,safe left,True,False,3.8919068332234215,360.33217435549943,3.8317349938618994,59.65444413115265,
+22.116,Carry and avoid,safe right,True,False,3.8516727460717592,356.4224369195401,3.794499399233715,57.27661147695994,
+22.116,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.116,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.116,Carry and avoid,rise-right,False,False,,,,,unreachable
+22.116,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.116,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.212,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.212,Carry and avoid,safe left,True,False,3.8860685743855905,359.7002411167932,3.8257165820646972,58.15382152739697,
+22.212,Carry and avoid,safe right,True,False,3.8494427697523568,356.6589713866275,3.7967521084440716,60.71598314536059,
+22.212,Carry and avoid,rise,False,False,,,,,unreachable
+22.212,Carry and avoid,rise-left,True,True,3.6804903956341835,338.34086231535525,3.6222939268129073,41.60174344326517,
+22.212,Carry and avoid,rise-right,False,False,,,,,unreachable
+22.212,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.212,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,safe left,True,False,3.8417889776466945,355.1723552207061,3.78259385924482,54.983906539005424,
+22.308,Carry and avoid,safe right,True,True,3.798006210001101,351.3696120495477,3.74637725761474,45.0,
+22.308,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.308,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.404,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.404,Carry and avoid,safe left,True,False,3.7988759167126642,351.2157165301878,3.7449115860017885,45.0,
+22.404,Carry and avoid,safe right,True,True,3.7745463678282047,352.0461602385776,3.752820573700739,45.0,
+22.404,Carry and avoid,rise,False,False,,,,,unreachable
+22.404,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.404,Carry and avoid,rise-right,False,False,,,,,unreachable
+22.404,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.404,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.5,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.5,Carry and avoid,safe left,True,False,3.769021510576833,348.3781393684665,3.717887041604443,45.0,
+22.5,Carry and avoid,safe right,True,False,3.7649250311083695,350.6917122808389,3.7399210693413227,45.0,
+22.5,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.5,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.5,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+22.5,Carry and avoid,left,True,True,3.616027452447728,331.55457403114104,3.5576626098203907,45.0,
+22.5,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,safe left,True,True,3.7651323648959747,348.07654992238486,3.71501476116557,45.0,
+22.596,Carry and avoid,safe right,True,False,3.796764717447558,350.2786860821144,3.7359874864963274,45.0,
+22.596,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+22.596,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.692,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+22.692,Carry and avoid,safe left,True,False,3.7431086734523378,349.01373292047623,3.723940313528345,45.0,
+22.692,Carry and avoid,safe right,True,False,3.7970941120505968,350.38673799903097,3.7370165523717236,45.0,
+22.692,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+22.692,Carry and avoid,rise-left,True,False,3.6155684842547795,331.48793482602514,3.557027950724049,45.0,
+22.692,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+22.692,Carry and avoid,left,True,True,3.511401820770229,320.2409706586851,3.4499140062731914,31.442967200879504,
+22.692,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+22.788,Carry and avoid,direct,True,False,3.4290451616634536,306.6761719025219,3.320725446690685,10.376159828347802,
+22.788,Carry and avoid,safe left,True,False,3.702316691726275,341.37111888464557,3.6511535131871007,45.0,
+22.788,Carry and avoid,safe right,True,False,3.7609641518615824,346.5526191404723,3.700501134671165,45.0,
+22.788,Carry and avoid,rise,True,False,3.5546103982243675,324.8761198780195,3.4940582845525667,35.28896167133057,
+22.788,Carry and avoid,rise-left,True,False,3.5607244114039753,325.38230471848686,3.4988790925570177,33.09951912153186,
+22.788,Carry and avoid,rise-right,False,False,,,,,unreachable
+22.788,Carry and avoid,left,True,True,3.402062883376379,308.5998016045471,3.339045729567115,12.823263399053223,
+22.788,Carry and avoid,right,True,False,3.426059241527435,311.28324315682625,3.364602315779298,22.918242777349704,
+22.884,Carry and avoid,direct,False,False,,,,-10.38993405493538,predicted clearance
+22.884,Carry and avoid,safe left,True,False,3.4402783140439888,308.45028630467544,3.3376217743302425,11.151386974512123,
+22.884,Carry and avoid,safe right,True,False,3.489134616179947,309.58403265064345,3.3484193585775563,6.177870398637007,
+22.884,Carry and avoid,rise,True,False,3.4449234417782075,308.9692539216768,3.3425643230635886,11.683583765625228,
+22.884,Carry and avoid,rise-left,True,False,3.467630310909967,309.640640060326,3.3489584767650094,9.340214373538588,
+22.884,Carry and avoid,rise-right,True,True,3.4401533140188785,308.8190631513353,3.341133934774622,12.226308545404255,
+22.884,Carry and avoid,left,False,False,,,,-6.823721792160814,predicted clearance
+22.884,Carry and avoid,right,False,False,,,,4.498568571280087,predicted clearance
+22.98,Carry and avoid,direct,False,False,,,,-29.64974630926219,predicted clearance
+22.98,Carry and avoid,safe left,True,True,3.4958443366695193,312.8833836982,3.379841749506667,8.88465268673809,
+22.98,Carry and avoid,safe right,False,False,,,,0.6153981392016048,predicted clearance
+22.98,Carry and avoid,rise,False,False,,,,-2.867480205231962,predicted clearance
+22.98,Carry and avoid,rise-left,False,False,,,,-6.0929004620288785,predicted clearance
+22.98,Carry and avoid,rise-right,False,False,,,,0.636805481026334,predicted clearance
+22.98,Carry and avoid,left,False,False,,,,-27.47466965682782,predicted clearance
+22.98,Carry and avoid,right,False,False,,,,-13.973140384967726,predicted clearance
+23.076,Carry and avoid,direct,False,False,,,,4.098346628002271,predicted clearance
+23.076,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+23.076,Carry and avoid,safe right,False,False,,,,-1.9641438272265874,predicted clearance
+23.076,Carry and avoid,rise,False,False,,,,-10.46878096755928,predicted clearance
+23.076,Carry and avoid,rise-left,False,False,,,,-12.245221225427171,predicted clearance
+23.076,Carry and avoid,rise-right,False,False,,,,-4.587244893590865,predicted clearance
+23.076,Carry and avoid,left,False,False,,,,-30.347154630703287,predicted clearance
+23.076,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+23.076,Carry and avoid,rrt-star-1,False,False,,,,5.740935945778874,predicted clearance
+23.076,Carry and avoid,rrt-star-17,False,False,,,,-39.67137380397549,predicted clearance
+23.076,Carry and avoid,rrt-star-4,False,False,,,,-26.96207784684952,predicted clearance
+23.076,Carry and avoid,rrt-star-13,False,False,,,,,yellow lateral clearance
+23.172,Carry and avoid,direct,False,False,,,,-19.45345116970456,predicted clearance
+23.172,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+23.172,Carry and avoid,safe right,False,False,,,,-5.521471762788812,predicted clearance
+23.172,Carry and avoid,rise,False,False,,,,-8.0372087289224,predicted clearance
+23.172,Carry and avoid,rise-left,False,False,,,,-12.998742555013438,predicted clearance
+23.172,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+23.172,Carry and avoid,left,False,False,,,,-21.262743544300715,predicted clearance
+23.172,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+23.172,Carry and avoid,rrt-star-1,False,False,,,,-33.24068476887701,predicted clearance
+23.172,Carry and avoid,rrt-star-14,False,False,,,,-38.194065516966404,predicted clearance
+23.268,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,safe right,False,False,,,,-4.933980577691371,predicted clearance
+23.268,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,rise-left,False,False,,,,-2.836020388493933,predicted clearance
+23.268,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,left,False,False,,,,-15.659411156738495,predicted clearance
+23.268,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,rrt-star-1,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,rrt-star-3,False,False,,,,,yellow lateral clearance
+23.268,Carry and avoid,rrt-star-13,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,safe right,True,True,3.5067737023421,319.7010569480575,3.444771970933881,31.910345512929027,
+23.892,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+23.892,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,lateral clearance,True,False,3.5008303864826416,319.89693387249355,3.4466374654523197,23.966777285662882,
+23.988,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,safe left,True,False,3.504046909798851,319.29047014538475,3.4408616204322358,20.13747368719631,
+23.988,Carry and avoid,safe right,True,True,3.470832695818503,319.2454606440899,3.4404329585151423,40.87602410991719,
+23.988,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+23.988,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,lateral clearance,True,False,3.496105873671475,318.7555402055709,3.4357670495768655,36.89503768548649,
+24.084,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,safe left,True,False,3.5062240004692913,319.7882951829552,3.44560281126624,37.40044845801393,
+24.084,Carry and avoid,safe right,True,True,3.4768406750460157,319.6845363175083,3.444614631595317,45.0,
+24.084,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+24.084,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,lateral clearance,True,False,3.494580220713299,318.78138056164676,3.4360131482061593,44.04208020106452,
+24.18,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,safe left,True,False,3.507394266591098,320.04075504073603,3.4480071908641525,44.102597552948,
+24.18,Carry and avoid,safe right,True,True,3.4767638509805923,319.73617552085483,3.445106433531951,45.0,
+24.18,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+24.18,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+24.276,Carry and avoid,direct,True,True,3.214883005678563,289.0133658221588,3.152508245925322,40.620257668665325,
+24.276,Carry and avoid,lateral clearance,True,False,3.5042905608989363,319.89001886361103,3.446571608224867,64.8429002708073,
+24.276,Carry and avoid,safe left,True,False,3.520336653522355,321.5087479475293,3.461988075690755,64.46557338542432,
+24.276,Carry and avoid,safe right,True,False,3.4824857720039097,320.58330616466253,3.4531743444253573,57.2082468592045,
+24.276,Carry and avoid,rise,True,False,3.351055387483361,303.49564946694727,3.2904347568280694,45.0,
+24.276,Carry and avoid,rise-left,True,False,3.3502345535654534,303.2404018984993,3.2880038276047547,45.0,
+24.276,Carry and avoid,rise-right,True,False,3.359276907091072,304.45610159880516,3.2995819199886207,58.039303319126645,
+24.276,Carry and avoid,left,True,False,3.2457993743468485,291.8843049584492,3.1798505234138017,44.141361932297436,
+24.276,Carry and avoid,right,True,False,3.290198232484533,297.01168136341187,3.2286826796515418,45.0,
+24.372,Carry and avoid,direct,True,True,3.064156858885027,276.76365071962624,3.0358442925678686,32.191014524226524,
+24.372,Carry and avoid,lateral clearance,True,False,3.3976984826053487,308.87828157846786,3.341697919794932,57.97214877383687,
+24.372,Carry and avoid,safe left,True,False,3.4163224685373446,310.83399860032273,3.36032379619355,57.04535298975015,
+24.372,Carry and avoid,safe right,True,False,3.4934724344404713,318.05014528439153,3.429049002708491,49.47549596409548,
+24.372,Carry and avoid,rise,True,False,3.3030452419154956,298.4631734532036,3.242506413840034,58.724626562296905,
+24.372,Carry and avoid,rise-left,True,False,3.302483818184293,298.22099983038555,3.240199998384624,56.34504090820021,
+24.372,Carry and avoid,rise-right,True,False,3.3100964871367036,299.2692437489048,3.2501832737990934,60.89035055789177,
+24.372,Carry and avoid,left,True,False,3.1526697400991566,282.00035333605285,3.085717650819551,37.09949415952994,
+24.372,Carry and avoid,right,True,False,3.1888218473365724,286.2954663377576,3.126623488931025,45.0,
+24.468,Carry and avoid,direct,True,True,2.9415840231354435,263.7519194468547,2.9119230423509967,24.19512638618669,
+24.468,Carry and avoid,lateral clearance,True,False,3.1016946834955688,276.93824706670375,3.0375071149209885,36.467026652803035,
+24.468,Carry and avoid,safe left,True,False,3.1111325569801567,278.0687254548865,3.0482735757608235,33.649289550633924,
+24.468,Carry and avoid,safe right,True,False,3.1669277263555005,283.9272857156267,3.1040693877678733,31.158808475119606,
+24.468,Carry and avoid,rise,True,False,3.128976075290835,279.7702707420425,3.0644787689718336,50.48519533165856,
+24.468,Carry and avoid,rise-left,True,False,3.142885512386926,281.1682537456293,3.0777928928155167,49.17230899329909,
+24.468,Carry and avoid,rise-right,True,False,3.115694394698072,278.30529862116236,3.0505266535348796,51.88739657907218,
+24.468,Carry and avoid,left,True,False,3.0295341489968215,269.0321178067721,2.9622106457787813,30.25032820259574,
+24.468,Carry and avoid,right,True,False,3.0263134006333914,268.7271118098913,2.959305826760869,36.552177774983555,
+24.564,Carry and avoid,direct,True,True,2.829171161727552,250.6556838553902,2.7871969890989545,17.534617990265776,
+24.564,Carry and avoid,lateral clearance,True,False,3.122420080570162,279.1034955639628,3.058128529180598,39.33596783078973,
+24.564,Carry and avoid,safe left,True,False,3.134524172976571,280.82388559457615,3.074513196138821,35.86499109697383,
+24.564,Carry and avoid,safe right,True,False,3.178371747270791,285.59389501462766,3.119941857282168,31.696535983148546,
+24.564,Carry and avoid,rise,True,False,3.0613110702983777,272.8984160792692,2.9990325340882786,44.44118092483357,
+24.564,Carry and avoid,rise-left,True,False,3.0610478113607287,272.8151943664247,2.998239946346902,42.81427469738261,
+24.564,Carry and avoid,rise-right,True,False,3.0578504974779617,272.42842360699063,2.994556415304673,46.42150133591884,
+24.564,Carry and avoid,left,True,False,2.902585064656774,255.73139689758096,2.835537113310295,24.054419854791494,
+24.564,Carry and avoid,right,True,False,2.8996560867198617,255.2474457877144,2.8309280551210896,30.298812533622808,
+24.66,Carry and avoid,direct,True,True,2.740725068825149,239.14174349756235,2.6775404142624986,12.634155162771554,
+24.66,Carry and avoid,lateral clearance,True,False,3.0458799074603777,271.23729402661263,2.9832123240629773,33.0552334554213,
+24.66,Carry and avoid,safe left,True,False,3.062194595864641,273.3263061120385,3.003107677257509,30.612890966529,
+24.66,Carry and avoid,safe right,True,False,3.1292001926320197,280.3168284923202,3.06968408087924,24.97894112571723,
+24.66,Carry and avoid,rise,True,False,2.962741650981167,262.63924483036277,2.90132614124155,38.956031725655826,
+24.66,Carry and avoid,rise-left,True,False,2.9679204499642364,263.1034438499638,2.9057470842853697,37.401283820099025,
+24.66,Carry and avoid,rise-right,True,False,2.9605160281883744,262.29712439936424,2.8980678514225167,40.756100024192236,
+24.66,Carry and avoid,left,True,False,2.8131820953722015,245.75291734895217,2.7405039747519253,19.809230013605237,
+24.66,Carry and avoid,right,True,False,2.8020818918863153,245.1356405333156,2.734625147936339,24.76008509473557,
+24.756,Carry and avoid,direct,True,True,2.633373096466472,226.50672081785098,2.557206864931914,10.387295705771182,
+24.756,Carry and avoid,lateral clearance,True,False,2.929222904342363,259.05362917051593,2.8671774206715805,25.58217467845102,
+24.756,Carry and avoid,safe left,True,False,2.942629527240311,260.76448153272946,2.8834712526926616,23.283894394418276,
+24.756,Carry and avoid,safe right,True,False,3.0180636608565687,267.7702736994167,2.9501930828515874,18.687127212765095,
+24.756,Carry and avoid,rise,True,False,2.8419166718345124,250.01306302213732,2.781076790687022,34.65692771311269,
+24.756,Carry and avoid,rise-left,True,False,2.847306057567145,250.49918428485296,2.7857065169985997,33.661230800644105,
+24.756,Carry and avoid,rise-right,True,False,2.8399437418135274,249.69778221086813,2.778074116293982,35.907671788165324,
+24.756,Carry and avoid,left,True,False,2.6956891194642996,233.1512841458735,2.6204884204368906,18.61668335258425,
+24.756,Carry and avoid,right,True,False,2.6853341444939063,232.5462716438986,2.614726396608558,20.913889805037694,
+24.852,Carry and avoid,direct,True,True,2.503104860160777,212.8252636526629,2.426907272882504,10.290891586300713,
+24.852,Carry and avoid,lateral clearance,True,False,2.8086841370423477,245.69831669892324,2.7399839685611735,19.263873594337692,
+24.852,Carry and avoid,safe left,True,False,2.8244936706449835,247.12800706459709,2.753600067281877,17.382526922670102,
+24.852,Carry and avoid,safe right,True,False,2.905211164124763,254.239226928195,2.8213259707447143,14.327759396596445,
+24.852,Carry and avoid,rise,True,False,2.7115543436812897,236.38584229030351,2.6512937360981286,32.18211626938024,
+24.852,Carry and avoid,rise-left,True,False,2.7172281933376663,236.90136274710758,2.656203454734358,31.874051576146798,
+24.852,Carry and avoid,rise-right,True,False,2.709749199993068,236.0885339561399,2.6484622281537136,32.74082702021697,
+24.852,Carry and avoid,left,True,False,2.5655760763288904,219.586604693157,2.4913009970776856,18.737155246241684,
+24.852,Carry and avoid,right,True,False,2.5598523893534133,219.0471203228622,2.486163050693926,19.235223495342428,
+24.948,Carry and avoid,direct,True,True,2.383788801993886,200.66888473831176,2.3111322356029693,10.741698802815794,
+24.948,Carry and avoid,lateral clearance,True,False,2.708152579982581,233.82050476431726,2.626861950136355,15.285051898104113,
+24.948,Carry and avoid,safe left,True,False,2.7222632063066996,235.06334645123627,2.638698537630822,14.171018194848465,
+24.948,Carry and avoid,safe right,True,False,2.7946135313402314,242.17738702706427,2.7064513050196597,13.35256662425048,
+24.948,Carry and avoid,rise,True,False,2.595851580189888,224.29967825765743,2.5361874119776897,32.29385337496173,
+24.948,Carry and avoid,rise-left,True,False,2.601731113993157,224.8368169627438,2.541303018692798,32.29385337496173,
+24.948,Carry and avoid,rise-right,True,False,2.5943226681192666,224.03144698452644,2.5336328284240612,32.29385337496173,
+24.948,Carry and avoid,left,True,False,2.448570640891887,207.5083250610176,2.3762697624858817,19.25118933047655,
+24.948,Carry and avoid,right,True,False,2.4431507500936527,206.9796405512046,2.3712346719162345,19.715251020872863,
+25.044,Carry and avoid,direct,True,True,2.298325570331171,188.45685624957443,2.1948272023768993,6.459410894931683,
+25.044,Carry and avoid,lateral clearance,True,False,2.6221893897396646,221.88917584295416,2.513230246123373,10.061439008950511,
+25.044,Carry and avoid,safe left,True,False,2.6331241176281868,222.94948397538042,2.5233284188131466,9.60394687729263,
+25.044,Carry and avoid,safe right,True,False,2.7014355361784315,230.0561938902321,2.5910113703831628,9.58210280883054,
+25.044,Carry and avoid,rise,True,False,2.4793359870642013,212.1294025933318,2.420280024698398,27.97085144082137,
+25.044,Carry and avoid,rise-left,True,False,2.4854466927345498,212.6908856881592,2.4256274827443733,27.97085144082137,
+25.044,Carry and avoid,rise-right,True,False,2.478125983737244,211.89477032483805,2.4180454316651243,27.97085144082137,
+25.044,Carry and avoid,left,True,False,2.3474147207421487,195.35677210935768,2.2605406867557876,14.962442131032178,
+25.044,Carry and avoid,right,True,False,2.3411556716188477,194.8336595940053,2.2555586628000506,15.428892545347573,
+25.14,Carry and avoid,direct,False,False,,,,5.701012504598007,predicted clearance
+25.14,Carry and avoid,lateral clearance,True,False,2.512542577871486,209.95084441010073,2.399531851524769,9.307389160203183,
+25.14,Carry and avoid,safe left,True,False,2.5197072166032366,210.8838770104269,2.40841787628978,9.29507063881857,
+25.14,Carry and avoid,safe right,True,False,2.5882475550292248,218.05038220851728,2.4766703067477835,9.324603208768156,
+25.14,Carry and avoid,rise,True,False,2.363562603674046,200.04188291294972,2.3051607896471404,27.21504248689724,
+25.14,Carry and avoid,rise-left,True,False,2.369972750383689,200.63458782836847,2.310805598365414,27.21504248689724,
+25.14,Carry and avoid,rise-right,True,False,2.362628525879371,199.83645470658806,2.303204330538934,27.21504248689724,
+25.14,Carry and avoid,left,True,False,2.2356882564939347,183.3241180849389,2.145943981761323,14.207703112045944,
+25.14,Carry and avoid,right,True,True,2.229665377660983,182.84269762991852,2.1413590250468433,14.67133897648884,
+25.236,Carry and avoid,direct,True,False,2.1057670664851713,166.90011097677424,1.989524866445469,9.272726659033683,
+25.236,Carry and avoid,lateral clearance,True,False,2.5074103392307943,209.5226977177592,2.395454263978659,9.72376711471394,
+25.236,Carry and avoid,safe left,True,False,2.530948033012508,212.69304288963426,2.4256480275203263,10.39967951862915,
+25.236,Carry and avoid,safe right,True,False,2.441690924027777,204.32163063503833,2.34592029176227,10.998867373350137,
+25.236,Carry and avoid,rise,True,False,2.26897359774184,189.93247728059052,2.208880736005624,34.92996422597002,
+25.236,Carry and avoid,rise-left,True,False,2.24575623699186,187.46212445504653,2.1853535662385384,34.92996422597002,
+25.236,Carry and avoid,rise-right,True,False,2.28838091985507,191.88505764014923,2.227476739429993,34.92996422597002,
+25.236,Carry and avoid,left,True,False,2.094921698208777,169.0482275967672,2.0099831199692115,14.930254051735577,
+25.236,Carry and avoid,right,True,True,2.055849375505516,168.5916065932213,2.0056343485068693,15.931425554805909,
+25.332,Carry and avoid,direct,True,False,1.986885791883602,152.72224577746243,1.8544975788329756,7.36723396782403,
+25.332,Carry and avoid,lateral clearance,True,False,2.285749946345283,186.77388638122997,2.1787989179164757,10.280638231618692,
+25.332,Carry and avoid,safe left,True,False,2.290230194851667,186.90377247758934,2.1800359283579938,9.83175859322681,
+25.332,Carry and avoid,safe right,True,False,2.253424633732965,183.3585189359916,2.1462716089142058,10.25478188118971,
+25.332,Carry and avoid,rise,True,False,2.139946978744827,176.12213188391362,2.0773536369896535,33.87709209779667,
+25.332,Carry and avoid,rise-left,True,False,2.125458198516303,174.5972651921487,2.062831097068083,32.70838497464808,
+25.332,Carry and avoid,rise-right,True,False,2.1591179418943938,178.09656035817892,2.096157717696942,33.87709209779667,
+25.332,Carry and avoid,left,True,False,2.041104214261093,163.25695497209676,1.9548281425913978,14.766307412265881,
+25.332,Carry and avoid,right,True,True,1.920984493841472,154.75108167167124,1.873819825444488,17.259234671625613,
+25.428,Carry and avoid,direct,True,False,1.8663069110578905,143.32350753468603,1.7649857860446292,11.726068143863982,
+25.428,Carry and avoid,lateral clearance,True,False,2.1540884222826664,174.99621155626158,2.06663058625011,13.114543452667855,
+25.428,Carry and avoid,safe left,True,False,2.164221958697322,175.077608719821,2.0674057973316287,11.7634679771563,
+25.428,Carry and avoid,safe right,True,False,2.130135390387676,172.16672855174065,2.039683129064197,12.358418490770545,
+25.428,Carry and avoid,rise,True,False,2.0228095498676013,163.9732325352739,1.9616498336692754,37.269070044579664,
+25.428,Carry and avoid,rise-left,True,False,1.9322244919540568,154.27341590975084,1.8692706277119129,36.558870216171854,
+25.428,Carry and avoid,rise-right,True,False,2.038337671899817,165.48346795655428,1.97603302815766,37.269070044579664,
+25.428,Carry and avoid,left,True,False,1.8748056551595964,146.6108916086224,1.796294205796404,16.438867377684964,
+25.428,Carry and avoid,right,True,True,1.8486570849794102,147.5736378869017,1.8054632179704924,17.033638955402107,
+25.524,Carry and avoid,direct,True,False,1.7335166984656472,128.8681708847402,1.627315913188002,10.695220538758418,
+25.524,Carry and avoid,safe left,True,False,2.122837659137521,171.22451663604843,2.0307096822480806,12.533536822132167,
+25.524,Carry and avoid,safe right,True,False,2.080398679698645,167.60362745264032,1.9962250233584795,13.158554791725244,
+25.524,Carry and avoid,rise,True,False,1.9326141202268536,154.68745978407654,1.8732139027054906,37.585906428168876,
+25.524,Carry and avoid,rise-left,True,False,1.9304911082025684,154.4572848408948,1.8710217603894743,37.585906428168876,
+25.524,Carry and avoid,rise-right,True,False,1.9449155917456702,155.84137482999742,1.884203569809499,37.585906428168876,
+25.524,Carry and avoid,left,True,True,1.7283779374929191,132.479642939724,1.6617108851402285,21.138495349084284,
+25.524,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+25.62,Carry and avoid,direct,True,False,1.6364304336458817,121.24377860041488,1.5547026533372845,15.206136584033663,
+25.62,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+25.62,Carry and avoid,safe right,True,False,1.9708144145820843,156.2539831251571,1.888133172620544,14.226649643007573,
+25.62,Carry and avoid,rise,True,False,1.8195540340050838,142.7681675397433,1.7596968337118413,41.11286053105431,
+25.62,Carry and avoid,rise-left,True,False,1.827792957923964,143.55265364832792,1.7671681299840754,41.11286053105431,
+25.62,Carry and avoid,rise-right,True,False,1.824698960268246,143.27030668399706,1.7644791112761626,41.11286053105431,
+25.62,Carry and avoid,left,True,True,1.6290711174021382,125.83268901864415,1.5984065620823253,20.86509121159147,
+25.62,Carry and avoid,right,True,False,1.6548883116714945,124.9220642600118,1.5897339453334456,21.036246633261452,
+25.716,Carry and avoid,direct,True,True,1.494039994004266,106.33158671050083,1.412681778195246,15.20074188646807,
+25.716,Carry and avoid,safe left,True,False,1.835197747439848,143.25474482011813,1.764330903048744,15.756883741275264,
+25.716,Carry and avoid,safe right,True,False,1.9175821288821042,150.44579198013224,1.8328170664774501,14.046528012543469,
+25.716,Carry and avoid,rise,True,False,1.7301103261969109,133.43447817042693,1.6708045540040661,40.914796978874065,
+25.716,Carry and avoid,rise-left,True,False,1.7390564824396482,134.26609538660875,1.6787247179677025,40.92824730074673,
+25.716,Carry and avoid,rise-right,True,False,1.730482379283854,133.50431831966432,1.6714696982825177,40.914796978874065,
+25.716,Carry and avoid,left,True,False,1.5139678933754395,113.77404402276818,1.4835623240263636,27.78784366265538,
+25.716,Carry and avoid,right,True,False,1.5878711070670002,118.41751799682247,1.5277858856840236,24.001055965192364,
+25.812,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+25.812,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+25.812,Carry and avoid,safe right,True,False,1.7836540788571595,134.50920076874013,1.6810400073213345,10.637399748286091,
+25.812,Carry and avoid,rise,True,False,1.5802811569460307,117.9717359596067,1.5235403424724447,22.161099106658213,
+25.812,Carry and avoid,rise-left,True,False,1.5906215158556012,119.00766094413933,1.5334062947060891,22.703141317442444,
+25.812,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+25.812,Carry and avoid,left,True,True,1.4362757938208006,102.12859783741945,1.3726533127373282,26.543782862087735,
+25.812,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+25.908,Carry and avoid,direct,False,False,,,,4.943163759276434,predicted clearance
+25.908,Carry and avoid,lower while advancing,False,False,,,,0.2882517001549789,predicted clearance
+25.908,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+25.908,Carry and avoid,safe right,True,False,2.1106325745891636,171.29389115600534,2.0313703919619557,14.941178056424517,
+25.908,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+25.908,Carry and avoid,rise-left,True,False,1.898958807884689,150.73270030478272,1.8355495267122164,33.9146067294758,
+25.908,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+25.908,Carry and avoid,left,True,True,1.864084278376502,150.75252466194547,1.8357383301137666,33.87017008953239,
+25.908,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,safe right,True,False,2.0353841391393575,165.75300122158285,1.9786000116341222,23.944893038049393,
+26.004,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,rise-left,True,False,1.8436433223556696,145.0264336121312,1.7812041296393448,41.80027162197941,
+26.004,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.004,Carry and avoid,left,True,True,1.8107865402753014,145.24420648567934,1.7832781570064702,41.842590821602606,
+26.004,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,safe right,True,False,1.9853228791520758,160.48152826652597,1.9283955073002477,33.991858348801486,
+26.1,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,rise-left,True,False,1.7974262488048687,140.23836862346894,1.7356035106997045,41.56568700690684,
+26.1,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.1,Carry and avoid,left,True,True,1.7644360674388513,140.44265371912996,1.7375490830393328,41.56568509869098,
+26.1,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,safe right,True,True,1.9408254178646163,155.74249593784563,1.8832618660747205,48.564552653975454,
+26.196,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+26.196,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.292,Carry and avoid,direct,True,False,1.6562420369424813,126.16365822104711,1.6015586497242582,45.8137940226261,
+26.292,Carry and avoid,lateral clearance,True,False,1.8940125632127673,151.502264434864,1.8428787089034668,53.758637927437086,
+26.292,Carry and avoid,lower while advancing,True,True,1.6522748823450197,125.50195758382002,1.5952567388935242,46.65252727643125,
+26.292,Carry and avoid,safe left,True,False,1.9076898485254015,152.9732775074161,1.8568883572134869,49.17494634798046,
+26.292,Carry and avoid,safe right,True,False,1.8786922671388637,152.84083358635093,1.8556269865366755,58.87470878019326,
+26.292,Carry and avoid,rise,True,False,1.8044828040168186,141.5822185066403,1.7484020810156218,58.89176276775308,
+26.292,Carry and avoid,rise-left,True,False,1.779840436091907,138.59663115439898,1.7199679157561811,58.919732952735444,
+26.292,Carry and avoid,rise-right,True,False,1.8506851905777288,146.7686227756279,1.7977964073869326,58.868596165948205,
+26.292,Carry and avoid,left,True,False,1.787132320421155,139.33720637242826,1.727021013070745,58.91973295252948,
+26.292,Carry and avoid,right,True,False,1.84603651738355,146.25441298153325,1.7928991712526976,58.86859616584787,
+26.388,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.388,Carry and avoid,lateral clearance,True,False,1.7750700303712752,139.2754644158539,1.7264329944367036,53.84161565063854,
+26.388,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.388,Carry and avoid,safe left,True,False,1.8243051144846845,144.37237174530114,1.774974969002868,46.242119726663155,
+26.388,Carry and avoid,safe right,True,False,1.8442001080274342,145.80100643293406,1.7885810136469913,62.66575294599795,
+26.388,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.388,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+26.388,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.388,Carry and avoid,left,True,True,1.6982831128644469,130.22159610311306,1.6402056771725055,67.35539503094651,
+26.388,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,safe right,True,True,1.8692694084974701,148.35995393539523,1.8129519422418592,69.2534600514488,
+26.484,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,left,False,False,,,,,yellow lateral clearance
+26.484,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,safe right,True,False,1.8526484580152038,150.13377074845815,1.8298454356996015,72.62247280785847,
+26.58,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,rise-left,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.58,Carry and avoid,left,True,True,1.6720610027464056,127.52641006661264,1.6145372387296444,69.23759758339746,
+26.58,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,direct,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,lower while advancing,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,safe left,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,safe right,True,False,1.8177353637864941,143.17167176427205,1.7635397310883052,68.84904939118958,
+26.676,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,rise-left,True,False,1.6320760646626329,123.08104702909115,1.5722004478961065,74.30813848604367,
+26.676,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.676,Carry and avoid,left,True,True,1.6091418515841447,124.36237381069657,1.584403560101872,74.23541683827622,
+26.676,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.772,Carry and avoid,direct,True,False,1.4350171443943245,102.82048466460013,1.3792427110914298,53.959600637655214,
+26.772,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.772,Carry and avoid,lower while advancing,True,True,1.4324558743194344,102.30478958496732,1.3743313293806412,54.528955998527664,
+26.772,Carry and avoid,safe left,True,False,1.6583681644877817,126.33771477070033,1.603216331149527,72.2948028091568,
+26.772,Carry and avoid,safe right,True,False,1.8057333521762624,141.65404230759052,1.749086117215148,75.77880180351319,
+26.772,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.772,Carry and avoid,rise-left,True,False,1.6095036556632991,120.55549165795328,1.5481475395995554,81.49028947746798,
+26.772,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.772,Carry and avoid,left,True,False,1.5921339211879324,122.43762281676494,1.5660725982549044,81.0926841271555,
+26.772,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.868,Carry and avoid,direct,True,False,1.3473179063001253,93.67265364119548,1.2921205108685285,50.72719074787146,
+26.868,Carry and avoid,lateral clearance,False,False,,,,,yellow lateral clearance
+26.868,Carry and avoid,lower while advancing,True,True,1.2968409214355419,91.7191082290174,1.2735153164668325,52.293366956039165,
+26.868,Carry and avoid,safe left,True,False,1.5989974557852922,120.56499816309521,1.5482380777437639,65.69104963658953,
+26.868,Carry and avoid,safe right,True,False,1.684790950157699,129.21157307775508,1.6305864102643342,73.6085201783389,
+26.868,Carry and avoid,rise,False,False,,,,,yellow lateral clearance
+26.868,Carry and avoid,rise-left,True,False,1.5462303642481907,113.83494505169342,1.4841423338256519,86.13529872719987,
+26.868,Carry and avoid,rise-right,False,False,,,,,yellow lateral clearance
+26.868,Carry and avoid,left,True,False,1.5652816409873134,115.89865429859839,1.5037967076056988,85.88068445610476,
+26.868,Carry and avoid,right,False,False,,,,,yellow lateral clearance
+26.964,Carry and avoid,direct,True,False,1.2566715808524407,84.19323934526595,1.2018403747168187,50.422866916493824,
+26.964,Carry and avoid,lateral clearance,True,False,1.3267919440720735,91.35081920100671,1.2700078019143497,60.096617707128836,
+26.964,Carry and avoid,lower while advancing,True,True,1.1894974473019775,80.37873163822658,1.1655117298878723,54.90095674216352,
+26.964,Carry and avoid,safe left,True,False,1.4247330007321004,102.04664856050618,1.3718728434333922,48.149909440752566,
+26.964,Carry and avoid,safe right,True,False,1.4343027661894214,102.92023177143238,1.3801926835374512,58.78207846828767,
+26.964,Carry and avoid,rise,True,False,1.3122272320785733,89.74304129211704,1.2546956313534956,65.32225066409663,
+26.964,Carry and avoid,rise-left,True,False,1.3433002459868015,92.83016229397919,1.2840967837521826,74.18536114888227,
+26.964,Carry and avoid,rise-right,True,False,1.3196364459716146,90.37996856340469,1.2607616053657589,61.19565870924042,
+26.964,Carry and avoid,left,True,False,1.3736259085273428,95.93280183855613,1.3136457317957726,76.74805037204013,
+26.964,Carry and avoid,right,True,False,1.3341256055833537,91.77481301304654,1.2740458382194908,60.04237721234885,
+27.06,Carry and avoid,direct,True,False,1.1604138657621792,74.11437150569941,1.1058511571971374,53.529175692662534,
+27.06,Carry and avoid,lateral clearance,True,False,1.3005392809956284,88.63393261210607,1.2441326915438673,70.72404956304747,
+27.06,Carry and avoid,vertical clearance,True,False,1.3874760068319079,98.40601738365396,1.3372001655586092,59.69991107944212,
+27.06,Carry and avoid,lower while advancing,True,True,1.0888630993637927,69.78906885855112,1.0646577986528678,60.09543582961177,
+27.06,Carry and avoid,safe left,True,False,1.406461974907192,100.19429003413238,1.3542313336584038,53.42619329099914,
+27.06,Carry and avoid,safe right,True,False,1.3940782122466078,98.92245885762533,1.342118655786908,67.05041675165037,
+27.06,Carry and avoid,rise,True,False,1.2877544574703392,87.24411938345307,1.2308963750805055,75.94368354843208,
+27.06,Carry and avoid,rise-left,True,False,1.3181743665018306,90.47888436759644,1.2617036606437755,77.63963975850953,
+27.06,Carry and avoid,rise-right,True,False,1.319566141159056,90.29942036079335,1.2599944796266034,69.96222060486438,
+27.06,Carry and avoid,left,True,False,1.3367086551458833,92.52224370654605,1.281164225776629,76.8782588734955,
+27.06,Carry and avoid,right,True,False,1.3562284384496461,93.99833692913886,1.2952222564679894,66.63384072355329,
+27.156,Align and lower,direct,True,True,1.0637993798049712,64.01464515284428,1.0096632871699454,58.33583079347442,
+27.252,Align and lower,direct,True,True,1.133661572637602,75.13326943933082,1.1155549470412458,45.0,
+27.348,Align and lower,direct,True,True,1.0499188864629394,66.42849787295982,1.0326523606948554,45.0,
+27.444,Align and lower,direct,True,True,0.9657564297571614,57.6780475990045,0.9493147390381381,45.0,
+27.54,Align and lower,direct,True,True,0.8812186048913812,48.88857480218935,0.8656054743065653,45.0,
+27.636,Align and lower,direct,True,True,0.7966751391968602,40.09416205582081,0.7818491624363887,45.0,
+27.732,Align and lower,direct,True,True,0.7121616887429543,31.3030236543536,0.6981240348033677,45.0,
+27.828,Align and lower,direct,True,True,0.6274154622989988,22.485730379482458,0.6141498131379282,43.47024862407178,
+27.924,Align and lower,direct,True,True,0.5429746181049692,13.701490103734358,0.5304903819403273,38.83743027097139,
+28.02,Align and lower,direct,True,True,0.46681888673787675,5.81087204450825,0.45534163851912623,32.015569742309026,
+28.116,Align and lower,direct,True,True,0.41865228452413505,0.9552841716014093,0.409097944491442,27.958889232647596,
+28.212,Align and lower,direct,True,True,0.40827848728192345,0.1058386141477126,0.4010079868014068,23.761971506678815,
+28.308,Align and lower,direct,True,True,0.40498330541547106,0.0,0.4,28.01252789513036,
+28.404,Align and lower,direct,True,True,0.4169595274380437,0.0,0.4,17.652511928594585,
+28.5,Align and lower,direct,True,True,0.44574029000592985,3.469446951953614e-15,0.4000000000000001,11.517832738984616,
+28.596,Align and lower,direct,True,True,0.47471316075579983,7.757919228897728e-15,0.4000000000000001,7.35356781273333,
+28.692,Align and lower,direct,False,False,,,,-0.12016704175853848,predicted clearance
+29.52,Align and lower,direct,True,True,0.4906741393696944,5.007709455031699,0.4476924710003019,35.96031309454772,
+29.616,Align and lower,direct,True,True,0.41585668160571393,0.7342343932320929,0.40699270850697233,27.948823061585248,
+29.712,Align and lower,direct,True,True,0.40911215669213036,0.0,0.4,22.32367068900451,
+29.808,Align and lower,direct,True,True,0.4048484670690265,0.0,0.4,34.71723283712667,
+29.904,Align and lower,direct,True,True,0.40215719974079195,2.7755575615628914e-14,0.4000000000000003,44.223009265397806,
+30.0,Align and lower,direct,True,True,0.4912976671309181,2.996615612511866,0.4285391963096368,8.969597642306745,
+30.096,Align and lower,direct,False,False,,,,4.648412716645484,predicted clearance
+30.9,Align and lower,direct,False,False,,,,-13.368113089357966,predicted clearance
+30.996,Align and lower,direct,False,False,,,,-13.329890178888796,predicted clearance
+31.092,Align and lower,direct,False,False,,,,-13.415774552810635,predicted clearance
+31.188,Align and lower,direct,False,False,,,,-12.572679390063325,predicted clearance
+31.284,Align and lower,direct,False,False,,,,-11.64952256632859,predicted clearance
+31.38,Align and lower,direct,False,False,,,,-13.418831123206111,predicted clearance
+31.476,Align and lower,direct,False,False,,,,-10.039657961588047,predicted clearance
+31.572,Align and lower,direct,False,False,,,,-5.616504596573368,predicted clearance
+31.668,Align and lower,direct,False,False,,,,-0.5348317941337721,predicted clearance
+31.764,Align and lower,direct,False,False,,,,4.593271849987646,predicted clearance
+31.86,Align and lower,direct,True,True,0.6053971344259894,10.43371354712679,0.4993687004488266,8.73133582310777,
+31.956,Align and lower,direct,False,False,,,,3.7543446684766417,predicted clearance

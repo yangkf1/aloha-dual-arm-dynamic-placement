@@ -1,0 +1,39 @@
+{
+  "unchanged_baseline_source": {
+    "protocol": "rgbd_motor_v1",
+    "stage": "16_expanded_obstacle_motion",
+    "case": "expanded_obstacle_motion",
+    "seed": 175058,
+    "trial": 1,
+    "success": false,
+    "failure": "placement was not verified within the execution budget",
+    "phase": "Protected stop",
+    "sim_time_s": 33.66599999999518,
+    "contact_steps": 7949,
+    "first_contact": {
+      "time_s": "10.612",
+      "obstacle": "cart",
+      "member": "tote",
+      "penetration_mm": "0.0076069769625354555"
+    }
+  },
+  "new_sensor_interface": {
+    "protocol": "rgbd_motor_v2",
+    "stage": "16_expanded_obstacle_motion",
+    "case": "expanded_obstacle_motion",
+    "seed": 175058,
+    "trial": 1,
+    "success": false,
+    "failure": "placement was not verified within the execution budget",
+    "phase": "Protected stop",
+    "sim_time_s": 33.66599999999518,
+    "contact_steps": 7949,
+    "first_contact": {
+      "time_s": "10.612",
+      "obstacle": "cart",
+      "member": "tote",
+      "penetration_mm": "0.0076069769625354555"
+    }
+  },
+  "contact_logs_identical": true
+}

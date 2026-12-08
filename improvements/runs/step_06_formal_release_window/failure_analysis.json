@@ -1,0 +1,476 @@
+{
+  "holdout_failures": [
+    {
+      "mode": "docking",
+      "clip": "17_unseen_motion_validation/formal__trial_02",
+      "success": false,
+      "failure": "obstacle contact",
+      "contact_steps": 68,
+      "first_contact_context": {
+        "time_s": "1.26",
+        "obstacle": "cart_c",
+        "member": "right",
+        "penetration_mm": "0.07458580496164449",
+        "phase": "Move to pregrasp",
+        "frame_route": "none",
+        "last_safety_events": []
+      },
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.151999999999765",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.459999999999621",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.37199999999952",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.5879999999994965",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.339999999999455",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "15.27600000000177",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "17.55600000000115",
+          "phase": "Open grippers"
+        },
+        {
+          "time_s": "18.072000000000862",
+          "phase": "Withdraw"
+        },
+        {
+          "time_s": "19.560000000000038",
+          "phase": "Complete"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "11.184",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-51.679"
+        },
+        {
+          "time_s": "11.76",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-77.782"
+        },
+        {
+          "time_s": "13.296",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "predicted clearance or reachability",
+          "margin_mm": "14.102"
+        },
+        {
+          "time_s": "13.536",
+          "phase": "Carry and avoid",
+          "action": "retreat-away",
+          "reason": "continued risk during hold",
+          "margin_mm": "45.0"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": 2.7959999999990917
+    },
+    {
+      "mode": "rolling",
+      "clip": "17_unseen_motion_validation/formal__trial_02",
+      "success": false,
+      "failure": "obstacle contact",
+      "contact_steps": 68,
+      "first_contact_context": {
+        "time_s": "1.26",
+        "obstacle": "cart_c",
+        "member": "right",
+        "penetration_mm": "0.07458580496164449",
+        "phase": "Move to pregrasp",
+        "frame_route": "none",
+        "last_safety_events": []
+      },
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.151999999999765",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.459999999999621",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.37199999999952",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.5879999999994965",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.339999999999455",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "14.67600000000157",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "17.040000000001434",
+          "phase": "Open grippers"
+        },
+        {
+          "time_s": "17.676000000001082",
+          "phase": "Withdraw"
+        },
+        {
+          "time_s": "19.164000000000257",
+          "phase": "Complete"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "8.4",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "predicted clearance or reachability",
+          "margin_mm": "7.697"
+        },
+        {
+          "time_s": "13.68",
+          "phase": "Carry and avoid",
+          "action": "brake",
+          "reason": "predicted clearance or reachability",
+          "margin_mm": "42.413"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": 2.9999999999995115
+    },
+    {
+      "mode": "docking",
+      "clip": "17_unseen_motion_validation/formal__trial_05",
+      "success": false,
+      "failure": "placement could not be confirmed after withdrawal",
+      "contact_steps": 0,
+      "first_contact_context": null,
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.115999999999769",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.423999999999625",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.335999999999524",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.5519999999995004",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.303999999999442",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "13.47600000000117",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "26.95199999999594",
+          "phase": "Open grippers"
+        },
+        {
+          "time_s": "27.467999999995655",
+          "phase": "Withdraw"
+        },
+        {
+          "time_s": "30.971999999993713",
+          "phase": "Protected stop"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "16.968",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-39.434"
+        },
+        {
+          "time_s": "17.868",
+          "phase": "Align and lower",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-56.987"
+        },
+        {
+          "time_s": "18.408",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-26.448"
+        },
+        {
+          "time_s": "22.98",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-28.733"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": 13.991999999994485
+    },
+    {
+      "mode": "rolling",
+      "clip": "17_unseen_motion_validation/formal__trial_06",
+      "success": false,
+      "failure": "placement was not verified within the execution budget",
+      "contact_steps": 0,
+      "first_contact_context": null,
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.127999999999767",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.435999999999623",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.347999999999523",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.563999999999499",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.315999999999447",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "20.63999999999944",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "32.327999999993544",
+          "phase": "Protected stop"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "23.064",
+          "phase": "Align and lower",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-4.244"
+        },
+        {
+          "time_s": "25.308",
+          "phase": "Align and lower",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-2.106"
+        },
+        {
+          "time_s": "25.788",
+          "phase": "Align and lower",
+          "action": "veto",
+          "reason": "brake",
+          "margin_mm": "-49.473"
+        },
+        {
+          "time_s": "25.788",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "forecast collision",
+          "margin_mm": "-42.972"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": null
+    },
+    {
+      "mode": "docking",
+      "clip": "17_unseen_motion_validation/formal__trial_12",
+      "success": false,
+      "failure": "placement was not verified within the execution budget",
+      "contact_steps": 0,
+      "first_contact_context": null,
+      "gate_history": [
+        {
+          "time_s": "0.36000000000000026",
+          "phase": "Move to pregrasp"
+        },
+        {
+          "time_s": "4.127999999999767",
+          "phase": "Descend outside box"
+        },
+        {
+          "time_s": "5.435999999999623",
+          "phase": "Align to visual handles"
+        },
+        {
+          "time_s": "6.347999999999523",
+          "phase": "Confirm grasp from motors"
+        },
+        {
+          "time_s": "6.563999999999499",
+          "phase": "Lift"
+        },
+        {
+          "time_s": "8.315999999999447",
+          "phase": "Carry and avoid"
+        },
+        {
+          "time_s": "17.37600000000125",
+          "phase": "Align and lower"
+        },
+        {
+          "time_s": "32.56799999999384",
+          "phase": "Protected stop"
+        }
+      ],
+      "last_safety_events": [
+        {
+          "time_s": "20.928",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-35.774"
+        },
+        {
+          "time_s": "23.268",
+          "phase": "Align and lower",
+          "action": "brake",
+          "reason": "nominal brake with ongoing review",
+          "margin_mm": "-34.152"
+        },
+        {
+          "time_s": "23.808",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-21.278"
+        },
+        {
+          "time_s": "31.932",
+          "phase": "Align and lower",
+          "action": "limited-clearance escape",
+          "reason": "docking trajectory failed clearance or reachability",
+          "margin_mm": "-29.045"
+        }
+      ],
+      "deadline_misses": 0,
+      "align_to_release_s": null
+    }
+  ],
+  "load_failures": [],
+  "matching_obstacle_frames": {
+    "holdout": 8851,
+    "load": 2484
+  },
+  "docking_tray_travel_while_opening_minmax_mm": [
+    1.5310074521587014,
+    21.086235271314614
+  ],
+  "successful_paired_comparisons": [
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_01",
+      "rolling_xy_mm": 2.718611689358059,
+      "docking_xy_mm": 0.9272194941903533,
+      "rolling_release_s": 15.876000000001971,
+      "docking_release_s": 16.27200000000186
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_03",
+      "rolling_xy_mm": 3.350185684784105,
+      "docking_xy_mm": 2.8486033728296536,
+      "rolling_release_s": 22.835999999998222,
+      "docking_release_s": 20.67599999999942
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_04",
+      "docking_xy_mm": 4.959888947291468,
+      "rolling_xy_mm": 1.4459277222781985,
+      "docking_release_s": 16.044000000001986,
+      "rolling_release_s": 16.212000000001893
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_07",
+      "rolling_xy_mm": 7.87593120575109,
+      "docking_xy_mm": 5.3740336030400755,
+      "rolling_release_s": 20.56799999999948,
+      "docking_release_s": 23.47199999999787
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_08",
+      "docking_xy_mm": 4.135424739610695,
+      "rolling_xy_mm": 1.6433487709165897,
+      "docking_release_s": 16.584000000001687,
+      "rolling_release_s": 15.240000000001759
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_09",
+      "rolling_xy_mm": 4.557626984074979,
+      "docking_xy_mm": 0.3711897392322031,
+      "rolling_release_s": 26.603999999996134,
+      "docking_release_s": 24.611999999997238
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_10",
+      "docking_xy_mm": 7.214257178821399,
+      "rolling_xy_mm": 0.3228802629043343,
+      "docking_release_s": 20.24399999999966,
+      "rolling_release_s": 17.676000000001082
+    },
+    {
+      "clip": "17_unseen_motion_validation/formal__trial_11",
+      "rolling_xy_mm": 5.329768736173638,
+      "docking_xy_mm": 6.711946629601147,
+      "rolling_release_s": 16.644000000001654,
+      "docking_release_s": 17.02800000000144
+    }
+  ],
+  "matched_median_xy_mm": {
+    "rolling": 3.034398687071082,
+    "docking": 4.547656843451081
+  },
+  "matched_median_release_time_s": {
+    "rolling": 17.160000000001368,
+    "docking": 18.63600000000055
+  },
+  "analysis_utc": "2026-12-08T20:55:08.783697+00:00"
+}

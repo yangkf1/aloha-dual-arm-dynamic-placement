@@ -1,0 +1,30 @@
+{
+  "clip": {
+    "stage": "15_continuous_lateral_three_views",
+    "name": "continuous_lateral_tray__adaptive__trial_02",
+    "kind": "markerless",
+    "scene": "continuous_lateral_tray",
+    "mode": "adaptive",
+    "seed": 175058,
+    "trial": 2,
+    "source": "",
+    "yellow_start": ""
+  },
+  "reference": "fixed",
+  "accepted_for_release": true,
+  "video": "cases/15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_02/placement.mp4",
+  "video_sha256": "6cf2885341cf3ac086aba5697b5821f8026eac58d2d3ae46d9fcce5a009b5503",
+  "evidence_directory": "cases/15_continuous_lateral_three_views/continuous_lateral_tray__adaptive__trial_02",
+  "frame_count": 651,
+  "fps": 30,
+  "decoded_duration_s": 21.7,
+  "initial_state_sha256": "f73a224dbd7d91d23958df89126f0fc6839cde2fd0efc3197e508249e6f3b1e9",
+  "source_sha256": "0a4d8d31ceee5b65a9e79a8cbeb31a1ffa1e2fc40e1d662b114ff2cb525fbf42",
+  "contact_steps": 0,
+  "final_xy_error_mm": 5.657996755208265,
+  "final_z_error_mm": 0.11891399545337772,
+  "final_yaw_error_deg": 2.981312932139768,
+  "release_s": 17.184000000001355,
+  "tray_travel_while_opening_mm": 15.525785541202456,
+  "failure": null
+}
