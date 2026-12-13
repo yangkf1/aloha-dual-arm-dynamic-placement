@@ -1,4 +1,4 @@
-"""Metric measurements from RGB, depth and fixed camera calibration only."""
+"""Measure the tote, rack, and probes from calibrated RGB-D frames."""
 import cv2
 import numpy as np
 
@@ -7,7 +7,7 @@ PROBES = ("purple", "red", "yellow")
 
 
 class KalmanFilter:
-    """Constant velocity in XYZ. Noise parameters are in m and m/s^2."""
+    """XYZ constant-velocity filter. Position noise is in m, acceleration noise in m/s²."""
     H = np.eye(3, 6)
 
     def __init__(self, sigma_p=.001, sigma_a=.35):
@@ -67,8 +67,7 @@ class Image:
             if stats[i, -1] >= area:
                 p = self.points(labels == i)
                 if len(p):
-                    # Mixed pixels at an occluding edge can carry the foreground
-                    # depth but the paint colour. Keep the dominant surface.
+                    # At occlusion edges, a paint-coloured pixel can carry foreground depth.
                     p = p[np.abs(p[:, 2]-np.median(p[:, 2])) < .0025]
                 if len(p) >= area:
                     marks.append(np.mean(p, axis=0))
@@ -118,15 +117,14 @@ class Image:
     def rack(self):
         p = self.marks(62, 78, 50)
         if len(p):
-            # The two paint strips are on opposite sides of the centre line
-            # over the full operating stroke. Either one can recover the pose.
+            # Each strip stays on its own side of the centre line throughout the rack stroke.
             p = p[abs(p[:, 2]-.1063) < .003]
             if len(p):
                 p[:, 0] -= .129*np.sign(p[:, 0])
                 return p.mean(0)-[0, .101, .0383]
 
     def spheres(self):
-        # Fit ||p-c||^2 = r^2 to the visible cap. No configured height or radius.
+        # Fit ||p-c||² = r² to the visible cap.
         for name, hue in zip(PROBES, [(self.h > 140) & (self.h < 160),
                                      (self.h < 4) | (self.h > 172),
                                      (self.h > 23) & (self.h < 36)]):
@@ -139,13 +137,14 @@ class Image:
                 continue
             depth = (p - self.pos) @ self.R[:, 2]
             p = p[depth < np.percentile(depth, 90) + .002]
-            q = p - p.mean(0)
+            centroid = p.mean(0)
+            q = p - centroid
             A = np.column_stack((2*q, np.ones(len(q))))
             x = np.linalg.lstsq(A, (q*q).sum(1), rcond=None)[0]
             distance = np.linalg.norm(q-x[:3], axis=1)
             rad = np.median(distance)
             if .008 < rad < .036 and np.std(distance) < .002:
-                yield name, p.mean(0)+x[:3], rad
+                yield name, centroid+x[:3], rad
 
 
 class Vision:
@@ -166,11 +165,12 @@ class Vision:
         if box is not None:
             self.yaw = box[3]
         self.kf["box"].update(t, None if box is None else box[:3])
-        reverse = Image(*rear) if rear is not None else None
-        rack = reverse.rack() if reverse else None
+        rear_view = Image(*rear) if rear is not None else None
+        rack = rear_view.rack() if rear_view is not None else None
         self.kf["rack"].update(t, view.rack() if rack is None else rack)
         balls = {}
-        for camera in ([view] if reverse is None else [view, reverse]):
+        views = (view,) if rear_view is None else (view, rear_view)
+        for camera in views:
             for name, center, radius in camera.spheres():
                 if name not in balls:
                     balls[name] = center

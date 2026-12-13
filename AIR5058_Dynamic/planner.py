@@ -1,4 +1,4 @@
-"""Time scaling and online selection among a few coordinated carry motions."""
+"""Time scaling and route selection for the two-arm carry."""
 import numpy as np
 import ruckig as rg
 from kinematics import fk, SHOULDER
@@ -17,13 +17,13 @@ def quintic(duration):
 
 def approach(q0, q1):
     """Transition between the two wrist orientations above the work surface."""
-    endpoints = [[fk(i, q[i])[0] for i in range(2)] for q in (q0, q1)]
+    start, finish = [[fk(i, q[i])[0] for i in range(2)] for q in (q0, q1)]
     for u in quintic(np.max(abs(q1-q0))*.9):
         q = q0 + u*(q1-q0)
         for i in range(2):
             # Blend the joint-space sweep toward a straight approach in XY.
             ray = fk(i, q[i])[0] - SHOULDER[i]
-            dest = (1-u)*endpoints[0][i] + u*endpoints[1][i] - SHOULDER[i]
+            dest = (1-u)*start[i] + u*finish[i] - SHOULDER[i]
             turn = np.arctan2(ray[0]*dest[1]-ray[1]*dest[0], ray@dest - ray[2]*dest[2])
             q[i, 0] += .5*turn
         yield q
@@ -63,7 +63,7 @@ def velocity(p, goal):
 
 
 def forecast(eye, now):
-    """Short constant-velocity extrapolation. Inflate the envelope beyond it."""
+    """Predict probe positions and pad their radii using tracking uncertainty."""
     solids = {}
     for name in PROBES:
         track = eye.kf[name]
@@ -72,8 +72,10 @@ def forecast(eye, now):
             return {}
         xyz = sample[:3] + np.minimum(HORIZON[:, None], .45)*sample[3:]
         if name == "yellow":
-            # Reversals make a falling ram unsafe to extrapolate far down.
-            dt = np.minimum(HORIZON, .62 if sample[5] > 0 else .18)
+            # A falling tip can stop and rise before the rollout ends. Extrapolate
+            # downward for less time so the planner doesn't place it too low.
+            vertical_horizon = .62 if sample[5] > 0 else .18
+            dt = np.minimum(HORIZON, vertical_horizon)
             xyz[:, 2] = sample[2] + dt*sample[5]
         uncertainty = 2*np.sqrt(max(track.P.diagonal()[:3]))
         radius = eye.radius[name] + min(.012, uncertainty)
@@ -84,20 +86,22 @@ def forecast(eye, now):
 
 
 def candidates(solids, aim):
-    """Generate offsets and heights from the moving probes and the rack."""
-    head, r = solids["purple"]
-    ram, tip = solids["yellow"]
+    head, head_half = solids["purple"]
+    ram, ram_half = solids["yellow"]
     edge = head[-1, 0] + .20*aim
-    low = np.clip(head[0, 2]+r[2]+.036, .193, .229)
-    high = np.clip(ram[-1, 2]+tip[2]+.006, low+.030, .281)
-    return {"direct":DIRECT, "over":(.25*aim, low),
-            "left":(np.clip(edge-r[0]-.036, -.064, -.032), low+.003),
-            "right":(np.clip(edge+r[0]+.036, .032, .064), low+.003),
-            "high":(.38*aim, high)}
+    low = np.clip(head[0, 2]+head_half[2]+.036, .193, .229)
+    high = np.clip(ram[-1, 2]+ram_half[2]+.006, low+.030, .281)
+    return {
+        "direct": DIRECT,
+        "over": (.25*aim, low),
+        "left": (np.clip(edge-head_half[0]-.036, -.064, -.032), low+.003),
+        "right": (np.clip(edge+head_half[0]+.036, .032, .064), low+.003),
+        "high": (.38*aim, high),
+    }
 
 
 def clearance(path, solids):
-    """Signed separating-axis margin for upright probes vs tote, hands and wrists."""
+    """Smallest signed gap between the predicted envelopes along the path (m)."""
     lowest = np.inf
     for xyz, half in solids:
         dx, dy, dz = (path[:, :3]-xyz).T
@@ -116,8 +120,8 @@ def choose(motion, eye, now, mode, previous):
     solids = forecast(eye, now)
     if not solids:
         return "wait", [0.]*4
-    tray = eye.kf["rack"].at(now)
-    aim = 0. if tray is None else np.clip(tray[0]+1.25*tray[3], -.065, .065)
+    rack = eye.kf["rack"].at(now)
+    aim = 0. if rack is None else np.clip(rack[0]+1.25*rack[3], -.065, .065)
     routes = candidates(solids, aim)
     hold = [0.]*4
     if mode != "wait" and start[1] < -.11:
@@ -131,6 +135,7 @@ def choose(motion, eye, now, mode, previous):
         trial.inp.current_acceleration = motion.inp.current_acceleration
         path = np.array([trial.step(velocity(trial.inp.current_position, goal)) for _ in HORIZON])
         margin = clearance(path, solids.values())
+        # Apply the 16 mm cutoff to the rollout's predicted envelopes.
         if margin < .016:
             continue
         x, z = goal
@@ -138,12 +143,12 @@ def choose(motion, eye, now, mode, previous):
                  - .42*min(margin, .055) + .014*(name != previous))
         if score < best[0]:
             best = (score, name, velocity(start, goal))
-    # The ram can reverse after entry. A braking hover directly above it
-    # would keep the wrist in its path. Raise and move toward the nearer exit.
-    if best[1] == "wait" and mode != "wait":
+    _, route, command = best
+    # Waiting this close to the ram can leave a wrist in its path.
+    if route == "wait" and mode != "wait":
         ram = solids["yellow"][0][0]
         dy = start[1]-ram[1]
         if abs(dy) < .098 and start[2] > .176:
             lift = min(.15, max(0., 3*(.338-start[2])))
             return "clear", [-.85*start[0], .12 if dy > -.018 else -.105, lift, 0.]
-    return best[1:]
+    return route, command

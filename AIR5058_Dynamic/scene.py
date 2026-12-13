@@ -1,18 +1,20 @@
-"""MuJoCo plant and its sensor/actuator boundary. Run this file for a live trial."""
+"""Run a seven-step MuJoCo trial with RGB-D and joint feedback."""
 import os
+
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
-from pathlib import Path
-from datetime import datetime
-import time
 import argparse
-import numpy as np
-import mujoco as mj
+from datetime import datetime
+from pathlib import Path
+import time
 
-from kinematics import HOME, top
-from vision import Vision
+import mujoco as mj
+import numpy as np
+
 from controller import Controller, STEPS
+from kinematics import HOME, top
 from lab.metrics import Audit
+from vision import Vision
 
 ROOT = Path(__file__).resolve().parent
 JOINT = np.array([np.arange(6), np.arange(8, 14)])
@@ -28,7 +30,7 @@ def model():
 
 
 class Probe:
-    """A bounded motor stage. Select new travel and speed at each turnaround."""
+    """Move through random waypoints within a fixed travel and speed limit."""
     def __init__(self, stream, center, travel, speed):
         self.rng = np.random.default_rng(stream)
         self.center, self.travel = np.array(center), np.array(travel)
@@ -38,17 +40,16 @@ class Probe:
 
     def position(self, t):
         if t >= self.restart:
-            r = self.rng
+            rng = self.rng
             self.start, self.t0 = self.goal, self.restart
-            # A short return sometimes replaces a full stroke. The directions
-            # of the three axes and the dwell time are independent of the robot.
+            # Usually cross the centre line, with occasional same-side targets.
             sign = np.where(self.start >= self.center, -1., 1.)
-            sign[r.random(3) < .22] *= -1
-            self.goal = self.center + self.travel*sign*r.uniform(.20, 1., 3)
-            peak_speed = self.speed*r.uniform(.55, 1.)
-            duration = max(r.uniform(.60, 1.10), 1.875*np.linalg.norm(self.goal-self.start)/peak_speed)
+            sign[rng.random(3) < .22] *= -1
+            self.goal = self.center + self.travel*sign*rng.uniform(.20, 1., 3)
+            peak_speed = self.speed*rng.uniform(.55, 1.)
+            duration = max(rng.uniform(.60, 1.10), 1.875*np.linalg.norm(self.goal-self.start)/peak_speed)
             self.end = self.t0 + duration
-            self.restart = self.end + (r.uniform(.13, .52) if r.random() < .55 else 0.)
+            self.restart = self.end + (rng.uniform(.13, .52) if rng.random() < .55 else 0.)
         if t >= self.end:
             return self.goal
         u = (t-self.t0)/(self.end-self.t0)
@@ -68,8 +69,7 @@ class World:
             pose[:2] = x, y
             pose[3:] = [np.cos(yaw/2), 0, 0, np.sin(yaw/2)]
 
-        # Only set initial conditions here. The part, handle, slider and latch
-        # subsequently move under forces and contact, with no grasp constraints.
+        # After placement, contacts and forces move the part, handle, slider and latch.
         place("tote_free", u(-.028, .028), u(-.220, -.190), u(-.115, .115))
         place("part_free", u(-.299, -.261), u(-.277, -.247), u(-.19, .19))
         d.joint("part_free").qpos[2] += .0003
@@ -94,7 +94,7 @@ class World:
         mj.mj_forward(m, d)
 
     def drive(self, step):
-        """Environment only. All phase, amplitude and event parameters stay here."""
+        """Advance the probes and rack and apply any scheduled test disturbance."""
         d, t = self.d, self.d.time
         self.start.setdefault(step, t)
         for i, probe in zip(self.ids[:3], self.probes):
@@ -116,7 +116,7 @@ class World:
 
 
 class Cameras:
-    """Fixed RGB-D cameras. Geometric segmentation and object IDs are never read."""
+    """Render colour and depth from the three fixed cameras."""
     def __init__(self, m, width=512, height=384):
         self.r = mj.Renderer(m, height, width)
         self.opt = mj.MjvOption()
@@ -138,8 +138,7 @@ class Cameras:
         depth = r.render()
         r.disable_depth_rendering()
         if mask:
-            # The rear rail falls near the top of the overhead image and
-            # near the bottom of the reverse view. Occlude both sightlines.
+            # Cover the rear rail in the overhead and rear views.
             band = slice(0, int(len(rgb)*.24)) if name == "top" else slice(int(len(rgb)*.56), None)
             rgb[band], depth[band] = 55, np.nan
         return rgb, depth, self.calib[name]
@@ -149,7 +148,7 @@ class Cameras:
 
 
 class Viewer:
-    """Display a separate simulation buffer, so mouse input never drives the arms."""
+    """Show a copy of the simulation so viewer controls cannot move the arms."""
     def __init__(self, w):
         from copy import copy
         from mujoco.viewer import launch_passive
@@ -198,8 +197,7 @@ def simulate(m, seed, case, folder, live=False, close=False):
     if Path(folder).exists():
         raise FileExistsError(f"Choose a new output directory. Already exists: {folder}")
     w, eye = World(m, seed, case), Vision()
-    # Only the experiment selects disturbances. The controller gets the policy
-    # variant, with no event schedule, force or randomisation information.
+    # The controller receives the policy name. World applies the disturbances.
     policy = case if case in ("direct", "wait", "freeze") else "plan"
     ctl = Controller(eye, m.dof_damping[JOINT]/m.actuator_gainprm[MOTOR, 0], policy)
     audit, cam = Audit(w), Cameras(m)

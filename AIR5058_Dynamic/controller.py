@@ -1,4 +1,4 @@
-"""Seven-step FSM. Inputs are joint encoders, the clock and RGB-D estimates."""
+"""Pack, carry and dock the tote using joint encoders and RGB-D estimates."""
 import numpy as np
 from kinematics import HOME, top, grasp, fk, rz
 from planner import DT, quintic, approach, Motion, choose
@@ -22,7 +22,7 @@ class Controller:
 
     def tick(self, t, q, fingers):
         self.t, self.q, self.fingers = t, q, fingers
-        old = self.target.copy()
+        previous_target = self.target.copy()
         if not (self.done or self.failure):
             try:
                 next(self.task)
@@ -32,11 +32,11 @@ class Controller:
             except (ValueError, RuntimeError) as error:
                 self.failure = str(error)
                 self.target = q.copy()
-                old = q
-        # MuJoCo provides drive stiffness K and passive damping D. Compensate D
-        # at the desired speed, then add the same bounded P correction in all steps.
-        speed = (self.target-old)/DT
-        return self.target + self.lead*speed + np.clip(.78*(self.target-q), -.025, .025), self.hand
+                previous_target = q
+        velocity = (self.target - previous_target) / DT
+        damping_offset = self.lead * velocity
+        correction = np.clip(.78 * (self.target - q), -.025, .025)
+        return self.target + damping_offset + correction, self.hand
 
     def hold(self, duration):
         end = self.t + duration
@@ -47,19 +47,21 @@ class Controller:
         self.action = "Inspect " + key
         start = self.t
         while self.t-start < .8:
-            p = self.eye.pack
-            if self.eye.last_pack > start and p.get("box") is not None and key in p and check(p[key]):
-                return p
+            observation = self.eye.pack
+            if (self.eye.last_pack > start and observation.get("box") is not None
+                    and key in observation and check(observation[key])):
+                return observation
             yield
         raise RuntimeError("vision could not confirm " + key)
 
     def move(self, arm, xyz, yaw, speed=.32):
-        p, a = self.tcp[arm].copy(), self.angle[arm]
+        start_xyz, start_yaw = self.tcp[arm].copy(), self.angle[arm]
         goal = top(arm, xyz, yaw)
-        duration = max(.24, 1.75*np.linalg.norm(xyz-p)/speed, np.max(abs(goal-self.target[arm])))
+        duration = max(.24, 1.75 * np.linalg.norm(xyz - start_xyz) / speed,
+                       np.max(abs(goal - self.target[arm])))
         for s in quintic(duration):
-            self.tcp[arm] = p + (xyz-p)*s
-            self.angle[arm] = a + (yaw-a)*s
+            self.tcp[arm] = start_xyz + (xyz - start_xyz) * s
+            self.angle[arm] = start_yaw + (yaw - start_yaw) * s
             self.target[arm] = top(arm, self.tcp[arm], self.angle[arm])
             yield
         yield from self.hold(.10)
@@ -115,8 +117,8 @@ class Controller:
         self.action = "Press front plunger"
         yaw = box[3]
         entry = -.0825 + obs["lock"] - .0155
-        # At the far corner a less oblique press brings the wrist back in reach.
         contact = box[:3] + rz(yaw) @ [0, entry, .122]
+        # Try shallower press angles when the wrist cannot reach the lock.
         for angle in (-.90, -.78, -.66, -.56):
             try:
                 top(RIGHT, contact, yaw+angle)
@@ -181,40 +183,39 @@ class Controller:
 
     def dock(self):
         self.action, self.route = "Align above guides", ""
-        stable, release = 0., None
+        seated_time, release = 0., None
         for _ in range(int(9/DT)):
             box_track = self.eye.kf["box"]
             box = box_track.at(self.t)
-            track = self.eye.kf["rack"]
-            tray = track.at(self.t)
-            if tray is None or box is None:
+            rack_track = self.eye.kf["rack"]
+            rack = rack_track.at(self.t)
+            if rack is None or box is None:
                 raise RuntimeError("docking vision timeout")
-            blind = self.t-min(track.last, box_track.last) > .06
-            error, rate = tray[:3]-box[:3], tray[3:]-box[3:]
-            xy = np.linalg.norm(error[:2])
-            v = tray[3:] + 2.9*error + .28*rate
+            blind = self.t-min(rack_track.last, box_track.last) > .06
+            position_error = rack[:3] - box[:3]
+            velocity_error = rack[3:] - box[3:]
+            xy = np.linalg.norm(position_error[:2])
+            v = rack[3:] + 2.9*position_error + .28*velocity_error
             v = np.clip(v, [-.072, -.045, -.079], [.072, .045, .045])
             gap = 0.
             if release is None and blind:
-                # Follow the predicted rail speed for a short dropout. Never
-                # initiate a release on an extrapolated measurement.
-                v[:] = 0.
-                if self.mode != "freeze":
-                    v[0] = tray[3]
-                stable = 0.
+                # Pause descent and restart the release timer until both tracks update.
+                v[:] = (0. if self.mode == "freeze" else rack[3], 0., 0.)
+                seated_time = 0.
             elif release is None:
-                aligned = xy < .009 and np.linalg.norm(rate[:2]) < .023
+                aligned = xy < .009 and np.linalg.norm(velocity_error[:2]) < .023
                 if not aligned:
                     v[2] = max(v[2], min(0., 2*(.122-box[2])))
                 elif box[2] < .135:
                     self.action = "Lower onto rack"
-                seated = aligned and xy < .006 and abs(error[2]) < .0025 and abs(self.eye.yaw) < .06
-                stable = stable+DT if seated else 0.
-                if stable > .12:
+                seated = (aligned and xy < .006 and abs(position_error[2]) < .0025
+                          and abs(self.eye.yaw) < .06)
+                seated_time = seated_time+DT if seated else 0.
+                if seated_time > .12:
                     self.action, release = "Release together", self.t
             else:
                 dt = self.t-release
-                v = tray[3:]
+                v = rack[3:]
                 self.hand[:] = HOLD + (.030-HOLD)*min(dt/.32, 1.)
                 if dt > .38:
                     self.action = "Withdraw"

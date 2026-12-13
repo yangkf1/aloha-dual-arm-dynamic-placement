@@ -1,4 +1,4 @@
-"""One-way evaluator. Simulator poses, contact forces and scores never enter the FSM."""
+"""Score trials from MuJoCo poses and contacts on a separate evaluation path."""
 from collections import Counter
 import csv
 import json
@@ -50,7 +50,7 @@ class Audit:
         self.inserted = self.closed = self.latched = False
 
     def tick(self, step):
-        """Check all contact pairs at 500 Hz, including poorly sampled impacts."""
+        """Check contacts at every physics step, including impacts between camera frames."""
         d = self.world.d
         hands = set()
         touched = False

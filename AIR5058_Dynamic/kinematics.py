@@ -1,5 +1,6 @@
-"""Closed-form position and orientation for both ViperX 300S arms (m, rad)."""
-from math import atan2, acos, cos, sin, hypot, pi
+"""Closed-form ViperX 300S kinematics in metres and radians."""
+from math import acos, atan2, cos, hypot, pi, sin
+
 import numpy as np
 
 # CAD dimensions in scene.xml. TCP is the midpoint of the two contact pads.
@@ -61,7 +62,7 @@ def top(side, p, yaw=0.):
 
 
 def grasp(pose, gap=0.):
-    """One coordinated target. Both fingers straddle each horizontal handle."""
+    """Place each gripper around its horizontal tote handle."""
     R = rz(pose[3])
     u = min(1., max(0., (pose[2]-.10)/.20))
     tilt = np.deg2rad(16.) * u*u*(3-2*u)

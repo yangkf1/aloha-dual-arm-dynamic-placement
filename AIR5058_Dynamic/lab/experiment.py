@@ -1,4 +1,4 @@
-"""Ten consecutive runs. The same seeds as Lite, each used once."""
+"""Run the ten seeds shared with the Lite comparison."""
 import argparse
 from datetime import datetime
 from pathlib import Path

@@ -1,10 +1,7 @@
-﻿# AIR 5058 · Dual-Arm Packing & Dynamic Avoidance (v3)
+# AIR 5058 v3 · Dual-arm packing and obstacle avoidance
 
-- **Core Code, Scene, Tests & Results**: [AIR5058_Dynamic/README.md](AIR5058_Dynamic/README.md)
-- **Presentation Slides (English)**: [AIR5058_Slides.pptx](AIR5058_Slides.pptx)
-- **Presentation Slides (Chinese)**: [AIR5058_Slides_Final_CN.pptx](AIR5058_Slides_Final_CN.pptx)
+Two ViperX 300S arms pack a tote, carry it past three moving probes and set it down on a moving rack. The simulation runs in MuJoCo. Start with seed `620101` to replay the successful run or try `620104` to see the yellow probe hit the right gripper during the carry. [Setup and commands](AIR5058_Dynamic/README.md)
 
-## Highlights
-- 5 core Python modules (904 LOC): `scene.py`, `vision.py`, `kinematics.py`, `planner.py`, `controller.py`
-- Non-periodic stochastic 3D probes, 2× tote pose randomization, 2σ covariance-inflated forecasting, ±64 mm adaptive MPC & `clear` escape
-- 7/7 unit tests pass · 9/10 full pass (10/10 dock) · 1.60 mm median docking XY · 81.5 mm median lateral dodging span
+The rack received the tote in all ten archived trials. Nine trials passed all seven steps. The median horizontal docking error was 1.60 mm, and the tote's median side-to-side range during the carry was 81.5 mm. [Trial results](AIR5058_Dynamic/results/runs.csv) · [Lite comparison](AIR5058_Dynamic/results/comparison.csv)
+
+[English slides](AIR5058_Slides.pptx) · [Chinese slides](AIR5058_Slides_Final_CN.pptx)

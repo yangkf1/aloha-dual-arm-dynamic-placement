@@ -1,4 +1,4 @@
-"""Export every 25 Hz state in order. This file has no control role."""
+"""Render the recorded 25 Hz states as a video and a grid of step highlights."""
 from pathlib import Path
 import argparse
 import csv
@@ -30,10 +30,10 @@ def export(trial, out):
     grid = np.full((2*312, 4*520, 3), (17,31,44), np.uint8)
     steps = np.array([int(r["step"]) for r in rows])
     picks = {}
-    for s, f in enumerate([.55, .48, .54, .47, .96, .61, .56], 1):
-        ids = np.where(steps == s)[0]
-        if len(ids):
-            picks[ids[int(f*len(ids))]] = (s-1, STEPS[s])
+    for step, fraction in enumerate([.55, .48, .54, .47, .96, .61, .56], 1):
+        indices = np.flatnonzero(steps == step)
+        if len(indices):
+            picks[indices[int(fraction*len(indices))]] = (step-1, STEPS[step])
     picks[len(rows)-1] = (7, "Final state")
     white, mint, grey = (246,250,252), (90,228,192), (188,204,218)
 

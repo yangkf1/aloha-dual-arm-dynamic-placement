@@ -1,4 +1,4 @@
-"""Read physical results and plot three course experiments. No simulation needed."""
+"""Plot recorded tool paths, tracking errors, and probe crossings."""
 import csv
 import json
 from pathlib import Path
@@ -119,7 +119,8 @@ def analyse(out, baseline=None):
     if baseline:
         groups["Lite"] = [crossing(trace(baseline/"plan"/str(s))) for s in SEEDS]
     groups["Dynamic"] = []
-    details, tracking, samples = [], [], []
+    details, tracking = [], []
+    first_success = None
     for i,seed in enumerate(SEEDS):
         folder = out/"plan"/str(seed)
         r = json.loads((folder/"result.json").read_text(encoding="utf8"))
@@ -130,8 +131,8 @@ def analyse(out, baseline=None):
             rms = [np.sqrt(np.mean(d[a+"_mm"][k]**2)) for a in ["left","right"]]
             tracking.append(dict(seed=seed,step=step,frames=int(k.sum()),
                                  left_rmse_mm=round(rms[0],3),right_rmse_mm=round(rms[1],3)))
-        if r["success"]:
-            samples.append((seed,d))
+        if r["success"] and first_success is None:
+            first_success = (seed, d)
         c = crossing(d) if np.any(d["step"]==6) else None
         if c is not None:
             groups["Dynamic"].append(c)
@@ -147,8 +148,8 @@ def analyse(out, baseline=None):
         details.append(detail)
     save_csv(out/"comparison.csv",details)
     save_csv(out/"tracking.csv",tracking)
-    if samples:
-        seed,d = samples[0]
+    if first_success is not None:
+        seed, d = first_success
         paths(d,out,seed)
         errors(d,out,seed)
     if groups["Dynamic"]:
