@@ -1,0 +1,113 @@
+{
+  "unique_initial_sequences": 22,
+  "comparisons": {
+    "matched__ignore": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__wait": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__freeze": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__box_mask": {
+      "both_failed": 1,
+      "first_only": 5,
+      "second_only": 1,
+      "both_passed": 3
+    },
+    "matched__box_stop": {
+      "both_failed": 2,
+      "first_only": 7,
+      "second_only": 0,
+      "both_passed": 1
+    },
+    "matched__yellow_mask": {
+      "both_failed": 1,
+      "first_only": 4,
+      "second_only": 1,
+      "both_passed": 4
+    },
+    "matched__push": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__both": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__both_stop": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__random_faults": {
+      "both_failed": 1,
+      "first_only": 7,
+      "second_only": 1,
+      "both_passed": 1
+    },
+    "matched__no_trim": {
+      "both_failed": 2,
+      "first_only": 8,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "matched__right_lag": {
+      "both_failed": 2,
+      "first_only": 0,
+      "second_only": 0,
+      "both_passed": 8
+    },
+    "matched__joint": {
+      "both_failed": 0,
+      "first_only": 1,
+      "second_only": 2,
+      "both_passed": 7
+    },
+    "eval10__matched": {
+      "both_failed": 2,
+      "first_only": 0,
+      "second_only": 0,
+      "both_passed": 8
+    },
+    "box_mask__box_stop": {
+      "both_failed": 6,
+      "first_only": 3,
+      "second_only": 0,
+      "both_passed": 1
+    },
+    "both__both_stop": {
+      "both_failed": 10,
+      "first_only": 0,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "push__no_trim": {
+      "both_failed": 10,
+      "first_only": 0,
+      "second_only": 0,
+      "both_passed": 0
+    },
+    "new_full__new_rolling": {
+      "both_failed": 3,
+      "first_only": 0,
+      "second_only": 0,
+      "both_passed": 9
+    }
+  }
+}

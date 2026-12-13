@@ -1,0 +1,27 @@
+{
+  "cohorts": {
+    "consecutive": 10,
+    "paired": 140,
+    "new_cases": 24,
+    "extra_force": 60,
+    "wrist": 22,
+    "load": 6
+  },
+  "records": 262,
+  "observed_operations": 1743,
+  "trial_groups": 31,
+  "unique_seeds": 23,
+  "unique_packing_prefixes": 23,
+  "all_seed_pairs_match": true,
+  "logged_frames": 364537,
+  "camera_frames": 147050,
+  "physical_ticks": 6073208,
+  "simulation_seconds": 12146.416,
+  "counts_exclude": [
+    "single demo",
+    "engineering trials",
+    "reproductions",
+    "reused force endpoints"
+  ],
+  "unit": "One physical rollout. Conditions are paired. Do not pool success rates."
+}

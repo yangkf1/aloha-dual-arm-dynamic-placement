@@ -1,0 +1,40 @@
+<mujoco model="aloha_tote_lab">
+  <include file="../ALOHA/scene.xml"/>
+  <compiler meshdir="../ALOHA/assets" texturedir="../ALOHA/assets"/>
+
+  <default>
+    <default class="tote">
+      <geom type="box" friction="0.9 0.006 0.0002" density="370" rgba="0.12 0.49 0.63 1"/>
+    </default>
+    <default class="rack">
+      <geom type="box" rgba="0.29 0.35 0.40 1" friction="0.8 0.005 0.0001"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <body name="rack" pos="0 0.21 0" euler="0 0 12">
+      <geom name="shelf" class="rack" pos="0 0 0.015" size="0.178 0.103 0.015"/>
+      <geom class="rack" pos="0 0.101 0.050" size="0.178 0.005 0.022"/>
+      <geom class="rack" pos="-0.173 0 0.042" size="0.005 0.102 0.012"/>
+      <geom class="rack" pos="0.173 0 0.042" size="0.005 0.102 0.012"/>
+      <site name="rack_target" pos="0 0 0.034" size="0.008" rgba="0.2 0.9 0.5 0.75"/>
+    </body>
+    <body name="tote" pos="0 -0.14 0.004">
+      <freejoint name="tote_free"/>
+      <geom name="tote_floor" class="tote" pos="0 0 0" size="0.105 0.070 0.004"/>
+      <geom class="tote" pos="0.102 0 0.065" size="0.003 0.070 0.065"/>
+      <geom class="tote" pos="-0.102 0 0.065" size="0.003 0.070 0.065"/>
+      <geom class="tote" pos="0 0.067 0.065" size="0.099 0.003 0.065"/>
+      <geom class="tote" pos="0 -0.067 0.065" size="0.099 0.003 0.065"/>
+      <geom class="tote" pos="-0.125 -0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="-0.125 0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="0.125 -0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="0.125 0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom name="left_handle_bar" class="tote" pos="-0.147 0 0.121" size="0.006 0.043 0.005" rgba="0.95 0.60 0.22 1"/>
+      <geom name="right_handle_bar" class="tote" pos="0.147 0 0.121" size="0.006 0.043 0.005" rgba="0.95 0.60 0.22 1"/>
+      <site name="left_handle" pos="-0.147 0 0.121" size="0.004"/>
+      <site name="right_handle" pos="0.147 0 0.121" size="0.004"/>
+    </body>
+  </worldbody>
+</mujoco>
+

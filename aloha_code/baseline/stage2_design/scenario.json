@@ -1,0 +1,61 @@
+{
+  "purpose": "Internal stage-2 engineering scaffold for low-fixture warehouse tote docking.",
+  "seed": {
+    "generator": "NumPy PCG64",
+    "entropy": ["base_seed", "trial_index", "stream_id"],
+    "development_base_seed": 5058,
+    "stream_ids": {"initial_pose": 1, "payload_offset": 2, "occlusion": 3, "push": 4}
+  },
+  "random_setup": {
+    "initial_tote_pose": {
+      "distribution": "independent continuous uniforms",
+      "x_m": [-0.015, 0.015],
+      "y_m": [-0.125, -0.095],
+      "z_m": 0.004,
+      "yaw_deg": [-8, 8]
+    },
+    "restrained_payload": {
+      "distribution": "continuous uniform along the tote x axis",
+      "mass_kg": 0.1,
+      "x_m": [-0.05, 0.05],
+      "y_m": 0
+    }
+  },
+  "uncertainties": {
+    "camera_dropout": {
+      "phase": "orient_above_guides",
+      "onset_relative_phase_s": [0.65, 1.35],
+      "duration_s": [0.25, 0.65],
+      "sampling": "independent continuous uniforms; the frame stream emits no new valid frame during the interval",
+      "candidate_max_frame_age_s": 0.12,
+      "timing_probe_frame_rate_hz": 30,
+      "timing_probe_gate_s": 1.6
+    },
+    "lateral_push": {
+      "phase": "carry_above_rack",
+      "onset_relative_phase_s": [0.9, 1.6],
+      "duration_s": [0.15, 0.20],
+      "force_n": [30, 42],
+      "direction_world_y": [-1, 1],
+      "sampling": "independent continuous uniforms; equiprobable sign; constant wrench at the body center of mass during the pulse"
+    }
+  },
+  "geometry_and_guards": {
+    "dock_min_planar_clearance_m": 0.002,
+    "guard_dock_yaw_error_deg": 4,
+    "guard_upright_error_deg": 5,
+    "withdraw_backoff_m": 0.036,
+    "minimum_observed_withdrawal_m": 0.030,
+    "minimum_supported_weight_fraction": 0.7,
+    "final_horizontal_error_m": 0.012,
+    "final_seated_height_error_m": 0.003,
+    "final_linear_speed_m_s": 0.02,
+    "final_angular_speed_rad_s": 0.15,
+    "final_hold_s": 0.20
+  },
+  "protocol": {
+    "matched_trial": "Draw all four streams for every trial and keep the same draws when an event is disabled. Only enable a planned event after entering its named phase.",
+    "missing_phase": "Record the event as not reached when its trigger phase is never entered. Record actual phase entry and event times alongside the sampled offsets.",
+    "scope": "Stage 2 validates geometry, physical contact and reproducibility. Pixel-based event handling belongs to Stage 3; dynamic recovery belongs to Stage 4."
+  }
+}

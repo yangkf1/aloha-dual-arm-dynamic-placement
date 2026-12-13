@@ -1,0 +1,59 @@
+<mujoco model="aloha_keyed_tote_docking">
+  <include file="../transfer_project/ALOHA/scene.xml"/>
+  <compiler meshdir="../transfer_project/ALOHA/assets" texturedir="../transfer_project/ALOHA/assets"/>
+
+  <asset>
+    <material name="rack_paint" rgba="0.22 0.28 0.34 1" specular="0.2" shininess="0.2"/>
+    <material name="guide_paint" rgba="0.93 0.72 0.24 1" specular="0.15" shininess="0.2"/>
+    <material name="load_cover" rgba="0.41 0.46 0.52 1" specular="0.2" shininess="0.2"/>
+    <!-- Guide profile has a vertical seating face below a sloped entrance. -->
+    <mesh name="guide_profile" vertex="
+      -0.145 0.085 0.030   0.145 0.085 0.030
+      -0.145 0.085 0.038   0.145 0.085 0.038
+      -0.145 0.102 0.059   0.145 0.102 0.059
+      -0.145 0.105 0.059   0.145 0.105 0.059
+      -0.145 0.105 0.030   0.145 0.105 0.030"/>
+  </asset>
+
+  <default>
+    <default class="tote">
+      <geom type="box" friction="0.9 0.006 0.0002" density="370" rgba="0.12 0.49 0.63 1"/>
+    </default>
+    <default class="rack">
+      <geom type="box" material="rack_paint" friction="0.8 0.005 0.0001"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <!-- The included ALOHA compiler uses radians. This quaternion is a 20° yaw. -->
+    <body name="rack" pos="0 0.21 0" quat="0.984807753 0 0 0.173648178">
+      <geom name="shelf" class="rack" pos="0 0 0.015" size="0.178 0.105 0.015"/>
+      <geom name="front_guide" class="rack" material="guide_paint" type="mesh" mesh="guide_profile"
+            quat="0 0 0 1"/>
+      <geom name="back_guide" class="rack" material="guide_paint" type="mesh" mesh="guide_profile"/>
+      <site name="rack_target" pos="0 0 0.034" size="0.003" rgba="0.2 0.9 0.5 0"/>
+    </body>
+
+    <body name="tote" pos="0 -0.14 0.004">
+      <freejoint name="tote_free"/>
+      <geom name="tote_floor" class="tote" pos="0 0 0" size="0.105 0.070 0.004"/>
+      <geom class="tote" pos="0.102 0 0.065" size="0.003 0.070 0.065"/>
+      <geom class="tote" pos="-0.102 0 0.065" size="0.003 0.070 0.065"/>
+      <geom class="tote" pos="0 0.067 0.065" size="0.099 0.003 0.065"/>
+      <geom class="tote" pos="0 -0.067 0.065" size="0.099 0.003 0.065"/>
+      <geom class="tote" pos="-0.125 -0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="-0.125 0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="0.125 -0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom class="tote" pos="0.125 0.043 0.121" size="0.027 0.005 0.005"/>
+      <geom name="left_handle_bar" class="tote" pos="-0.147 0 0.121" size="0.006 0.043 0.005"
+            rgba="0.95 0.60 0.22 1"/>
+      <geom name="right_handle_bar" class="tote" pos="0.147 0 0.121" size="0.006 0.043 0.005"
+            rgba="0.95 0.60 0.22 1"/>
+      <!-- This restrained cargo contributes mass and inertia to the tote body. -->
+      <geom name="restrained_payload" type="box" pos="0 0 0.023" size="0.030 0.040 0.019"
+            mass="0.1" material="load_cover" contype="0" conaffinity="0"/>
+      <site name="left_handle" pos="-0.147 0 0.121" size="0.003" rgba="0 0 0 0"/>
+      <site name="right_handle" pos="0.147 0 0.121" size="0.003" rgba="0 0 0 0"/>
+    </body>
+  </worldbody>
+</mujoco>

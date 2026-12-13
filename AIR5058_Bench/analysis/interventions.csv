@@ -1,0 +1,165 @@
+group,trial,seed,passed,failure,source_profile,mask_duration_frames,mask_first_s,mask_last_s,logged_box_missing_at_mask,active_visual_hold_samples,time_visible_and_running_again_s,max_height_mm,push_n,pulse_ticks,delivered_impulse_ns,final_part_xy_mm,lock_lost,escaped,retained,docked,passed_no_contact,plans,candidates,selected,selected_rrt,selected_direct,guard_checks,guard_log_entries,blocked_reviews
+matched,1,508001,True,,full,0,,,0,0,,250.00932465918257,0.0,0,0.0,0.783077263110097,False,False,True,True,True,56,539,55,3,12,552,1,0
+matched,2,508002,True,,full,0,,,0,0,,262.0511498118632,0.0,0,0.0,1.0164811852661118,False,False,True,True,True,56,534,54,2,10,638,2,0
+matched,3,508003,True,,full,0,,,0,0,,268.0643260712539,0.0,0,0.0,0.7498186447401793,False,False,True,True,True,52,500,49,0,5,605,3,0
+matched,4,508004,True,,full,0,,,0,0,,236.4403533194859,0.0,0,0.0,0.8197524016433251,False,False,True,True,True,35,320,35,1,10,515,0,0
+matched,5,508005,False,visual observation unavailable,full,0,,,0,79,,267.1212595336682,0.0,0,0.0,29.739475398870105,False,False,False,False,False,25,234,22,0,1,402,72,60
+matched,6,508006,True,,full,0,,,0,0,,291.12448001997166,0.0,0,0.0,0.8494198019825071,False,False,True,True,True,58,558,54,1,14,659,4,0
+matched,7,508007,True,,full,0,,,0,0,,243.7832025606518,0.0,0,0.0,0.8054594961883568,False,False,True,True,True,33,308,33,0,13,527,0,0
+matched,8,508008,True,,full,0,,,0,0,,226.6003595327243,0.0,0,0.0,0.9733473172511444,False,False,True,True,True,44,418,42,0,13,489,1,0
+matched,9,508009,True,,full,0,,,0,0,,271.15910871763515,0.0,0,0.0,0.7886830795699884,False,False,True,True,True,54,518,51,3,19,609,3,0
+matched,10,508010,False,visual observation unavailable,full,0,,,0,78,,255.404810674611,0.0,0,0.0,12.351013116339894,False,False,False,False,False,23,211,21,0,8,365,20,14
+joint,1,508001,True,,joint-entry,0,,,0,0,,257.9674403376674,0.0,0,0.0,0.7507702711215994,False,False,True,True,True,39,365,39,2,9,640,0,0
+joint,2,508002,True,,joint-entry,0,,,0,0,,265.33064281723796,0.0,0,0.0,1.067500351287998,False,False,True,True,True,38,348,38,0,14,618,0,0
+joint,3,508003,True,,joint-entry,0,,,0,0,,244.82248742157446,0.0,0,0.0,0.7768120750863758,False,False,True,True,True,37,353,35,0,10,633,2,0
+joint,4,508004,True,,joint-entry,0,,,0,0,,226.1567699822837,0.0,0,0.0,0.8799204509499716,False,False,True,True,True,42,390,42,0,28,843,0,0
+joint,5,508005,True,,joint-entry,0,,,0,0,,287.05027568051895,0.0,0,0.0,0.8243791603382515,False,False,True,True,True,51,479,49,0,6,693,2,0
+joint,6,508006,True,,joint-entry,0,,,0,0,,265.2626041834406,0.0,0,0.0,0.8345136308053935,False,False,True,True,True,50,480,45,0,11,725,5,0
+joint,7,508007,False,visual observation unavailable,joint-entry,0,,,0,79,,254.6530140952723,0.0,0,0.0,12.40566310198693,False,False,False,False,True,63,606,57,1,7,657,5,0
+joint,8,508008,True,,joint-entry,0,,,0,0,,281.156603252803,0.0,0,0.0,0.8612833447826561,False,False,True,True,True,59,569,56,2,15,728,3,0
+joint,9,508009,True,,joint-entry,0,,,0,0,,240.11414908543813,0.0,0,0.0,0.8912519284691621,False,False,True,True,True,36,326,34,0,15,622,2,0
+joint,10,508010,True,,joint-entry,0,,,0,0,,293.8280609539411,0.0,0,0.0,1.1402056831993057,False,False,True,True,True,50,500,41,0,13,787,106,89
+box_mask,1,508001,False,visual observation unavailable,full,13,34.88,35.28,13,86,35.334,215.42402903576968,0.0,0,0.0,0.7686514164431107,False,False,True,False,True,11,111,11,2,0,305,2,0
+box_mask,2,508002,False,visual observation unavailable,full,14,34.782,35.216,14,99,35.668,266.13896797442686,0.0,0,0.0,20.367384343601906,False,False,False,False,False,42,398,41,1,12,467,5,1
+box_mask,3,508003,False,visual observation unavailable,full,14,34.782,35.216,14,99,35.668,279.24077149669586,0.0,0,0.0,26.416717528867963,True,False,False,False,False,37,356,35,0,6,450,8,2
+box_mask,4,508004,False,visual observation unavailable,full,14,34.62,35.054,14,78,,214.46345744966743,0.0,0,0.0,0.8126130690556241,False,False,True,False,True,7,72,7,1,0,276,1,0
+box_mask,5,508005,False,visual observation unavailable,full,14,34.846,35.28,14,88,35.334,269.8157800820475,0.0,0,0.0,23.317422327521538,False,False,False,False,False,24,226,21,0,0,391,3,0
+box_mask,6,508006,True,,full,14,34.782,35.216,14,9,35.268,286.8478693200392,0.0,0,0.0,0.8447680154930124,False,False,True,True,True,58,564,53,1,9,677,4,0
+box_mask,7,508007,True,,full,14,34.91,35.344,14,19,35.734,245.4090958344819,0.0,0,0.0,0.7730569189910917,False,False,True,True,True,34,322,34,0,18,522,1,0
+box_mask,8,508008,False,visual observation unavailable,full,14,34.654,35.088,14,97,35.468,346.3596495799812,0.0,0,0.0,28.58970234192724,True,False,False,False,False,28,287,26,0,6,442,175,154
+box_mask,9,508009,True,,full,13,34.944,35.344,13,0,35.4,271.15910871763515,0.0,0,0.0,0.7886830795699884,False,False,True,True,True,54,518,51,3,19,609,3,0
+box_mask,10,508010,True,,full,13,34.88,35.28,13,8,35.334,249.90523494240483,0.0,0,0.0,1.2262340722716831,False,False,True,True,True,31,294,29,0,17,517,2,0
+box_stop,1,508001,False,visual observation unavailable,no-recovery,13,34.88,35.28,13,40,,187.12684781171765,0.0,0,0.0,0.7703330448578718,False,False,True,False,True,11,111,11,2,0,242,1,0
+box_stop,2,508002,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,200.5149397089413,0.0,0,0.0,1.0336251738420457,False,False,True,False,True,7,72,7,1,1,242,1,0
+box_stop,3,508003,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,191.79894568323627,0.0,0,0.0,0.7762396537152689,False,False,True,False,True,7,70,7,0,0,242,1,0
+box_stop,4,508004,False,visual observation unavailable,no-recovery,14,34.62,35.054,14,40,,214.46440051293732,0.0,0,0.0,0.81488404083035,False,False,True,False,True,7,72,7,1,0,241,1,0
+box_stop,5,508005,False,visual observation unavailable,no-recovery,14,34.846,35.28,14,40,,119.93902717208425,0.0,0,0.0,0.784091831356506,False,False,True,False,True,2,26,0,0,0,242,2,0
+box_stop,6,508006,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,149.24378294924347,0.0,0,0.0,0.866293830059987,False,False,True,False,True,3,36,2,1,0,242,1,0
+box_stop,7,508007,False,visual observation unavailable,no-recovery,14,34.91,35.344,14,40,,191.43262857347491,0.0,0,0.0,0.7508242137810952,False,False,True,False,True,7,66,7,0,5,242,1,0
+box_stop,8,508008,False,visual observation unavailable,no-recovery,14,34.654,35.088,14,40,,209.35454115717278,0.0,0,0.0,0.7598223476576619,False,False,True,False,True,11,112,9,0,1,242,2,0
+box_stop,9,508009,True,,no-recovery,13,34.944,35.344,13,0,35.4,271.15910871763515,0.0,0,0.0,0.7886830795699884,False,False,True,True,True,54,518,51,3,19,609,3,0
+box_stop,10,508010,False,visual observation unavailable,no-recovery,13,34.88,35.28,13,41,,145.93190344898932,0.0,0,0.0,1.3154983846436294,False,False,True,False,True,2,27,0,0,0,244,2,0
+yellow_mask,1,508001,False,visual observation unavailable,full,18,34.88,35.446,0,90,35.534,221.99415845534003,0.0,0,0.0,0.7686514164431107,False,False,True,False,True,11,111,11,2,0,312,3,0
+yellow_mask,2,508002,False,visual observation unavailable,full,18,34.782,35.348,0,90,35.434,291.40206716370943,0.0,0,0.0,25.088459199400827,True,False,False,False,True,34,346,30,1,14,435,6,0
+yellow_mask,3,508003,True,,full,18,34.782,35.348,0,16,35.568,285.4295972044229,0.0,0,0.0,0.8054315613383922,False,False,True,True,True,47,432,45,0,6,604,3,0
+yellow_mask,4,508004,True,,full,18,34.62,35.188,0,27,35.768,241.24058469167048,0.0,0,0.0,0.8272907590442437,False,False,True,True,True,36,335,36,1,7,554,2,0
+yellow_mask,5,508005,False,visual observation unavailable,full,18,34.846,35.412,0,109,,148.61456446560743,0.0,0,0.0,0.7821636657375484,False,False,True,False,True,3,35,1,0,0,309,4,0
+yellow_mask,6,508006,False,visual observation unavailable,full,18,34.782,35.348,0,90,35.434,172.47675563108015,0.0,0,0.0,0.8668021688943789,False,False,True,False,True,4,45,3,1,0,312,4,0
+yellow_mask,7,508007,True,,full,18,34.91,35.476,0,19,35.8,245.8367382192494,0.0,0,0.0,0.830207805311417,False,False,True,True,True,35,331,35,0,15,522,1,0
+yellow_mask,8,508008,False,visual observation unavailable,full,18,34.654,35.22,0,90,35.3,239.5877891458684,0.0,0,0.0,11.845015196275607,False,False,False,False,False,45,474,31,0,1,605,352,309
+yellow_mask,9,508009,True,,full,18,34.944,35.51,0,23,35.6,281.95006506010577,0.0,0,0.0,0.8117419540716136,False,False,True,True,True,52,503,47,3,19,643,5,0
+yellow_mask,10,508010,True,,full,18,34.88,35.446,0,12,35.534,238.60350995548936,0.0,0,0.0,1.2243202195504264,False,False,True,True,True,32,292,29,0,13,543,2,0
+push,1,508001,False,failed checks: retained,full,0,,,0,0,,252.30828889799795,35.0,65,4.55,26.87127406730094,False,False,False,True,True,59,569,58,3,19,558,1,0
+push,2,508002,False,visual observation unavailable,full,0,,,0,97,,276.75654312373763,35.0,65,4.55,22.075194585778853,False,False,False,False,False,40,398,38,1,9,453,4,0
+push,3,508003,False,failed checks: retained,full,0,,,0,0,,288.71432414137706,35.0,65,4.55,28.99107512666614,False,False,False,True,True,51,476,50,1,5,607,1,0
+push,4,508004,False,failed checks: retained,full,0,,,0,0,,235.16221021490279,35.0,65,4.55,27.71073625871388,False,False,False,True,True,33,296,33,1,11,519,0,0
+push,5,508005,False,failed checks: retained,full,0,,,0,0,,303.73271345228176,35.0,65,4.55,28.917946763212633,False,False,False,True,True,69,698,58,0,6,714,5,0
+push,6,508006,False,failed checks: retained,full,0,,,0,17,,270.21127405679545,35.0,65,4.55,28.99756991542567,False,False,False,True,True,53,515,48,1,12,710,8,0
+push,7,508007,False,failed checks: retained,full,0,,,0,20,,245.1308603380188,35.0,65,4.55,28.92722070991266,False,False,False,True,True,34,320,34,0,18,525,1,0
+push,8,508008,False,placement was not verified within the execution budget,full,0,,,0,30,,433.3753186771792,35.0,65,4.55,27.299443217765447,True,False,False,False,True,232,2213,226,0,149,884,12,5
+push,9,508009,False,visual observation unavailable,full,0,,,0,79,,267.1062494731269,35.0,65,4.55,27.205140782580045,False,False,False,False,True,52,510,48,3,17,486,5,0
+push,10,508010,False,visual observation unavailable,full,0,,,0,78,,253.21483313747055,35.0,65,4.55,30.308938104130274,False,False,False,False,False,22,203,20,0,7,433,101,87
+both,1,508001,False,failed checks: retained,full,13,34.88,35.28,13,8,35.334,233.1217530809963,35.0,65,4.55,26.83304628624935,False,False,False,True,True,56,535,56,2,23,550,2,0
+both,2,508002,False,placement was not verified within the execution budget,full,14,34.782,35.216,14,21,35.668,263.2213050474226,35.0,65,4.55,28.780087300076072,False,False,False,False,True,51,498,50,1,14,914,2,0
+both,3,508003,False,failed checks: retained,full,14,34.782,35.216,14,21,35.668,279.19185975329395,35.0,65,4.55,28.777326109282637,False,False,False,True,True,46,442,44,1,6,612,2,0
+both,4,508004,False,visual observation unavailable,full,14,34.62,35.054,14,78,,213.8096423104233,35.0,65,4.55,28.99545041898815,False,False,False,False,True,7,72,7,1,0,276,1,0
+both,5,508005,False,failed checks: retained,full,14,34.846,35.28,14,9,35.334,286.7841702339273,35.0,65,4.55,28.82741134753518,False,False,False,True,True,67,667,57,1,8,698,6,0
+both,6,508006,False,failed checks: retained,full,14,34.782,35.216,14,9,35.268,276.38444507935276,35.0,65,4.55,28.955151838662495,False,False,False,True,True,54,527,48,2,14,658,5,0
+both,7,508007,False,failed checks: retained,full,14,34.91,35.344,14,19,35.734,246.71287762295574,35.0,65,4.55,28.9227054059609,False,False,False,True,True,33,313,33,0,17,523,1,0
+both,8,508008,False,visual observation unavailable,full,14,34.654,35.088,14,97,35.468,420.4809080409204,35.0,65,4.55,44.78817193188398,True,True,False,False,False,28,287,26,0,6,438,168,148
+both,9,508009,False,visual observation unavailable,full,13,34.944,35.344,13,79,35.4,267.1062494731269,35.0,65,4.55,27.205140782580045,False,False,False,False,True,52,510,48,3,17,486,5,0
+both,10,508010,False,failed checks: retained,full,13,34.88,35.28,13,8,35.334,247.65270416989065,35.0,65,4.55,28.89372803914372,False,False,False,True,True,31,295,29,0,17,527,3,0
+both_stop,1,508001,False,visual observation unavailable,no-recovery,13,34.88,35.28,13,40,,210.24297782173895,35.0,65,4.55,26.87235927491295,False,False,False,False,True,11,111,11,2,0,242,1,0
+both_stop,2,508002,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,209.4227198142067,35.0,65,4.55,28.957166176958683,False,False,False,False,True,7,72,7,1,1,242,1,0
+both_stop,3,508003,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,192.0280571420678,35.0,65,4.55,28.82787028207252,False,False,False,False,True,7,70,7,0,0,242,1,0
+both_stop,4,508004,False,visual observation unavailable,no-recovery,14,34.62,35.054,14,40,,213.8171579178206,35.0,65,4.55,28.811217693808086,False,False,False,False,True,7,72,7,1,0,241,1,0
+both_stop,5,508005,False,visual observation unavailable,no-recovery,14,34.846,35.28,14,40,,143.32587530937664,35.0,65,4.55,29.007719317450658,False,False,False,False,True,2,26,0,0,0,242,2,0
+both_stop,6,508006,False,visual observation unavailable,no-recovery,14,34.782,35.216,14,40,,171.03851646389126,35.0,65,4.55,28.927211013161983,False,False,False,False,True,3,36,2,1,0,242,1,0
+both_stop,7,508007,False,visual observation unavailable,no-recovery,14,34.91,35.344,14,40,,191.46799355906128,35.0,65,4.55,28.99259024302589,False,False,False,False,True,7,66,7,0,5,242,1,0
+both_stop,8,508008,False,visual observation unavailable,no-recovery,14,34.654,35.088,14,40,,210.5269541307389,35.0,65,4.55,28.996698915566235,False,False,False,False,True,11,112,9,0,1,242,2,0
+both_stop,9,508009,False,visual observation unavailable,no-recovery,13,34.944,35.344,13,41,35.4,267.1062494731269,35.0,65,4.55,27.211509072449473,False,False,False,False,True,52,510,48,3,17,451,5,0
+both_stop,10,508010,False,visual observation unavailable,no-recovery,13,34.88,35.28,13,41,,169.29977062825358,35.0,65,4.55,29.019220113573006,False,False,False,False,True,2,27,0,0,0,244,2,0
+random_faults,1,508001,False,visual observation unavailable,full,17,34.946,35.48,17,91,35.534,229.86412084616623,-31.781072564516755,85,-5.402782335967848,24.57983004416426,False,False,False,False,True,11,111,11,2,0,310,2,0
+random_faults,2,508002,False,failed checks: retained,full,14,35.248,35.682,14,10,35.734,268.5034217430992,40.18419551058779,81,6.509839672715223,27.18603876992748,False,False,False,True,True,52,504,49,2,10,631,3,0
+random_faults,3,508003,False,failed checks: retained,full,13,35.248,35.648,13,22,36.134,298.5700043879506,-36.68072656554603,98,-7.189422406847022,26.566613954360086,False,False,False,True,True,46,443,45,0,7,608,2,0
+random_faults,4,508004,False,visual observation unavailable,full,12,34.788,35.154,12,85,35.2,244.41719742498498,-41.63937797539194,97,-8.078039327226037,17.077151548194447,False,False,True,False,True,9,90,9,1,0,308,2,0
+random_faults,5,508005,False,visual observation unavailable,full,10,35.212,35.512,10,78,,179.5039677414565,-40.903894270880095,78,-6.381007506257295,27.52535213217081,False,False,False,False,True,5,55,3,0,0,287,3,0
+random_faults,6,508006,False,visual observation unavailable,full,17,35.182,35.716,17,78,,178.9732630815549,38.19834798233466,83,6.340925765067554,27.074921625001984,False,False,False,False,True,6,64,5,1,0,286,2,0
+random_faults,7,508007,False,failed checks: retained,full,15,34.976,35.444,15,19,35.8,245.4906962246342,39.559372023646034,86,6.804211988067118,26.638325773216305,False,False,False,True,True,34,322,34,0,15,523,1,0
+random_faults,8,508008,False,failed checks: retained,full,18,34.788,35.354,18,20,35.634,236.12627685083277,-36.669211486015804,96,-7.040488605315035,27.321458709227077,False,False,False,True,True,46,435,44,0,9,516,2,0
+random_faults,9,508009,True,,full,14,35.276,35.71,14,9,35.768,268.47182766446815,-31.19977771165008,87,-5.428761321827114,8.50120556156596,False,False,True,True,True,53,508,49,3,17,612,4,0
+random_faults,10,508010,True,,full,13,34.68,35.08,13,3,35.134,249.88463856812533,30.758275234028655,87,5.3519398907209865,22.670809425338124,False,False,True,True,True,33,313,31,0,15,564,4,0
+ignore,1,508001,False,visual observation unavailable,ignore,0,,,0,78,,171.79394181225317,0.0,0,0.0,19.311389514998652,False,False,True,False,False,9,9,9,0,9,0,0,0
+ignore,2,508002,False,visual observation unavailable,ignore,0,,,0,120,,161.84336775006767,0.0,0,0.0,3.049289261450938,False,False,True,False,False,127,127,127,0,127,0,0,0
+ignore,3,508003,False,visual observation unavailable,ignore,0,,,0,78,,177.54175804210402,0.0,0,0.0,21.655445966315263,False,False,True,False,False,14,14,14,0,14,0,0,0
+ignore,4,508004,False,visual observation unavailable,ignore,0,,,0,78,,189.3987717414404,0.0,0,0.0,19.114276575376845,False,False,True,False,False,10,10,10,0,10,0,0,0
+ignore,5,508005,False,visual observation unavailable,ignore,0,,,0,78,,170.58807413442662,0.0,0,0.0,19.080247194415488,False,False,True,False,False,9,9,9,0,9,0,0,0
+ignore,6,508006,False,visual observation unavailable,ignore,0,,,0,78,,190.7266057737751,0.0,0,0.0,19.26140682816289,False,False,True,False,False,10,10,10,0,10,0,0,0
+ignore,7,508007,False,visual observation unavailable,ignore,0,,,0,78,,154.2724542182759,0.0,0,0.0,11.567015604727086,True,False,False,False,False,21,21,21,0,21,0,0,0
+ignore,8,508008,False,visual observation unavailable,ignore,0,,,0,89,,184.52024782135604,0.0,0,0.0,19.15213755694126,False,False,True,False,False,29,29,29,0,29,0,0,0
+ignore,9,508009,False,visual observation unavailable,ignore,0,,,0,78,,188.74019788831322,0.0,0,0.0,19.082975894760228,False,False,True,False,False,10,10,10,0,10,0,0,0
+ignore,10,508010,False,visual observation unavailable,ignore,0,,,0,78,,185.02078653203966,0.0,0,0.0,19.1076705278273,False,False,True,False,False,13,13,13,0,13,0,0,0
+wait,1,508001,False,placement was not verified within the execution budget,wait,0,,,0,0,,226.4683323372549,0.0,0,0.0,0.7559318752374448,False,False,True,False,True,136,136,15,0,15,901,11,0
+wait,2,508002,False,placement was not verified within the execution budget,wait,0,,,0,0,,219.89975625549803,0.0,0,0.0,1.0343717900252316,False,False,True,False,True,145,145,14,0,14,880,14,0
+wait,3,508003,False,placement was not verified within the execution budget,wait,0,,,0,0,,202.52794619397324,0.0,0,0.0,0.7723030493271412,False,False,True,False,True,112,112,18,0,18,880,14,0
+wait,4,508004,False,placement was not verified within the execution budget,wait,0,,,0,0,,275.64832087963583,0.0,0,0.0,0.8028679841667621,False,False,True,False,True,114,114,19,0,19,895,15,0
+wait,5,508005,False,visual observation unavailable,wait,0,,,0,78,,239.48271892758075,0.0,0,0.0,0.7699201257273384,False,False,True,False,True,86,86,11,0,11,763,13,0
+wait,6,508006,False,placement was not verified within the execution budget,wait,0,,,0,0,,235.48247845563827,0.0,0,0.0,0.8597005292542266,False,False,True,False,True,116,116,18,0,18,880,14,0
+wait,7,508007,False,visual observation unavailable,wait,0,,,0,83,,195.2610545119461,0.0,0,0.0,0.7411916081554083,False,False,True,False,True,13,13,3,0,3,372,4,0
+wait,8,508008,False,placement was not verified within the execution budget,wait,0,,,0,5,,234.2604846591741,0.0,0,0.0,0.754265205348888,False,False,True,False,True,105,105,15,0,15,905,18,0
+wait,9,508009,False,placement was not verified within the execution budget,wait,0,,,0,0,,235.24195916123637,0.0,0,0.0,0.7775917952242047,False,False,True,False,True,138,138,12,0,12,880,13,0
+wait,10,508010,False,placement was not verified within the execution budget,wait,0,,,0,0,,265.514780066088,0.0,0,0.0,1.3019235768661663,False,False,True,False,True,115,115,22,0,22,881,16,0
+freeze,1,508001,False,failed checks: docked,freeze,0,,,0,0,,215.3807533689619,0.0,0,0.0,0.26133503400807057,False,False,True,False,True,47,447,46,0,25,638,1,0
+freeze,2,508002,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,285.9885097315777,0.0,0,0.0,0.9113703967103602,False,False,True,False,True,61,608,60,6,11,644,1,0
+freeze,3,508003,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,262.30097982058413,0.0,0,0.0,0.7805158550599731,False,False,True,False,True,53,511,50,2,7,709,2,0
+freeze,4,508004,False,failed checks: docked,freeze,0,,,0,0,,252.19192202563485,0.0,0,0.0,0.8667969773828238,False,False,True,False,True,34,314,34,1,5,666,0,0
+freeze,5,508005,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,265.86529264647726,0.0,0,0.0,0.7590533578082638,False,False,True,False,True,69,694,59,0,21,760,10,0
+freeze,6,508006,False,visual observation unavailable,freeze,0,,,0,78,,260.1568569179812,0.0,0,0.0,22.055682827788395,False,False,True,False,False,24,224,23,1,7,412,87,77
+freeze,7,508007,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,243.59149545002643,0.0,0,0.0,0.8228365572821867,False,False,True,False,True,33,305,33,0,14,721,0,0
+freeze,8,508008,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,228.09886512970814,0.0,0,0.0,0.8005623023850171,False,False,True,False,True,58,575,57,4,20,635,1,0
+freeze,9,508009,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,244.35850905999396,0.0,0,0.0,0.8094751385929041,False,False,True,False,True,54,503,50,0,15,640,4,0
+freeze,10,508010,False,placement could not be confirmed after withdrawal,freeze,0,,,0,0,,262.0998496085125,0.0,0,0.0,1.3368500289860465,False,False,True,False,True,33,319,31,1,9,568,2,0
+no_trim,1,508001,False,failed checks: retained,no-trim,0,,,0,0,,252.0833731225552,35.0,65,4.55,27.560928231828477,False,False,False,True,True,57,554,56,2,23,539,1,0
+no_trim,2,508002,False,visual observation unavailable,no-trim,0,,,0,97,,269.0211251434893,35.0,65,4.55,28.221458254314218,False,False,False,False,False,40,388,37,2,13,452,4,0
+no_trim,3,508003,False,failed checks: retained,no-trim,0,,,0,0,,280.65888584780066,35.0,65,4.55,29.001004844660123,False,False,False,True,True,50,469,46,0,5,601,2,0
+no_trim,4,508004,False,failed checks: retained,no-trim,0,,,0,0,,235.46649603207342,35.0,65,4.55,28.976665180796772,False,False,False,True,True,33,305,33,1,11,501,0,0
+no_trim,5,508005,False,visual observation unavailable,no-trim,0,,,0,78,,268.76835118323316,35.0,65,4.55,24.650106226951635,False,False,False,False,False,26,243,24,0,0,471,183,160
+no_trim,6,508006,False,failed checks: retained,no-trim,0,,,0,0,,267.59848154483996,35.0,65,4.55,28.79868755690092,False,False,False,True,True,60,568,55,3,14,679,5,0
+no_trim,7,508007,False,failed checks: retained,no-trim,0,,,0,20,,245.59265433713225,35.0,65,4.55,28.992208677505065,False,False,False,True,True,34,319,34,0,18,523,1,0
+no_trim,8,508008,False,obstacle contact,no-trim,0,,,0,22,,243.57130968203896,35.0,65,4.55,28.922080509534577,False,False,False,True,False,64,670,49,1,10,676,121,101
+no_trim,9,508009,False,failed checks: retained,no-trim,0,,,0,18,,271.9705373703492,35.0,65,4.55,28.8255567856026,False,False,False,True,True,53,518,50,3,16,799,3,0
+no_trim,10,508010,False,failed checks: retained,no-trim,0,,,0,0,,252.62052377849426,35.0,65,4.55,28.892010591165164,False,False,False,True,True,31,285,29,0,16,522,3,0
+right_lag,1,508001,True,,full,0,,,0,0,,250.0093246591798,0.0,0,0.0,0.783077263110097,False,False,True,True,True,56,539,55,3,12,552,1,0
+right_lag,2,508002,True,,full,0,,,0,0,,260.9947102350664,0.0,0,0.0,0.8986434220534861,False,False,True,True,True,55,518,51,2,12,641,4,0
+right_lag,3,508003,True,,full,0,,,0,0,,268.06432607124754,0.0,0,0.0,0.7498186447401793,False,False,True,True,True,52,500,49,0,5,605,3,0
+right_lag,4,508004,True,,full,0,,,0,0,,236.44035331948547,0.0,0,0.0,0.8197524016433251,False,False,True,True,True,35,320,35,1,10,515,0,0
+right_lag,5,508005,False,visual observation unavailable,full,0,,,0,79,,267.1212595336744,0.0,0,0.0,26.44915093155166,False,False,False,False,False,25,234,22,0,1,402,72,60
+right_lag,6,508006,True,,full,0,,,0,0,,291.1244800199719,0.0,0,0.0,0.8494198019825071,False,False,True,True,True,58,558,54,1,14,659,4,0
+right_lag,7,508007,True,,full,0,,,0,0,,243.78320256065274,0.0,0,0.0,0.8054594961883568,False,False,True,True,True,33,308,33,0,13,527,0,0
+right_lag,8,508008,True,,full,0,,,0,0,,226.6003595327227,0.0,0,0.0,0.9733473172511444,False,False,True,True,True,44,418,42,0,13,489,1,0
+right_lag,9,508009,True,,full,0,,,0,0,,271.15910871763543,0.0,0,0.0,0.7886830795699884,False,False,True,True,True,54,518,51,3,19,609,3,0
+right_lag,10,508010,False,visual observation unavailable,full,0,,,0,78,,255.40481067461164,0.0,0,0.0,12.351013116339894,False,False,False,False,False,23,211,21,0,8,365,20,14
+new_full,1,526401,True,,full,0,,,0,0,,241.88732768875678,0.0,0,0.0,0.7886507465285253,False,False,True,True,True,30,270,30,0,17,484,0,0
+new_full,2,526402,True,,full,0,,,0,0,,248.08475406459706,0.0,0,0.0,1.0947995250273004,False,False,True,True,True,32,289,32,0,13,501,0,0
+new_full,3,526403,True,,full,0,,,0,0,,286.8267118583433,0.0,0,0.0,1.3152433234956944,False,False,True,True,True,60,591,53,1,20,662,7,0
+new_full,4,526404,True,,full,0,,,0,0,,241.72049901120027,0.0,0,0.0,1.1547783337073831,False,False,True,True,True,38,389,36,1,6,543,2,0
+new_full,5,526405,True,,full,0,,,0,0,,221.67777141579865,0.0,0,0.0,0.7622729170054513,False,False,True,True,True,40,382,40,0,26,475,0,0
+new_full,6,526406,True,,full,0,,,0,0,,251.89914593786233,0.0,0,0.0,0.7067248403728283,False,False,True,True,True,62,568,61,1,12,653,2,0
+new_full,7,526407,True,,full,0,,,0,0,,232.3848182055705,0.0,0,0.0,0.8650560675470702,False,False,True,True,True,41,371,41,0,16,484,0,0
+new_full,8,526408,True,,full,0,,,0,0,,293.2278295413712,0.0,0,0.0,1.2677227614900646,False,False,True,True,True,59,569,54,2,12,626,5,0
+new_full,9,526409,False,visual observation unavailable,full,0,,,0,78,,267.867854292225,0.0,0,0.0,11.873302657643324,False,False,False,False,False,29,289,23,1,1,568,315,279
+new_full,10,526410,True,,full,0,,,0,0,,234.44999246118508,0.0,0,0.0,0.8422547120675546,False,False,True,True,True,58,557,55,1,23,649,2,0
+new_full,11,526411,False,visual observation unavailable,full,0,,,0,78,,248.7301728861092,0.0,0,0.0,19.97524920995981,False,False,True,False,False,31,279,28,0,12,361,22,18
+new_full,12,526412,False,visual observation unavailable,full,0,,,0,79,,260.9012961566551,0.0,0,0.0,15.764457650043022,True,False,False,False,False,56,543,50,2,9,488,7,0
+new_rolling,1,526401,True,,rolling-place,0,,,0,0,,241.88732768875678,0.0,0,0.0,0.7916444909174827,False,False,True,True,True,54,294,54,0,41,524,1,0
+new_rolling,2,526402,True,,rolling-place,0,,,0,0,,248.08475406459706,0.0,0,0.0,1.0979444430388992,False,False,True,True,True,86,343,79,0,60,643,4,0
+new_rolling,3,526403,True,,rolling-place,0,,,0,0,,286.8267118583433,0.0,0,0.0,1.313548628715359,False,False,True,True,True,81,612,74,1,41,669,7,0
+new_rolling,4,526404,True,,rolling-place,0,,,0,0,,241.72049901120027,0.0,0,0.0,1.154443588920655,False,False,True,True,True,62,413,60,1,30,575,3,0
+new_rolling,5,526405,True,,rolling-place,0,,,0,0,,221.67777141579865,0.0,0,0.0,0.7644220038695894,False,False,True,True,True,65,407,65,0,51,475,0,0
+new_rolling,6,526406,True,,rolling-place,0,,,0,0,,251.89914593786233,0.0,0,0.0,0.708461008101363,False,False,True,True,True,94,600,86,1,37,713,4,0
+new_rolling,7,526407,True,,rolling-place,0,,,0,0,,232.3848182055705,0.0,0,0.0,0.867522910360296,False,False,True,True,True,65,395,65,0,40,482,1,0
+new_rolling,8,526408,True,,rolling-place,0,,,0,0,,293.2278295413712,0.0,0,0.0,1.2698740094985812,False,False,True,True,True,80,590,75,2,33,660,6,0
+new_rolling,9,526409,False,visual observation unavailable,rolling-place,0,,,0,78,,267.867854292225,0.0,0,0.0,11.873302657643324,False,False,False,False,False,29,289,23,1,1,568,315,279
+new_rolling,10,526410,True,,rolling-place,0,,,0,0,,234.44999246118508,0.0,0,0.0,0.8507796424456802,False,False,True,True,True,107,606,101,1,69,609,3,0
+new_rolling,11,526411,False,visual observation unavailable,rolling-place,0,,,0,78,,248.7301728861092,0.0,0,0.0,19.97524920995981,False,False,True,False,False,31,279,28,0,12,361,22,18
+new_rolling,12,526412,False,visual observation unavailable,rolling-place,0,,,0,79,,260.9012961566551,0.0,0,0.0,15.764457650043022,True,False,False,False,False,56,543,50,2,9,488,7,0

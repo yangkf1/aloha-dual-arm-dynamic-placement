@@ -1,0 +1,21 @@
+chapter,label,start_frame,start_s,kind,source_start,speed,source,sha256,frames,end_exclusive,duration_s,source_frames,output_frames_per_source_frame
+1,Packing and transfer,0,0.0,annotated workcell,0,1,AIR5058_Bench_Alloy_1x.mp4,9dc787789a82e07e8edd76c85524903b7a3348973c14050a91f0d1960aaa45ed,1421,1421,47.3667,,
+2,Which tips change height?,1421,47.3667,logged measurements,,,AIR5058_Bench/figures/probe_motion.png,899db1d49e7a6a69f51b111dc8f1c1e3e2ac8f8f3e43ab6f1f993b75c9e18f13,240,1661,8.0,,
+3,What the cameras actually see,1661,55.3667,logged measurements,,,AIR5058_Bench/figures/camera_mask.png,1755fc2d8eca50ee96d1118a8ba1ff3fe61d130d0232ee7255bd02c6805f9696,270,1931,9.0,,
+4,Predicting the moving tip,1931,64.3667,logged measurements,,,AIR5058_Bench/figures/forecast_accuracy.png,71a1b650358922ed5bfe1a1c99d8bf7e01e3eabbd1af83a52e505b5c25273393,270,2201,9.0,,
+5,"One start, seven operations",2201,73.3667,logged measurements,,,AIR5058_Bench/figures/autonomy_snapshots.png,c402546f9500f764631c34db2a41e4511ca0778d89196629f204f40f1ad5b733,240,2441,8.0,,
+6,Uncut trial 03 at 1x,2441,81.3667,continuous 1x trial,0,1.0,AIR5058_Bench/video/Trial03_ThreeViews_1x.mp4,9e4518c911b4a8bf62c9713da53a6f29028643c5f8d903780ce3301f8276df81,1480,3921,49.3333,1480,1
+7,Both arms in table coordinates,3921,130.7,logged measurements,,,AIR5058_Bench/figures/robot_trajectories_3d.png,062878d40b3e60c39ca6654b6a8197d8a32396ecc2b3a423baa06364fe2a2aec,270,4191,9.0,,
+8,Tracking through seven operations,4191,139.7,logged measurements,,,AIR5058_Bench/figures/step_error_evolution.png,7372972efe4410a3c9f1d53f864a8dcbfda1c72ecc0db1d3cd9c97001453fea8,390,4581,13.0,,
+9,Tracking after release,4581,152.7,logged measurements,,,AIR5058_Bench/figures/moving_dock.png,561521c6e392d717d620c5ba77daff518c661d2060b12e4538da74e46d086390,240,4821,8.0,,
+10,Ten consecutive starts,4821,160.7,logged measurements,,,AIR5058_Bench/figures/consecutive_trials.png,b29faf799b442b7aff5c00855faf18d230cbbe85472976932ad59730e5d76f87,300,5121,10.0,,
+11,Two approaches to the handles,5121,170.7,paired comparison,0,1.0,AIR5058_Bench/video/Compare_approach.mp4,b392c6d69a790447809be7326745a50d3ac72a48a8cbe6eaa327179f6f9c4e4c,240,5361,8.0,240,1
+12,Does a shorter approach help?,5361,178.7,logged measurements,,,AIR5058_Bench/figures/pregrasp_paths.png,84b417fb15d1b1c954f7a0d074e8eb974f228392227ff77affe81eb9c44afed9,240,5601,8.0,,
+13,What obstacle tracking changes,5601,186.7,paired comparison,0,1.0,AIR5058_Bench/video/Compare_avoid.mp4,a6a69a88bfb246d16c170431d798fd111cc4f12fa3993b0d5b3dbe098eeb1dca,360,5961,12.0,360,1
+14,Tote visibility and recovery,5961,198.7,paired comparison,0,0.5,AIR5058_Bench/video/Compare_mask.mp4,9a72f263c8592721f30828447f21f2ba705971a5aff090c5ea9f7439d9b0d8ba,480,6441,16.0,240,2
+15,The cost of stopping or continuing,6441,214.7,logged measurements,,,AIR5058_Bench/figures/ablation_and_failure.png,4f4712a27b8cf6d712cc2469084172f9905fe9d15ba4a55b80ad8f9056584155,330,6771,11.0,,
+16,The part can slide inside the tote,6771,225.7,paired comparison,0,0.5,AIR5058_Bench/video/Compare_push.mp4,12dea55568c2b76392a9d17579cbca1671a495805646c13338b30d3243e66428,420,7191,14.0,210,2
+17,Force response across eight levels,7191,239.7,logged measurements,,,AIR5058_Bench/figures/force_response.png,b4c5040b94dd51bc28b3374d45a877c1b317e5758481b75dcb50cdcebb4a6dee,300,7491,10.0,,
+18,Both failed trials at half speed,7491,249.7,paired comparison,0,0.5,AIR5058_Bench/video/Compare_loss.mp4,3204c857cbe94e15dddca419ec159c75058f0fb88031f808c83e12b1367b65ea,330,7821,11.0,165,2
+19,What happened before contact?,7821,260.7,logged measurements,,,AIR5058_Bench/figures/failure_timeline.png,a032dce726b26e3f2f57b607ae699bdce3dab2effd982a0a3d310aa76990ae52,300,8121,10.0,,
+20,What the trials support,8121,270.7,annotated workcell,1151,1,AIR5058_Bench_Alloy_1x.mp4,9dc787789a82e07e8edd76c85524903b7a3348973c14050a91f0d1960aaa45ed,270,8391,9.0,,

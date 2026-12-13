@@ -1,0 +1,46 @@
+{
+  "seed": 105058,
+  "indices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "batches": {
+    "nominal": {
+      "cases": ["nominal"],
+      "strategies": ["adaptive"]
+    },
+    "paired": {
+      "cases": ["traffic", "park", "change"],
+      "strategies": ["adaptive", "fixed", "wait"]
+    },
+    "robustness": {
+      "cases": ["traffic_dropout", "traffic_impulse", "persistent_loss"],
+      "strategies": ["adaptive"],
+      "overrides": {
+        "traffic_impulse": [1, 2, 3, 4, 5],
+        "persistent_loss": [1, 2, 3]
+      }
+    }
+  },
+  "cases": {
+    "nominal": {"scene": "dropout", "sensor": "none", "impulse": false},
+    "traffic": {"scene": "traffic", "sensor": "none", "impulse": false},
+    "park": {"scene": "park", "sensor": "none", "impulse": false},
+    "change": {"scene": "change", "sensor": "none", "impulse": false},
+    "traffic_dropout": {"scene": "traffic", "sensor": "transient", "impulse": false},
+    "traffic_impulse": {"scene": "traffic", "sensor": "none", "impulse": true},
+    "persistent_loss": {"scene": "blind", "sensor": "persistent", "impulse": false}
+  },
+  "transient_dropout": {
+    "obstacle": "cart_b",
+    "seed_stream": 611,
+    "onset_s": [0.55, 0.95],
+    "duration_s": [0.4, 0.65]
+  },
+  "snapshots": {
+    "nominal": 1,
+    "traffic": 1,
+    "park": 1,
+    "change": 1,
+    "traffic_dropout": 1,
+    "traffic_impulse": 1,
+    "persistent_loss": 1
+  }
+}

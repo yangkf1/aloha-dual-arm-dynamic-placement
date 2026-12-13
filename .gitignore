@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+.venv/
+.bench-env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Archives, Wheels & Large Media
+*.zip
+*.whl
+*.mp4
+*.mov
+*.avi
+*.npz
+
+# Local Simulation Outputs & Caches
+results/
+checks_run/
+sample/
+review/
+complete/
+AIR5058_Bench/data/
+AIR5058_Bench/video/*.mp4
+AIR5058_Bench/checks/clean_repeats/
+AIR5058_Bench/.verify/
+.DS_Store
+Thumbs.db

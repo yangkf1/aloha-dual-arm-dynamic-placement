@@ -1,0 +1,66 @@
+﻿AIR5058  双臂装箱与动态接驳
+A 款滑盖箱 · 灰色 Carry-Lab 接驳架 · 全桌双导轨 · 无高立柱
+-------------------------------------------------------------------
+
+只看实验
+  请先把整个压缩包解压到本地，再双击「00_打开实验总览.html」。
+  观看不需要安装 Python、联网或启动服务器。建议用 Chrome 或 Edge。
+  如果浏览器没有自动跳转，直接打开 AIR5058_Bench/index.html。
+  首页选步骤可跳到对应画面。下滑到“实验视频”可以按章节看汇总片和中文提示。
+
+先看这几项
+  AIR5058_Bench/video/Review_EN.mp4
+    英文画面，无配音，4 分 39.70 秒。中文字幕为 Review_EN.zh.srt。
+    1 分 21.37 秒开始连续演示第 3 轮。视频中各片段标有播放速度。
+  AIR5058_Bench/video/Trial03_ThreeViews_1x.mp4
+    第 3 轮单独原速版，种子 508003，三视角，完整 1,480 帧。
+  AIR5058_Bench/video/Compare_loss.mp4
+    第 5、10 轮失握与碰撞的事件顺序。两次失败均保留。
+  AIR5058_Bench/七步定位与控制.html
+    各步 policy、相机定位、执行器输入、阶段切换条件和代码入口。
+  AIR5058_Bench/要求逐项核对.html
+    课程里各个实验要求所对应的数据、录像、测试和限制。
+  根目录的 AIR5058_Bench_Alloy_1x.mp4 和 2x 文件
+    另一独立示例 507002 的无面板镜头，未计入主评估。
+
+结果怎么读
+  主评估为连续 10 轮，8 轮通过全部 10 项验收。全部 10 轮都装箱并抬起。
+  成功轮最终水平误差中位数 4.281 mm，平均仿真时间 48.21 s。
+  新起点 12 个，当前随动和原滚动方案均为 9/12。
+  262 轮包括连续 10、配对对照 140、新起点 24、补充推力 60、倾腕 22、计算负载 6。
+  23 个不同起点被多组复用，不能把 262 当成独立样本计算一个总成功率。
+  另有 58 项自动化测试，全部通过。离线独立复跑的 10 轮仍为 8/10。
+  独立复跑的 14,016 帧物理状态与原始主评估逐帧相同。
+  第 5、10 轮的失败保留在统计中。所有数据均来自仿真。
+
+数据放在哪里
+  AIR5058_Bench/analysis/runs.csv             全部 262 轮
+  AIR5058_Bench/analysis/run_steps.csv        实际执行的 1,743 个步骤
+  AIR5058_Bench/analysis/consecutive10.csv    连续评估
+  AIR5058_Bench/analysis/group_rates.csv      核心分组结果
+  AIR5058_Bench/analysis/push_sweep.csv       外力与工件偏移
+  AIR5058_Bench/data/                         原始 CSV、JSON 和 NPZ 状态序列
+  AIR5058_Bench/figures/                      13 张图的 PNG 和 PDF，8 张独立快照
+  AIR5058_Bench/video/                        22 段实验视频、来源、章节、字幕和索引
+  AIR5058_Bench/checks/                       测试、复现记录、校验结果
+  AIR5058_Bench/checks/clean_repeats/         解压运行的独立示例与十轮原始结果
+  AIR5058_Bench/engineering/                  早期诊断，未纳入主评估统计
+
+需要重跑时
+  要求 Windows x64、64 位 CPython 3.13、可用的桌面 OpenGL。
+  在能看到 bootstrap.py 的目录打开 PowerShell，选择下列命令。
+  py -3.13 bootstrap.py                       默认单次示例，种子 507002
+  py -3.13 bootstrap.py --mode tests          只做代码和机制测试
+  py -3.13 bootstrap.py --mode eval10         顺序生成新的一批 10 轮
+  py -3.13 bootstrap.py --verify-only          核验运行文件
+  py -3.13 AIR5058_Bench/checks/verify_files.py
+                                              核验实验文件
+  其余实验、成对对照和导出方式见 README.md。
+  21 个锁定的依赖包已放到 wheels/，首次安装会在本目录创建独立环境。
+  当前环境使用 Python 3.13.12 和 MuJoCo 4.1.0。其他系统未经实测。
+  默认仿真会写入新的 results/ 时间戳目录。不要把原始 data/ 当作新实验输出目录。
+
+使用边界
+  这里是 AI 辅助的内部实验材料。原课程文件禁止直接使用 AI 生成内容。
+  请按课程规则由本组自行复核并独立完成课程成果，配音和贡献比例需由真实成员提供。
+  未附 PPT 和报告，未向课程平台提交。

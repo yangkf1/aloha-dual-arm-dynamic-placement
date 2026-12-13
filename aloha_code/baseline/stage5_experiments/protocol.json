@@ -1,0 +1,29 @@
+{
+  "base_seed": 15058,
+  "trial_indices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "conditions": {
+    "nominal": {"push": false, "dropout": false},
+    "dropout": {"push": false, "dropout": true},
+    "push": {"push": true, "dropout": false},
+    "combined": {"push": true, "dropout": true}
+  },
+  "controllers": {
+    "full": {"transport": "adaptive", "trim": true, "vision_recovery": true},
+    "no_trim": {"transport": "adaptive", "trim": false, "vision_recovery": true},
+    "no_vision_recovery": {"transport": "adaptive", "trim": true, "vision_recovery": false},
+    "fixed_preload": {"transport": "clamp", "trim": false, "vision_recovery": true},
+    "baseline": {"transport": "baseline", "trim": false, "vision_recovery": true}
+  },
+  "cells": {
+    "nominal": ["full", "no_trim", "no_vision_recovery"],
+    "dropout": ["full", "no_trim", "no_vision_recovery"],
+    "push": ["full", "no_trim", "no_vision_recovery", "fixed_preload", "baseline"],
+    "combined": ["full", "no_trim", "no_vision_recovery"]
+  },
+  "sampling": "Use Stage 2 sample_trial for all initial poses, payload offsets, and event plans. Match each trial index across every cell and execute indices in order within each cell. Stage 2 and 4 development runs used base seed 5058.",
+  "controller_lock": "Use the existing Stage 4 controller.json, Stage 2 scene, and Stage 3 rendered camera pipeline. Disabled trim leaves the adaptive pinch, recovery pause, and release guards active. Disabled visual recovery stops on stale vision during orientation. Fixed preload uses the closed control limit during carry; baseline uses the original grip setpoint. All five controllers use the same placement gates.",
+  "render": {"camera_resolution_px": [1280, 720], "fps": 30, "shadow_size": 8192},
+  "primary_outcome": "Full run reaches the controller's independent stable seat check and passes the separate final simulator-truth check. Count all ten runs regardless of whether a scheduled event was reached.",
+  "secondary_outcomes": ["simulated duration", "translation and yaw errors among successful runs", "failure phase", "paired discordance", "event reach", "carry/orientation hold durations", "gripper command tracking error by phase"],
+  "case_reporting": "Select the lowest-index successful full-vs-failed ablation pair after the fixed batch; prefer combined for vision and push for shared trim. Retain and identify any replay and compare its outcome and trajectory to the original run."
+}
