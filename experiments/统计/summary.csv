@@ -1,0 +1,8 @@
+﻿case,n,full_pass,probe_hit_trials,dock_vision_timeouts,cross_timeouts,reached_docking,docked,retained,event_trials,median_step6_to_dock_s,median_docked_xy_mm,median_part_max_mm,median_step6_span_mm,median_sim_s,median_dock_to_release_s,median_last_masked_xy_mm,median_reacquired_xy_mm,median_reacquired_to_release_s
+plan,10,9,1,0,0,10,10,10,0,7.4,1.506,0.7855,81.497,47.468,3.04,,,
+wait,10,0,0,0,10,0,0,10,0,,,0.8035,0.087,50.54,,,,
+direct,10,0,10,4,0,10,6,8,0,4.6,2.02,20.677,24.9725,43.828,2.74,,,
+no_clear,10,7,3,2,0,10,8,9,0,9.2,1.607,0.799,100.698,47.832,2.34,,,
+mask,10,9,1,0,0,10,10,10,10,7.4,1.6105,0.7795,81.497,47.86,3.44,6.758279,6.729542,2.56
+freeze,10,9,1,0,0,10,10,10,10,7.4,1.5435,0.7805,81.497,47.944,3.44,10.397945,10.73445,2.56
+push,10,9,1,0,0,10,10,10,10,7.4,1.5695,13.9765,81.1225,47.456,3.22,,,
