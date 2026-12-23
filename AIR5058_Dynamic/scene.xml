@@ -1,0 +1,658 @@
+<mujoco model="AIR5058 Dynamic">
+  <compiler angle="radian" meshdir="assets" texturedir="assets" />
+  <option impratio="10" cone="elliptic" />
+  <statistic meansize="0.05" extent="0.8" />
+  <visual>
+    <global elevation="-29" fovy="40" azimuth="100" offwidth="1280" offheight="720" />
+    <quality shadowsize="1536" offsamples="2" />
+    <headlight ambient=".38 .4 .43" diffuse=".28 .29 .31" specular=".03 .03 .03" />
+    <rgba haze="0.15 0.25 0.35 1" />
+  </visual>
+  <default>
+    <default class="vx300s">
+      <joint actuatorfrcrange="-35 35" axis="0 1 0" />
+      <site group="4" />
+      <default class="waist">
+        <joint range="-3.14158 3.14158" damping="5.76" axis="0 0 1" />
+        <general ctrlrange="-3.14158 3.14158" input="pos" biastype="affine" gainprm="43" biasprm="0 -43" />
+      </default>
+      <default class="shoulder">
+        <joint range="-1.85005 1.25664" actuatorfrcrange="-144 144" armature="0.395" damping="20" frictionloss="2" />
+        <general ctrlrange="-1.85005 1.25664" input="pos" biastype="affine" gainprm="265" biasprm="0 -265" />
+      </default>
+      <default class="elbow">
+        <joint range="-1.76278 1.6057" actuatorfrcrange="-59 59" armature="0.383" damping="18.49" frictionloss="1.15" />
+        <general ctrlrange="-1.76278 1.6057" input="pos" biastype="affine" gainprm="227" biasprm="0 -227" />
+      </default>
+      <default class="forearm_roll">
+        <joint range="-3.14158 3.14158" actuatorfrcrange="-22 22" armature="0.14" damping="6.78" axis="1 0 0" />
+        <general ctrlrange="-3.14158 3.14158" input="pos" biastype="affine" gainprm="78" biasprm="0 -78" />
+      </default>
+      <default class="wrist_angle">
+        <joint range="-1.8675 2.23402" armature="0.008" damping="6.28" />
+        <general ctrlrange="-1.8675 2.23402" input="pos" biastype="affine" gainprm="37" biasprm="0 -37" />
+      </default>
+      <default class="wrist_rotate">
+        <joint range="-3.14158 3.14158" damping="1.2" axis="1 0 0" />
+        <general ctrlrange="-3.14158 3.14158" input="pos" biastype="affine" gainprm="10.4" biasprm="0 -10.4" />
+      </default>
+      <default class="finger">
+        <joint type="slide" armature="0.243" damping="40" />
+        <general ctrlrange="0.002 0.037" input="pos" biastype="affine" gainprm="2000" biasprm="0 -2000 -124" />
+        <default class="left_finger">
+          <joint range="0 0.041" axis="0 0 -1" />
+        </default>
+        <default class="right_finger">
+          <joint range="0 0.041" axis="0 0 -1" />
+        </default>
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0" material="black" />
+      </default>
+      <default class="collision">
+        <geom type="mesh" condim="6" group="3" friction="1 0.005 0.0005" solref="0.01" />
+        <default class="sphere_collision">
+          <geom size="0.0006 0 0" type="sphere" rgba="1 0 0 1" />
+        </default>
+      </default>
+    </default>
+    <default class="frame">
+      <geom type="mesh" group="1" material="black" />
+    </default>
+    <default class="tote">
+      <geom type="box" friction="0.9 0.006 0.0002" rgba="0.12 0.49 0.63 1" density="370" />
+    </default>
+    <default class="rack">
+      <geom type="box" friction="0.8" material="rack_paint" />
+    </default>
+  </default>
+  <asset>
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1=".14 .19 .22" rgb2=".4 .48 .55" width="512" height="3072" />
+    <texture type="2d" colorspace="auto" name="groundplane" builtin="checker" mark="none" rgb1=".32 .39 .44" rgb2=".32 .39 .44" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <texture type="2d" colorspace="linear" name="small_meta_table_diffuse" file="small_meta_table_diffuse.png" />
+    <material name="black" rgba="0.15 0.15 0.15 1" />
+    <material name="groundplane" texture="groundplane" texrepeat="5 5" texuniform="true" reflectance="0" />
+    <material name="table" texture="small_meta_table_diffuse" />
+    <material name="metal" rgba="0.517 0.529 0.537 1" />
+    <material name="rack_paint" specular="0.2" shininess="0.2" rgba="0.22 0.28 0.34 1" />
+    <material name="guide_paint" specular="0.15" shininess="0.2" rgba="0.93 0.72 0.24 1" />
+    <material name="load_cover" specular="0.2" shininess="0.2" rgba="0.41 0.46 0.52 1" />
+    <material name="brushed" specular="0.68" shininess="0.27" rgba="0.573 0.608 0.64 1" />
+    <material name="bracket" specular="0.34" shininess="0.23" rgba="0.106 0.139 0.167 1" />
+    <material name="joint" specular="0.44" shininess="0.2" rgba="0.183 0.21 0.232 1" />
+    <mesh name="vx300s_1_base" content_type="model/stl" file="vx300s_1_base.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_2_shoulder" content_type="model/stl" file="vx300s_2_shoulder.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_3_upper_arm" content_type="model/stl" file="vx300s_3_upper_arm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_4_upper_forearm" content_type="model/stl" file="vx300s_4_upper_forearm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_5_lower_forearm" content_type="model/stl" file="vx300s_5_lower_forearm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_6_wrist" content_type="model/stl" file="vx300s_6_wrist.stl" scale="0.001 0.001 0.001" />
+    <mesh name="vx300s_7_gripper_prop" content_type="model/stl" file="vx300s_7_gripper_prop.stl" />
+    <mesh name="vx300s_7_gripper_bar" content_type="model/stl" file="vx300s_7_gripper_bar.stl" />
+    <mesh name="vx300s_7_gripper_wrist_mount" content_type="model/stl" file="vx300s_7_gripper_wrist_mount.stl" />
+    <mesh name="vx300s_8_custom_finger_left" content_type="model/stl" file="vx300s_8_custom_finger_left.stl" />
+    <mesh name="vx300s_8_custom_finger_right" content_type="model/stl" file="vx300s_8_custom_finger_right.stl" />
+    <mesh name="d405_solid" content_type="model/stl" file="d405_solid.stl" />
+    <mesh name="extrusion_150" content_type="model/stl" file="extrusion_150.stl" />
+    <mesh name="extrusion_1220" content_type="model/stl" file="extrusion_1220.stl" />
+    <mesh name="extrusion_1000" content_type="model/stl" file="extrusion_1000.stl" />
+    <mesh name="wormseye_mount" content_type="model/stl" file="wormseye_mount.stl" />
+    <mesh name="tablelegs" content_type="model/obj" file="tablelegs.obj" />
+    <mesh name="tabletop" content_type="model/obj" file="tabletop.obj" />
+    <include file="assets/mouldings.xml" />
+  </asset>
+  <worldbody>
+    <geom name="floor" size="2 2 0.05" pos="0 0 -0.75" type="plane" material="groundplane" />
+    <geom class="visual" pos="0 0 -0.75" quat="0.707107 0 0 0.707107" material="table" mesh="tabletop" />
+    <geom class="visual" pos="0 0 -0.75" quat="0.707107 0 0 0.707107" material="table" mesh="tablelegs" />
+    <geom name="table" class="collision" size="0.61 0.37 0.1" pos="0 0 -0.1009" type="box" contype="0" conaffinity="0" />
+    <geom name="aloha_frame_04_extrusion_1220" class="frame" pos="-0.61 -0.391 -0.01" quat="0 -0.707107 0 0.707107" material="brushed" mesh="extrusion_1220" />
+    <geom name="aloha_frame_07_d405_solid" class="frame" pos="0 -0.377167 0.0316055" quat="0 0 -0.672367 -0.740218" material="bracket" mesh="d405_solid" />
+    <geom name="aloha_frame_12_extrusion_150" class="frame" pos="-0.59 -0.066 0.01" quat="0 0.707107 0 -0.707107" material="brushed" mesh="extrusion_150" />
+    <geom name="aloha_frame_14_extrusion_150" class="frame" pos="0.44 -0.631 0.01" quat="0.707107 0 -0.707107 0" material="brushed" mesh="extrusion_150" />
+    <geom name="aloha_frame_16_extrusion_1000" class="frame" pos="-0.43 -0.641 0.01" quat="0.5 0.5 -0.5 0.5" material="brushed" mesh="extrusion_1000" />
+    <geom name="aloha_frame_18_extrusion_150" class="frame" pos="0.44 -0.066 0.01" quat="0.707107 0 -0.707107 0" material="brushed" mesh="extrusion_150" />
+    <geom name="aloha_frame_20_extrusion_1220" class="frame" pos="-0.61 0.369 0.01" quat="0 0.707107 0 -0.707107" material="brushed" mesh="extrusion_1220" />
+    <geom name="aloha_frame_21_extrusion_1000" class="frame" pos="0.43 -0.641 0.01" quat="0 0 -0.707107 0.707107" material="brushed" mesh="extrusion_1000" />
+    <geom name="aloha_frame_22_extrusion_1000" class="frame" pos="0.6 -0.641 0.01" quat="0 0 -0.707107 0.707107" material="brushed" mesh="extrusion_1000" />
+    <geom name="aloha_frame_23_extrusion_150" class="frame" pos="-0.59 -0.631 0.01" quat="0 0.707107 0 -0.707107" material="brushed" mesh="extrusion_150" />
+    <geom name="aloha_frame_25_extrusion_1000" class="frame" pos="-0.6 -0.641 0.01" quat="0 0 -0.707107 0.707107" material="brushed" mesh="extrusion_1000" />
+    <geom name="aloha_frame_30_wormseye_mount" class="frame" pos="0 -0.391 -0.01" quat="0 0 0 1" material="bracket" mesh="wormseye_mount" />
+    <geom name="feed_base" size="0.064 0.055 0.0079" pos="-0.28 -0.262 0.007" type="box" rgba="0.205 0.224 0.252 1" mass="0" />
+    <geom name="feed_pad" size="0.058 0.049 0.01" pos="-0.28 -0.262 0.025" type="box" rgba="0.38 0.43 0.48 1" mass="0" />
+    <geom name="stripe_-1" size="0.001 0.044 0.0002" pos="-0.331 -0.262 0.0352" type="box" contype="0" conaffinity="0" rgba="0.73 0.76 0.79 1" mass="0" />
+    <geom name="stripe_1" size="0.001 0.044 0.0002" pos="-0.229 -0.262 0.0352" type="box" contype="0" conaffinity="0" rgba="0.73 0.76 0.79 1" mass="0" />
+    <geom name="track_-1_support_0" size="0.42 0.013 0.01" pos="0 0.134 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="track_-1_support_1" size="0.075 0.013 0.01" pos="-0.515 0.134 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="track_-1_support_2" size="0.075 0.013 0.01" pos="0.515 0.134 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="guide_base_-1" size="0.61 0.013 0.002" pos="0 0.134 0.022" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="guide_bar_-1" size="0.61 0.006 0.002" pos="0 0.134 0.026" type="box" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="guide_slot_-1_-1" size="0.594 0.00016 0.00065" pos="0 0.1279 0.026" type="box" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="limit_-1_-1" size="0.014 0.017 0.0065" pos="-0.595 0.134 0.0345" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_-1_-1_-1_head" size="0.0026 0.00042" pos="-0.595 0.125 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_-1_-1_-1_hex" size="0.001274 0.00047" pos="-0.595 0.125 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_-1_-1_1_head" size="0.0026 0.00042" pos="-0.595 0.143 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_-1_-1_1_hex" size="0.001274 0.00047" pos="-0.595 0.143 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="guide_slot_-1_1" size="0.594 0.00016 0.00065" pos="0 0.1401 0.026" type="box" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="limit_-1_1" size="0.014 0.017 0.0065" pos="0.595 0.134 0.0345" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_-1_1_-1_head" size="0.0026 0.00042" pos="0.595 0.125 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_-1_1_-1_hex" size="0.001274 0.00047" pos="0.595 0.125 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_-1_1_1_head" size="0.0026 0.00042" pos="0.595 0.143 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_-1_1_1_hex" size="0.001274 0.00047" pos="0.595 0.143 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-6_head" size="0.0019 0.00042" pos="-0.534 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-6_hex" size="0.000931 0.00047" pos="-0.534 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-5_head" size="0.0019 0.00042" pos="-0.445 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-5_hex" size="0.000931 0.00047" pos="-0.445 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-4_head" size="0.0019 0.00042" pos="-0.356 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-4_hex" size="0.000931 0.00047" pos="-0.356 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-3_head" size="0.0019 0.00042" pos="-0.267 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-3_hex" size="0.000931 0.00047" pos="-0.267 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-2_head" size="0.0019 0.00042" pos="-0.178 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-2_hex" size="0.000931 0.00047" pos="-0.178 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_-1_head" size="0.0019 0.00042" pos="-0.089 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_-1_hex" size="0.000931 0.00047" pos="-0.089 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_0_head" size="0.0019 0.00042" pos="0 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_0_hex" size="0.000931 0.00047" pos="0 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_1_head" size="0.0019 0.00042" pos="0.089 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_1_hex" size="0.000931 0.00047" pos="0.089 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_2_head" size="0.0019 0.00042" pos="0.178 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_2_hex" size="0.000931 0.00047" pos="0.178 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_3_head" size="0.0019 0.00042" pos="0.267 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_3_hex" size="0.000931 0.00047" pos="0.267 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_4_head" size="0.0019 0.00042" pos="0.356 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_4_hex" size="0.000931 0.00047" pos="0.356 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_5_head" size="0.0019 0.00042" pos="0.445 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_5_hex" size="0.000931 0.00047" pos="0.445 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_-1_6_head" size="0.0019 0.00042" pos="0.534 0.134 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_-1_6_hex" size="0.000931 0.00047" pos="0.534 0.134 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="track_1_support_0" size="0.42 0.013 0.01" pos="0 0.286 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="track_1_support_1" size="0.075 0.013 0.01" pos="-0.515 0.286 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="track_1_support_2" size="0.075 0.013 0.01" pos="0.515 0.286 0.01" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="guide_base_1" size="0.61 0.013 0.002" pos="0 0.286 0.022" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="guide_bar_1" size="0.61 0.006 0.002" pos="0 0.286 0.026" type="box" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="guide_slot_1_-1" size="0.594 0.00016 0.00065" pos="0 0.2799 0.026" type="box" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="limit_1_-1" size="0.014 0.017 0.0065" pos="-0.595 0.286 0.0345" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_1_-1_-1_head" size="0.0026 0.00042" pos="-0.595 0.277 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_1_-1_-1_hex" size="0.001274 0.00047" pos="-0.595 0.277 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_1_-1_1_head" size="0.0026 0.00042" pos="-0.595 0.295 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_1_-1_1_hex" size="0.001274 0.00047" pos="-0.595 0.295 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="guide_slot_1_1" size="0.594 0.00016 0.00065" pos="0 0.2921 0.026" type="box" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="limit_1_1" size="0.014 0.017 0.0065" pos="0.595 0.286 0.0345" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_1_1_-1_head" size="0.0026 0.00042" pos="0.595 0.277 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_1_1_-1_hex" size="0.001274 0.00047" pos="0.595 0.277 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="cap_1_1_1_head" size="0.0026 0.00042" pos="0.595 0.295 0.04142" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="cap_1_1_1_hex" size="0.001274 0.00047" pos="0.595 0.295 0.04147" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-6_head" size="0.0019 0.00042" pos="-0.534 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-6_hex" size="0.000931 0.00047" pos="-0.534 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-5_head" size="0.0019 0.00042" pos="-0.445 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-5_hex" size="0.000931 0.00047" pos="-0.445 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-4_head" size="0.0019 0.00042" pos="-0.356 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-4_hex" size="0.000931 0.00047" pos="-0.356 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-3_head" size="0.0019 0.00042" pos="-0.267 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-3_hex" size="0.000931 0.00047" pos="-0.267 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-2_head" size="0.0019 0.00042" pos="-0.178 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-2_hex" size="0.000931 0.00047" pos="-0.178 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_-1_head" size="0.0019 0.00042" pos="-0.089 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_-1_hex" size="0.000931 0.00047" pos="-0.089 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_0_head" size="0.0019 0.00042" pos="0 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_0_hex" size="0.000931 0.00047" pos="0 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_1_head" size="0.0019 0.00042" pos="0.089 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_1_hex" size="0.000931 0.00047" pos="0.089 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_2_head" size="0.0019 0.00042" pos="0.178 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_2_hex" size="0.000931 0.00047" pos="0.178 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_3_head" size="0.0019 0.00042" pos="0.267 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_3_hex" size="0.000931 0.00047" pos="0.267 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_4_head" size="0.0019 0.00042" pos="0.356 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_4_hex" size="0.000931 0.00047" pos="0.356 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_5_head" size="0.0019 0.00042" pos="0.445 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_5_hex" size="0.000931 0.00047" pos="0.445 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="rail_screw_1_6_head" size="0.0019 0.00042" pos="0.534 0.286 0.02767" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="rail_screw_1_6_hex" size="0.000931 0.00047" pos="0.534 0.286 0.02772" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="belt_support_0" size="0.42 0.013 0.01" pos="0 0.21 0.01" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="belt_support_1" size="0.075 0.013 0.01" pos="-0.515 0.21 0.01" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="belt_support_2" size="0.075 0.013 0.01" pos="0.515 0.21 0.01" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="shuttle_belt" size="0.584 0.009 0.0035" pos="0 0.21 0.0235" type="box" rgba="0.042 0.054 0.066 1" mass="0" />
+    <geom name="drive_end_-1" size="0.014 0.056 0.004" pos="-0.595 0.21 0.024" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="pulley_case_-1" size="0.02 0.031 0.006" pos="-0.589 0.21 0.034" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="endbolt_-1_-1_head" size="0.0026 0.00042" pos="-0.593 0.188 0.04042" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="endbolt_-1_-1_hex" size="0.001274 0.00047" pos="-0.593 0.188 0.04047" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="endbolt_-1_1_head" size="0.0026 0.00042" pos="-0.593 0.232 0.04042" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="endbolt_-1_1_hex" size="0.001274 0.00047" pos="-0.593 0.232 0.04047" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="motor_fin_-1_-2" size="0.015 0.0013 0.00065" pos="-0.59 0.198 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_-1_-1" size="0.015 0.0013 0.00065" pos="-0.59 0.204 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_-1_0" size="0.015 0.0013 0.00065" pos="-0.59 0.21 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_-1_1" size="0.015 0.0013 0.00065" pos="-0.59 0.216 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_-1_2" size="0.015 0.0013 0.00065" pos="-0.59 0.222 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="drive_end_1" size="0.014 0.056 0.004" pos="0.595 0.21 0.024" type="box" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="pulley_case_1" size="0.02 0.031 0.006" pos="0.589 0.21 0.034" type="box" rgba="0.226 0.271 0.317 1" mass="0" />
+    <geom name="endbolt_1_-1_head" size="0.0026 0.00042" pos="0.593 0.188 0.04042" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="endbolt_1_-1_hex" size="0.001274 0.00047" pos="0.593 0.188 0.04047" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="endbolt_1_1_head" size="0.0026 0.00042" pos="0.593 0.232 0.04042" type="cylinder" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="endbolt_1_1_hex" size="0.001274 0.00047" pos="0.593 0.232 0.04047" type="cylinder" contype="0" conaffinity="0" rgba="0.093 0.124 0.155 1" mass="0" />
+    <geom name="motor_fin_1_-2" size="0.015 0.0013 0.00065" pos="0.59 0.198 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_1_-1" size="0.015 0.0013 0.00065" pos="0.59 0.204 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_1_0" size="0.015 0.0013 0.00065" pos="0.59 0.21 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_1_1" size="0.015 0.0013 0.00065" pos="0.59 0.216 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="motor_fin_1_2" size="0.015 0.0013 0.00065" pos="0.59 0.222 0.0406" type="box" contype="0" conaffinity="0" rgba="0.515 0.567 0.604 1" mass="0" />
+    <geom name="bench_table_0" size="0.61 0.192 0.1" pos="0 -0.178 -0.1009" type="box" group="3" rgba="0.088 0.112 0.132 1" mass="0" />
+    <geom name="bench_table_1" size="0.61 0.156 0.1" pos="0 0.214 -0.1009" type="box" group="3" rgba="0.088 0.112 0.132 1" mass="0" />
+    <geom name="bench_table_2" size="0.381 0.022 0.1" pos="-0.229 0.036 -0.1009" type="box" group="3" rgba="0.088 0.112 0.132 1" mass="0" />
+    <geom name="bench_table_3" size="0.193 0.022 0.1" pos="0.417 0.036 -0.1009" type="box" group="3" rgba="0.088 0.112 0.132 1" mass="0" />
+    <geom name="bench_edge" pos="0.006 -0.011 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" mesh="bench_edge_mesh" />
+    <geom name="bench_base" pos="0.006 -0.011 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" mesh="bench_base_mesh" />
+    <geom name="bench_red_edge" pos="-0.142 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.31 0.39 0.43 1" mass="0" mesh="bench_red_edge_mesh" />
+    <geom name="bench_red" pos="-0.142 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" mesh="bench_red_mesh" />
+    <geom name="bolt_red_-1_-1" size="0.00183 0.00015" pos="-0.213 -0.047 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_red_-1_-1" size="0.00083 3e-05" pos="-0.213 -0.047 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_red_-1_1" size="0.00183 0.00015" pos="-0.213 0.053 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_red_-1_1" size="0.00083 3e-05" pos="-0.213 0.053 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_red_1_-1" size="0.00183 0.00015" pos="-0.071 -0.047 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_red_1_-1" size="0.00083 3e-05" pos="-0.071 -0.047 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_red_1_1" size="0.00183 0.00015" pos="-0.071 0.053 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_red_1_1" size="0.00083 3e-05" pos="-0.071 0.053 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bench_purple_edge" pos="0.081 -0.048 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.31 0.39 0.43 1" mass="0" mesh="bench_purple_edge_mesh" />
+    <geom name="bench_purple" pos="0.081 -0.048 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" mesh="bench_purple_mesh" />
+    <geom name="bolt_purple_-1_-1" size="0.00183 0.00015" pos="-0.06 -0.0955 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_purple_-1_-1" size="0.00083 3e-05" pos="-0.06 -0.0955 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_purple_-1_1" size="0.00183 0.00015" pos="-0.06 -0.0005 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_purple_-1_1" size="0.00083 3e-05" pos="-0.06 -0.0005 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_purple_1_-1" size="0.00183 0.00015" pos="0.222 -0.0955 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_purple_1_-1" size="0.00083 3e-05" pos="0.222 -0.0955 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_purple_1_1" size="0.00183 0.00015" pos="0.222 -0.0005 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_purple_1_1" size="0.00083 3e-05" pos="0.222 -0.0005 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bench_vertical_edge" pos="0.188 0.036 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.31 0.39 0.43 1" mass="0" mesh="bench_vertical_edge_mesh" />
+    <geom name="bench_vertical" pos="0.188 0.036 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.088 0.112 0.132 1" mass="0" mesh="bench_vertical_mesh" />
+    <geom name="bolt_vertical_-1_-1" size="0.00183 0.00015" pos="0.1405 0.011 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_vertical_-1_-1" size="0.00083 3e-05" pos="0.1405 0.011 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_vertical_-1_1" size="0.00183 0.00015" pos="0.1405 0.061 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_vertical_-1_1" size="0.00083 3e-05" pos="0.1405 0.061 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_vertical_1_-1" size="0.00183 0.00015" pos="0.2355 0.011 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_vertical_1_-1" size="0.00083 3e-05" pos="0.2355 0.011 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="bolt_vertical_1_1" size="0.00183 0.00015" pos="0.2355 0.061 0.00172" type="cylinder" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="socket_vertical_1_1" size="0.00083 3e-05" pos="0.2355 0.061 0.00189" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+    <geom name="index_-21" size="0.00027 0.00175 9e-05" pos="-0.21 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-20" size="0.00027 0.00325 9e-05" pos="-0.2 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-19" size="0.00027 0.00175 9e-05" pos="-0.19 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-18" size="0.00027 0.00175 9e-05" pos="-0.18 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-17" size="0.00027 0.00175 9e-05" pos="-0.17 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-16" size="0.00027 0.00175 9e-05" pos="-0.16 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-15" size="0.00027 0.00325 9e-05" pos="-0.15 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-14" size="0.00027 0.00175 9e-05" pos="-0.14 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-13" size="0.00027 0.00175 9e-05" pos="-0.13 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-12" size="0.00027 0.00175 9e-05" pos="-0.12 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-11" size="0.00027 0.00175 9e-05" pos="-0.11 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-10" size="0.00027 0.00325 9e-05" pos="-0.1 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-9" size="0.00027 0.00175 9e-05" pos="-0.09 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-8" size="0.00027 0.00175 9e-05" pos="-0.08 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-7" size="0.00027 0.00175 9e-05" pos="-0.07 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-6" size="0.00027 0.00175 9e-05" pos="-0.06 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-5" size="0.00027 0.00325 9e-05" pos="-0.05 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-4" size="0.00027 0.00175 9e-05" pos="-0.04 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-3" size="0.00027 0.00175 9e-05" pos="-0.03 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-2" size="0.00027 0.00175 9e-05" pos="-0.02 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_-1" size="0.00027 0.00175 9e-05" pos="-0.01 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_0" size="0.00027 0.00325 9e-05" pos="0 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_1" size="0.00027 0.00175 9e-05" pos="0.01 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_2" size="0.00027 0.00175 9e-05" pos="0.02 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_3" size="0.00027 0.00175 9e-05" pos="0.03 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_4" size="0.00027 0.00175 9e-05" pos="0.04 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_5" size="0.00027 0.00325 9e-05" pos="0.05 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_6" size="0.00027 0.00175 9e-05" pos="0.06 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_7" size="0.00027 0.00175 9e-05" pos="0.07 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_8" size="0.00027 0.00175 9e-05" pos="0.08 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_9" size="0.00027 0.00175 9e-05" pos="0.09 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_10" size="0.00027 0.00325 9e-05" pos="0.1 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_11" size="0.00027 0.00175 9e-05" pos="0.11 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_12" size="0.00027 0.00175 9e-05" pos="0.12 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_13" size="0.00027 0.00175 9e-05" pos="0.13 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_14" size="0.00027 0.00175 9e-05" pos="0.14 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_15" size="0.00027 0.00325 9e-05" pos="0.15 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_16" size="0.00027 0.00175 9e-05" pos="0.16 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_17" size="0.00027 0.00175 9e-05" pos="0.17 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_18" size="0.00027 0.00175 9e-05" pos="0.18 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_19" size="0.00027 0.00175 9e-05" pos="0.19 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_20" size="0.00027 0.00325 9e-05" pos="0.2 0.07175 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_21" size="0.00027 0.00175 9e-05" pos="0.21 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="index_22" size="0.00027 0.00175 9e-05" pos="0.22 0.07325 0.00115" type="box" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" />
+    <geom name="seal_0" size="0.00034 0.024 9e-05" pos="0.156 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_1" size="0.00034 0.024 9e-05" pos="0.164 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_2" size="0.00034 0.024 9e-05" pos="0.172 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_3" size="0.00034 0.024 9e-05" pos="0.18 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_4" size="0.00034 0.024 9e-05" pos="0.188 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_5" size="0.00034 0.024 9e-05" pos="0.196 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_6" size="0.00034 0.024 9e-05" pos="0.204 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_7" size="0.00034 0.024 9e-05" pos="0.212 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="seal_8" size="0.00034 0.024 9e-05" pos="0.22 0.036 0.00162" type="box" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" />
+    <geom name="plate_contact_0" size="0.24 0.06 0.00123" pos="0.006 -0.046 0.00032" type="box" rgba="0 0 0 0" mass="0" />
+    <geom name="plate_contact_1" size="0.24 0.013 0.00123" pos="0.006 0.071 0.00032" type="box" rgba="0 0 0 0" mass="0" />
+    <geom name="plate_contact_2" size="0.193 0.022 0.00123" pos="-0.041 0.036 0.00032" type="box" rgba="0 0 0 0" mass="0" />
+    <geom name="plate_contact_3" size="0.011 0.022 0.00123" pos="0.235 0.036 0.00032" type="box" rgba="0 0 0 0" mass="0" />
+    <site name="worldref" pos="0 0 -0.75" />
+    <camera name="top" pos="0 0 1.25" fovy="44" />
+    <camera name="pack" pos="-.07 -.19 .86" fovy="34" />
+    <camera name="rear" quat="-0.208098 -0.129298 0.511672 0.82351" pos="-0.325 0.62 0.485" fovy="52" />
+    <camera name="wide" quat="0.850365 0.519806 0.0426311 0.0697414" pos="0.18 -1.1 0.72" fovy="38" />
+    <light pos="0.62 0.65 1.8" dir="-0.62 -0.65 -1.8" diffuse=".56 .53 .50" specular=".36 .35 .32" castshadow="true" cutoff="55" />
+    <light pos="-1.1 -0.37 1.2" dir="1.1 0.37 -1.2" diffuse=".24 .26 .30" specular=".36 .35 .32" castshadow="false" cutoff="55" />
+    <light pos="0.21 -1.05 1.31" dir="-0.21 1.05 -1.31" diffuse=".28 .30 .31" specular=".36 .35 .32" castshadow="false" cutoff="55" />
+    <body name="left/base_link" childclass="vx300s" pos="-0.469 -0.019 0.02">
+      <inertial pos="-0.0534774 -0.000562575 0.0205961" quat="-0.00292324 0.712517 0.00480387 0.701633" mass="0.969034" diaginertia="0.0071633 0.00602451 0.00169819" />
+      <geom class="visual" pos="2.498e-16 4.57411e-18 -2.08167e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_1_base" />
+      <geom class="collision" pos="2.498e-16 4.57411e-18 -2.08167e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_1_base" />
+      <body name="left/shoulder_link" pos="0 0 0.079">
+        <inertial pos="0.000259233 -3.3552e-06 0.0116129" quat="-0.476119 0.476083 0.52279 0.522826" mass="0.798614" diaginertia="0.00120156 0.00113744 0.0009388" />
+        <joint name="left/waist" class="waist" />
+        <geom class="visual" pos="0 0 -0.003" quat="0.707107 0 0 0.707107" mesh="vx300s_2_shoulder" />
+        <geom class="collision" pos="0 0 -0.003" quat="0.707107 0 0 0.707107" mesh="vx300s_2_shoulder" />
+        <body name="left/upper_arm_link" pos="0 0 0.04805">
+          <inertial pos="0.0206949 4e-10 0.226459" quat="0 0.0728458 0 0.997343" mass="0.792592" diaginertia="0.00911338 0.008925 0.000759317" />
+          <joint name="left/shoulder" class="shoulder" />
+          <geom class="visual" pos="-5.20417e-17 -3.10193e-24 -6.10623e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_3_upper_arm" />
+          <geom class="collision" pos="-5.20417e-17 -3.10193e-24 -6.10623e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_3_upper_arm" />
+          <body name="left/upper_forearm_link" pos="0.05955 0 0.3">
+            <inertial pos="0.105723 0 0" quat="-0.000621631 0.704724 0.0105292 0.709403" mass="0.322228" diaginertia="0.00144107 0.00134228 0.000152047" />
+            <joint name="left/elbow" class="elbow" />
+            <geom class="visual" pos="-7.77156e-16 -3.97047e-22 -4.49986e-22" quat="1 0 0 0" mesh="vx300s_4_upper_forearm" />
+            <geom class="collision" pos="-7.77156e-16 -3.97047e-22 -4.49986e-22" quat="1 0 0 0" mesh="vx300s_4_upper_forearm" />
+            <body name="left/lower_forearm_link" pos="0.2 0 0">
+              <inertial pos="0.0513477 0.00680462 0" quat="-0.702604 -0.0796724 -0.702604 0.0796724" mass="0.414823" diaginertia="0.0005911 0.000546493 0.000155707" />
+              <joint name="left/forearm_roll" class="forearm_roll" />
+              <geom class="visual" pos="-3.747e-16 -4.85723e-17 2.38652e-18" quat="0 1 0 0" mesh="vx300s_5_lower_forearm" />
+              <geom class="collision" pos="-3.747e-16 -4.85723e-17 2.38652e-18" quat="0 1 0 0" mesh="vx300s_5_lower_forearm" />
+              <body name="left/wrist_link" pos="0.1 0 0">
+                <inertial pos="0.046743 -7.6652e-06 0.010565" quat="-0.00100191 0.544586 0.0026583 0.8387" mass="0.115395" diaginertia="5.45707e-05 4.63101e-05 4.32692e-05" />
+                <joint name="left/wrist_angle" class="wrist_angle" />
+                <geom class="visual" pos="-2.35922e-16 9.21572e-19 -4.51028e-17" quat="0.707107 0 0 0.707107" mesh="vx300s_6_wrist" />
+                <geom class="collision" pos="-2.35922e-16 9.21572e-19 -4.51028e-17" quat="0.707107 0 0 0.707107" mesh="vx300s_6_wrist" />
+                <body name="left/gripper_link" pos="0.069744 0 0">
+                  <inertial pos="0.0395662 -2.56311e-07 0.00400649" quat="0.62033 0.619916 -0.339682 0.339869" mass="0.251652" diaginertia="0.000689546 0.000650316 0.000468142" />
+                  <joint name="left/wrist_rotate" class="wrist_rotate" />
+                  <site name="left/gripper" pos="0.13 0 -0.003" group="5" />
+                  <body name="left/gripper_base" pos="0.035 0 0" quat="0.500398 -0.499602 0.5 -0.5">
+                    <inertial pos="0.000182154 -0.0341589 -0.0106026" quat="0.435286 0.557074 -0.551539 0.442718" mass="0.42158" diaginertia="0.00110438 0.000790537 0.000469727" />
+                    <geom class="visual" quat="1 0 0 0" mesh="vx300s_7_gripper_prop" />
+                    <geom class="collision" quat="1 0 0 0" mesh="vx300s_7_gripper_prop" />
+                    <geom class="visual" quat="1 0 0 0" mesh="vx300s_7_gripper_bar" />
+                    <geom class="collision" quat="1 0 0 0" mesh="vx300s_7_gripper_bar" />
+                    <geom class="visual" pos="0 -0.03525 -0.0227" quat="0 -0.707107 0 -0.707107" mesh="vx300s_7_gripper_wrist_mount" />
+                    <geom class="collision" pos="0 -0.03525 -0.0227" quat="0 -0.707107 0 -0.707107" mesh="vx300s_7_gripper_wrist_mount" />
+                    <geom class="visual" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" mesh="d405_solid" />
+                    <geom class="collision" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" mesh="d405_solid" />
+                    <body name="left/left_finger_link" pos="0.0191 -0.0141637 0.0211727" quat="0.5 -0.5 -0.5 0.5">
+                      <inertial pos="0.0143478 -0.0284791 0.0122897" quat="0.535486 0.458766 -0.450407 0.547651" mass="0.0862937" diaginertia="5.86848e-05 4.46887e-05 1.8397e-05" />
+                      <joint name="left/left_finger" class="left_finger" />
+                      <geom class="visual" pos="0.0141637 0.0211727 0.06" quat="0.5 0.5 0.5 -0.5" mesh="vx300s_8_custom_finger_left" />
+                      <geom class="collision" pos="0.0141637 0.0211727 0.06" quat="0.5 0.5 0.5 -0.5" mesh="vx300s_8_custom_finger_left" />
+                      <geom name="left/left_g0" class="sphere_collision" pos="0.013 -0.0892 0.0268" />
+                      <geom name="left/left_g1" class="sphere_collision" pos="0.0222 -0.0892 0.0268" />
+                      <geom name="left/left_g2" class="sphere_collision" pos="0.0182 -0.0845 0.0266" />
+                      <site name="left/left_finger" pos="0.015 -0.06 0.02" />
+                    </body>
+                    <body name="left/right_finger_link" pos="-0.0191 -0.0141637 0.0211727" quat="0.5 0.5 0.5 0.5">
+                      <inertial pos="0.0143711 0.0284792 0.0121421" quat="0.461317 0.537615 -0.545478 0.447894" mass="0.0862932" diaginertia="5.86828e-05 4.46887e-05 1.83949e-05" />
+                      <joint name="left/right_finger" class="right_finger" />
+                      <geom class="visual" pos="0.0141637 -0.0211727 0.0597067" quat="0.5 -0.5 -0.5 -0.5" mesh="vx300s_8_custom_finger_right" />
+                      <geom class="collision" pos="0.0141637 -0.0211727 0.0597067" quat="0.5 -0.5 -0.5 -0.5" mesh="vx300s_8_custom_finger_right" />
+                      <geom name="left/right_g0" class="sphere_collision" pos="0.013 0.0892 0.0268" />
+                      <geom name="left/right_g1" class="sphere_collision" pos="0.0222 0.0892 0.0268" />
+                      <geom name="left/right_g2" class="sphere_collision" pos="0.0182 0.0845 0.0266" />
+                      <site name="left/right_finger" pos="0.015 0.06 0.02" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="right/base_link" childclass="vx300s" pos="0.469 -0.019 0.02" quat="0 0 0 1">
+      <inertial pos="-0.0534774 -0.000562575 0.0205961" quat="-0.00292324 0.712517 0.00480387 0.701633" mass="0.969034" diaginertia="0.0071633 0.00602451 0.00169819" />
+      <geom class="visual" pos="2.498e-16 4.57411e-18 -2.08167e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_1_base" />
+      <geom class="collision" pos="2.498e-16 4.57411e-18 -2.08167e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_1_base" />
+      <body name="right/shoulder_link" pos="0 0 0.079">
+        <inertial pos="0.000259233 -3.3552e-06 0.0116129" quat="-0.476119 0.476083 0.52279 0.522826" mass="0.798614" diaginertia="0.00120156 0.00113744 0.0009388" />
+        <joint name="right/waist" class="waist" />
+        <geom class="visual" pos="0 0 -0.003" quat="0.707107 0 0 0.707107" mesh="vx300s_2_shoulder" />
+        <geom class="collision" pos="0 0 -0.003" quat="0.707107 0 0 0.707107" mesh="vx300s_2_shoulder" />
+        <body name="right/upper_arm_link" pos="0 0 0.04805">
+          <inertial pos="0.0206949 4e-10 0.226459" quat="0 0.0728458 0 0.997343" mass="0.792592" diaginertia="0.00911338 0.008925 0.000759317" />
+          <joint name="right/shoulder" class="shoulder" />
+          <geom class="visual" pos="-5.20417e-17 -3.10193e-24 -6.10623e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_3_upper_arm" />
+          <geom class="collision" pos="-5.20417e-17 -3.10193e-24 -6.10623e-16" quat="0.707107 0 0 0.707107" mesh="vx300s_3_upper_arm" />
+          <body name="right/upper_forearm_link" pos="0.05955 0 0.3">
+            <inertial pos="0.105723 0 0" quat="-0.000621631 0.704724 0.0105292 0.709403" mass="0.322228" diaginertia="0.00144107 0.00134228 0.000152047" />
+            <joint name="right/elbow" class="elbow" />
+            <geom class="visual" pos="-7.77156e-16 -3.97047e-22 -4.49986e-22" quat="1 0 0 0" mesh="vx300s_4_upper_forearm" />
+            <geom class="collision" pos="-7.77156e-16 -3.97047e-22 -4.49986e-22" quat="1 0 0 0" mesh="vx300s_4_upper_forearm" />
+            <body name="right/lower_forearm_link" pos="0.2 0 0">
+              <inertial pos="0.0513477 0.00680462 0" quat="-0.702604 -0.0796724 -0.702604 0.0796724" mass="0.414823" diaginertia="0.0005911 0.000546493 0.000155707" />
+              <joint name="right/forearm_roll" class="forearm_roll" />
+              <geom class="visual" pos="-3.747e-16 -4.85723e-17 2.38652e-18" quat="0 1 0 0" mesh="vx300s_5_lower_forearm" />
+              <geom class="collision" pos="-3.747e-16 -4.85723e-17 2.38652e-18" quat="0 1 0 0" mesh="vx300s_5_lower_forearm" />
+              <body name="right/wrist_link" pos="0.1 0 0">
+                <inertial pos="0.046743 -7.6652e-06 0.010565" quat="-0.00100191 0.544586 0.0026583 0.8387" mass="0.115395" diaginertia="5.45707e-05 4.63101e-05 4.32692e-05" />
+                <joint name="right/wrist_angle" class="wrist_angle" />
+                <geom class="visual" pos="-2.35922e-16 9.21572e-19 -4.51028e-17" quat="0.707107 0 0 0.707107" mesh="vx300s_6_wrist" />
+                <geom class="collision" pos="-2.35922e-16 9.21572e-19 -4.51028e-17" quat="0.707107 0 0 0.707107" mesh="vx300s_6_wrist" />
+                <body name="right/gripper_link" pos="0.069744 0 0">
+                  <inertial pos="0.0395662 -2.56311e-07 0.00400649" quat="0.62033 0.619916 -0.339682 0.339869" mass="0.251652" diaginertia="0.000689546 0.000650316 0.000468142" />
+                  <joint name="right/wrist_rotate" class="wrist_rotate" />
+                  <site name="right/gripper" pos="0.13 0 -0.003" group="5" />
+                  <body name="right/gripper_base" pos="0.035 0 0" quat="0.500398 -0.499602 0.5 -0.5">
+                    <inertial pos="0.000182154 -0.0341589 -0.0106026" quat="0.435286 0.557074 -0.551539 0.442718" mass="0.42158" diaginertia="0.00110438 0.000790537 0.000469727" />
+                    <geom class="visual" quat="1 0 0 0" mesh="vx300s_7_gripper_prop" />
+                    <geom class="collision" quat="1 0 0 0" mesh="vx300s_7_gripper_prop" />
+                    <geom class="visual" quat="1 0 0 0" mesh="vx300s_7_gripper_bar" />
+                    <geom class="collision" quat="1 0 0 0" mesh="vx300s_7_gripper_bar" />
+                    <geom class="visual" pos="0 -0.03525 -0.0227" quat="0 -0.707107 0 -0.707107" mesh="vx300s_7_gripper_wrist_mount" />
+                    <geom class="collision" pos="0 -0.03525 -0.0227" quat="0 -0.707107 0 -0.707107" mesh="vx300s_7_gripper_wrist_mount" />
+                    <geom class="visual" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" mesh="d405_solid" />
+                    <geom class="collision" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" mesh="d405_solid" />
+                    <body name="right/left_finger_link" pos="0.0191 -0.0141637 0.0211727" quat="0.5 -0.5 -0.5 0.5">
+                      <inertial pos="0.0143478 -0.0284791 0.0122897" quat="0.535486 0.458766 -0.450407 0.547651" mass="0.0862937" diaginertia="5.86848e-05 4.46887e-05 1.8397e-05" />
+                      <joint name="right/left_finger" class="left_finger" />
+                      <geom class="visual" pos="0.0141637 0.0211727 0.06" quat="0.5 0.5 0.5 -0.5" mesh="vx300s_8_custom_finger_left" />
+                      <geom class="collision" pos="0.0141637 0.0211727 0.06" quat="0.5 0.5 0.5 -0.5" mesh="vx300s_8_custom_finger_left" />
+                      <geom name="right/left_g0" class="sphere_collision" pos="0.013 -0.0892 0.0268" />
+                      <geom name="right/left_g1" class="sphere_collision" pos="0.0222 -0.0892 0.0268" />
+                      <geom name="right/left_g2" class="sphere_collision" pos="0.0182 -0.0845 0.0266" />
+                      <site name="right/left_finger" pos="0.015 -0.06 0.02" />
+                    </body>
+                    <body name="right/right_finger_link" pos="-0.0191 -0.0141637 0.0211727" quat="0.5 0.5 0.5 0.5">
+                      <inertial pos="0.0143711 0.0284792 0.0121421" quat="0.461317 0.537615 -0.545478 0.447894" mass="0.0862932" diaginertia="5.86828e-05 4.46887e-05 1.83949e-05" />
+                      <joint name="right/right_finger" class="right_finger" />
+                      <geom class="visual" pos="0.0141637 -0.0211727 0.0597067" quat="0.5 -0.5 -0.5 -0.5" mesh="vx300s_8_custom_finger_right" />
+                      <geom class="collision" pos="0.0141637 -0.0211727 0.0597067" quat="0.5 -0.5 -0.5 -0.5" mesh="vx300s_8_custom_finger_right" />
+                      <geom name="right/right_g0" class="sphere_collision" pos="0.013 0.0892 0.0268" />
+                      <geom name="right/right_g1" class="sphere_collision" pos="0.0222 0.0892 0.0268" />
+                      <geom name="right/right_g2" class="sphere_collision" pos="0.0182 0.0845 0.0266" />
+                      <site name="right/right_finger" pos="0.015 0.06 0.02" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="rack" pos="0 0.21 0.034">
+      <joint name="receiver_x" type="slide" range="-0.397 0.397" damping="1" axis="1 0 0" limited="true" />
+      <geom name="shelf" size="0.178 0.103 0.015" pos="0 0 0.015" type="box" friction="0.8" rgba="0.29 0.35 0.4 1" />
+      <geom name="back_guide" size="0.178 0.005 0.022" pos="0 0.101 0.05" type="box" friction="0.8" rgba="0.29 0.35 0.4 1" />
+      <geom name="left_guide" size="0.005 0.102 0.012" pos="-0.173 0 0.042" type="box" friction="0.8" rgba="0.29 0.35 0.4 1" />
+      <geom name="right_guide" size="0.005 0.102 0.012" pos="0.173 0 0.042" type="box" friction="0.8" rgba="0.29 0.35 0.4 1" />
+      <geom name="slider_-1_-1" size="0.033 0.014 0.00293" pos="-0.128 -0.076 -0.00293" type="box" rgba="0.093 0.124 0.155 1" mass="0.026" />
+      <geom name="wiper_-1_-1_-1" size="0.0015 0.0141 0.00287" pos="-0.158 -0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_-1_-1_-1" size="0.031 0.003 0.0011" pos="-0.128 -0.086 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="wiper_-1_-1_1" size="0.0015 0.0141 0.00287" pos="-0.098 -0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_-1_-1_1" size="0.031 0.003 0.0011" pos="-0.128 -0.066 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="slider_-1_1" size="0.033 0.014 0.00293" pos="0.128 -0.076 -0.00293" type="box" rgba="0.093 0.124 0.155 1" mass="0.026" />
+      <geom name="wiper_-1_1_-1" size="0.0015 0.0141 0.00287" pos="0.098 -0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_-1_1_-1" size="0.031 0.003 0.0011" pos="0.128 -0.086 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="wiper_-1_1_1" size="0.0015 0.0141 0.00287" pos="0.158 -0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_-1_1_1" size="0.031 0.003 0.0011" pos="0.128 -0.066 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="slider_1_-1" size="0.033 0.014 0.00293" pos="-0.128 0.076 -0.00293" type="box" rgba="0.093 0.124 0.155 1" mass="0.026" />
+      <geom name="wiper_1_-1_-1" size="0.0015 0.0141 0.00287" pos="-0.158 0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_1_-1_-1" size="0.031 0.003 0.0011" pos="-0.128 0.066 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="wiper_1_-1_1" size="0.0015 0.0141 0.00287" pos="-0.098 0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_1_-1_1" size="0.031 0.003 0.0011" pos="-0.128 0.086 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="slider_1_1" size="0.033 0.014 0.00293" pos="0.128 0.076 -0.00293" type="box" rgba="0.093 0.124 0.155 1" mass="0.026" />
+      <geom name="wiper_1_1_-1" size="0.0015 0.0141 0.00287" pos="0.098 0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_1_1_-1" size="0.031 0.003 0.0011" pos="0.128 0.066 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="wiper_1_1_1" size="0.0015 0.0141 0.00287" pos="0.158 0.076 -0.00293" type="box" contype="0" conaffinity="0" rgba="0.226 0.271 0.317 1" mass="0" />
+      <geom name="chevron_1_1_1" size="0.031 0.003 0.0011" pos="0.128 0.086 -0.007" type="box" rgba="0.226 0.271 0.317 1" mass="0.003" />
+      <geom name="belt_clamp" size="0.039 0.014 0.00345" pos="0 0 -0.00345" type="box" rgba="0.226 0.271 0.317 1" mass="0.021" />
+      <site name="rack_target" size="0.003" pos="0 0 0.034" rgba="0.2 0.9 0.5 0" />
+      <geom name="dock_-1" type="box" size="0.02 0.0044 .00014" pos="-0.129 0.101 0.07216" rgba=".06 .80 .29 1" mass="0" contype="0" conaffinity="0" />
+      <geom name="dock_1" type="box" size="0.02 0.0044 .00014" pos="0.129 0.101 0.07216" rgba=".06 .80 .29 1" mass="0" contype="0" conaffinity="0" />
+    </body>
+    <body name="tote" pos="0 -0.14 0.004">
+      <joint name="tote_free" type="free" />
+      <geom name="tote_floor" class="tote" size="0.105 0.07 0.004" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.003 0.07 0.065" pos="0.102 0 0.065" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.003 0.07 0.065" pos="-0.102 0 0.065" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.099 0.003 0.065" pos="0 0.067 0.065" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.027 0.005 0.005" pos="-0.125 -0.043 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.027 0.005 0.005" pos="-0.125 0.043 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.027 0.005 0.005" pos="0.125 -0.043 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom class="tote" size="0.027 0.005 0.005" pos="0.125 0.043 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom name="left_handle_bar" class="tote" size="0.006 0.043 0.005" pos="-0.147 0 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom name="right_handle_bar" class="tote" size="0.006 0.043 0.005" pos="0.147 0 0.121" rgba="0.04 0.066 0.099 0" />
+      <geom name="pocket_floor" size="0.044 0.05 0.022" pos="-0.046 0 0.026" type="box" rgba="0.123 0.146 0.17 1" mass="0.005" />
+      <geom name="liner_x-1" size="0.002 0.05 0.026" pos="-0.085 0 0.074" type="box" rgba="0.123 0.146 0.17 1" mass="0.001" />
+      <geom name="liner_y-1" size="0.037 0.002 0.026" pos="-0.046 -0.045 0.074" type="box" rgba="0.123 0.146 0.17 1" mass="0.001" />
+      <geom name="liner_x1" size="0.002 0.05 0.026" pos="-0.007 0 0.074" type="box" rgba="0.123 0.146 0.17 1" mass="0.001" />
+      <geom name="liner_y1" size="0.037 0.002 0.026" pos="-0.046 0.045 0.074" type="box" rgba="0.123 0.146 0.17 1" mass="0.001" />
+      <geom name="fascia_-1" size="0.041 0.003 0.065" pos="-0.058 -0.067 0.065" type="box" rgba="0 0 0 0" mass="0" />
+      <geom name="fascia_1" size="0.041 0.003 0.065" pos="0.058 -0.067 0.065" type="box" rgba="0 0 0 0" mass="0" />
+      <geom name="fascia_base" size="0.017 0.003 0.05" pos="0 -0.067 0.05" type="box" rgba="0 0 0 0" mass="0" />
+      <geom name="bin_shell" pos="0 0 -5.13478e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.058 0.136 0.232 1" mass="0" mesh="bin_shell_mesh" />
+      <geom name="inlay" pos="0.046 0 0" quat="1 0 0 0" type="mesh" rgba="0.123 0.146 0.17 1" mass="0.005" mesh="inlay_mesh" />
+      <geom name="inlay_seam" pos="0.046 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="inlay_seam_mesh" />
+      <geom name="side_bar_-1" pos="-0.147 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="side_bar_-1_mesh" />
+      <geom name="grip_inlay_-1" pos="-0.147 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="grip_inlay_-1_mesh" />
+      <geom name="support_-1_-1" pos="-0.126 -0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="support_-1_-1_mesh" />
+      <geom name="root_-1_-1" pos="-0.107 -0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="root_-1_-1_mesh" />
+      <geom name="support_-1_1" pos="-0.126 0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="support_-1_1_mesh" />
+      <geom name="root_-1_1" pos="-0.107 0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="root_-1_1_mesh" />
+      <geom name="rim_-1" pos="0 -0.067 0" quat="1 0 0 0" type="mesh" rgba="0.075 0.165 0.266 1" mass="0.001" mesh="rim_-1_mesh" />
+      <geom name="flange_-1" pos="0 -0.064 0" quat="1 0 0 0" type="mesh" rgba="0.04 0.066 0.099 1" mass="0.0007" mesh="flange_-1_mesh" />
+      <geom name="base_-1" pos="0 -0.06715 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="base_-1_mesh" />
+      <geom name="side_bar_1" pos="0.147 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="side_bar_1_mesh" />
+      <geom name="grip_inlay_1" pos="0.147 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="grip_inlay_1_mesh" />
+      <geom name="support_1_-1" pos="0.126 -0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="support_1_-1_mesh" />
+      <geom name="root_1_-1" pos="0.107 -0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="root_1_-1_mesh" />
+      <geom name="support_1_1" pos="0.126 0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="support_1_1_mesh" />
+      <geom name="root_1_1" pos="0.107 0.043 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="root_1_1_mesh" />
+      <geom name="rim_1" pos="0 0.067 0" quat="1 0 0 0" type="mesh" rgba="0.075 0.165 0.266 1" mass="0.001" mesh="rim_1_mesh" />
+      <geom name="flange_1" pos="0 0.064 0" quat="1 0 0 0" type="mesh" rgba="0.04 0.066 0.099 1" mass="0.0007" mesh="flange_1_mesh" />
+      <geom name="base_1" pos="0 0.06715 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="base_1_mesh" />
+      <geom name="socket" pos="0 -0.07015 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.04 0.066 0.099 1" mass="0" mesh="socket_mesh" />
+      <geom name="socket_ledge" pos="0 -0.0732 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="socket_ledge_mesh" />
+      <geom name="cheek_-1" pos="-0.018 -0.0727 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="cheek_-1_mesh" />
+      <geom name="cheek_1" pos="0.018 -0.0727 0" type="mesh" contype="0" conaffinity="0" rgba="0.075 0.165 0.266 1" mass="0" mesh="cheek_1_mesh" />
+      <site name="left_handle" size="0.003" pos="-0.147 0 0.121" rgba="0 0 0 0" />
+      <site name="right_handle" size="0.003" pos="0.147 0 0.121" rgba="0 0 0 0" />
+      <body name="lid">
+        <joint name="lid_slide" type="slide" solreflimit="0.005" range="0 0.088" armature="0.02" damping="1.5" frictionloss="0.23" axis="1 0 0" limited="true" />
+        <geom name="cover" pos="0 0 -1.08247e-15" quat="1 0 0 0" type="mesh" friction="0.58 0.002" solref="0.006" rgba="0.422 0.481 0.535 1" mass="0.022" mesh="cover_mesh" />
+        <geom name="bezel" pos="-0.059 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="bezel_mesh" />
+        <geom name="lid_tab" pos="-0.059 0.003 0" quat="1 0 0 0" type="mesh" friction="0.9 0.002" solref="0.005" rgba=".94 .20 .023 1" mass="0.0034" mesh="lid_tab_mesh" />
+        <geom name="pad_rib_-1" pos="-0.063 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba=".66 .15 .02 1" mass="0" mesh="pad_rib_-1_mesh" />
+        <geom name="pad_rib_0" pos="-0.059 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba=".66 .15 .02 1" mass="0" mesh="pad_rib_0_mesh" />
+        <geom name="pad_rib_1" pos="-0.055 0.003 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba=".66 .15 .02 1" mass="0" mesh="pad_rib_1_mesh" />
+        <geom name="keeper" pos="-0.012 -0.054 0" type="mesh" rgba="0.14 0.178 0.213 1" mass="0.0015" mesh="keeper_mesh" />
+      </body>
+      <body name="bolt">
+        <joint name="lock_slide" type="slide" solreflimit="0.005" range="0 0.012" armature="0.018" damping="1.1" frictionloss="0.22" axis="0 1 0" limited="true" />
+        <geom name="lock_tongue" pos="0 -0.07 0" quat="1 0 0 0" type="mesh" rgba="0.412 0.472 0.514 1" mass="0.002" mesh="lock_tongue_mesh" />
+        <geom name="lock_push" pos="0 -0.0825 0" quat="1 0 0 0" type="mesh" solref="0.005" rgba="0.412 0.472 0.514 1" mass="0.005" mesh="lock_push_mesh" />
+        <geom name="lock_face" pos="0 -0.08695 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.572 0.633 0.677 1" mass="0" mesh="lock_face_mesh" />
+        <geom name="button_rib_-1" pos="-0.004 -0.0877 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="button_rib_-1_mesh" />
+        <geom name="button_rib_0" pos="0 -0.0877 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="button_rib_0_mesh" />
+        <geom name="button_rib_1" pos="0.004 -0.0877 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.14 0.178 0.213 1" mass="0" mesh="button_rib_1_mesh" />
+        <geom name="button_top" type="box" size="0.011 0.0016 .00014" pos="0 -0.085 0.12818" rgba=".20 .18 .99 1" mass="0" contype="0" conaffinity="0" />
+      </body>
+      <geom name="corner_-1_-1" type="box" size="0.012 0.0028 .00014" pos="-0.079 -0.064 0.14142" rgba=".018 .72 .74 1" mass="0" contype="0" conaffinity="0" />
+      <geom name="corner_-1_1" type="box" size="0.012 0.0028 .00014" pos="-0.079 0.064 0.14142" rgba=".018 .72 .74 1" mass="0" contype="0" conaffinity="0" />
+      <geom name="corner_1_-1" type="box" size="0.012 0.0028 .00014" pos="0.079 -0.064 0.14142" rgba=".018 .72 .74 1" mass="0" contype="0" conaffinity="0" />
+      <geom name="corner_1_1" type="box" size="0.012 0.0028 .00014" pos="0.079 0.064 0.14142" rgba=".018 .72 .74 1" mass="0" contype="0" conaffinity="0" />
+    </body>
+    <body name="part" pos="-0.28 -0.262 0.055">
+      <joint name="part_free" type="free" />
+      <geom name="workpiece" size="0.018 0.014 0.02" type="box" condim="6" friction="1.65 0.009 0.001" solref="0.005" rgba="0.96 0.966 0.946 1" mass="0.074" />
+      <geom name="mark_0" size="0.0015 0.008 5e-05" pos="-0.009 0 0.02005" type="box" contype="0" conaffinity="0" rgba="0.205 0.224 0.252 1" mass="0" />
+      <geom name="mark_1" size="0.0007 0.008 5e-05" pos="-0.004 0 0.02005" type="box" contype="0" conaffinity="0" rgba="0.205 0.224 0.252 1" mass="0" />
+      <geom name="mark_2" size="0.0009 0.008 5e-05" pos="0.001 0 0.02005" type="box" contype="0" conaffinity="0" rgba="0.205 0.224 0.252 1" mass="0" />
+      <geom name="mark_3" size="0.0013 0.008 5e-05" pos="0.006 0 0.02005" type="box" contype="0" conaffinity="0" rgba="0.205 0.224 0.252 1" mass="0" />
+    </body>
+    <body name="ram_bushing" pos="0.188 0.036 0" mocap="true">
+      <geom name="ram_follower" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" mesh="ram_follower_mesh" />
+      <geom name="bearing_outer" size="0.009 0.00115" pos="0 0 0.00465" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="bearing_inner" size="0.0065 0.00023" pos="0 0 0.00597" type="cylinder" contype="0" conaffinity="0" rgba="0.31 0.39 0.43 1" mass="0" />
+    </body>
+    <body name="cart" pos="0.36 -0.06 0.148" mocap="true">
+      <geom name="cart_foot" pos="0.078 -0.072 0" quat="1 0 0 0" type="mesh" rgba="0.088 0.112 0.132 1" mass="0.012" mesh="cart_foot_mesh" />
+      <geom name="cart_base_trim" pos="0.078 -0.072 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" mesh="cart_base_trim_mesh" />
+      <geom name="cart_ferrule" size="0.01 0.0065" pos="0.078 -0.072 -0.1315" type="cylinder" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="cart_band" size="0.0101 0.0015" pos="0.078 -0.072 -0.1305" type="cylinder" contype="0" conaffinity="0" rgba="0.73 0.04 0.63 1" mass="0" />
+      <geom name="cart_flange" size="0.008 0.0015" pos="0.078 -0.072 -0.1245" type="cylinder" rgba="0.31 0.39 0.43 1" mass="0" />
+      <geom name="cart_shaft" size="0.0055 0.0615" pos="0.078 -0.072 -0.0625" type="cylinder" rgba="0.495 0.547 0.576 1" mass="0" />
+      <geom name="bridge_cross" pos="0.039 -0.072 0" quat="1 0 0 0" type="mesh" rgba="0.31 0.39 0.43 1" mass="0.016" mesh="bridge_cross_mesh" />
+      <geom name="inset_cross" pos="0.039 -0.072 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" mesh="inset_cross_mesh" />
+      <geom name="bridge_reach" pos="0 -0.036 0" quat="1 0 0 0" type="mesh" rgba="0.31 0.39 0.43 1" mass="0.016" mesh="bridge_reach_mesh" />
+      <geom name="inset_reach" pos="0 -0.036 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.147 0.187 0.218 1" mass="0" mesh="inset_reach_mesh" />
+      <geom name="cart_elbow0" size="0.0076 0.007" pos="0.078 -0.072 -0.001" type="cylinder" rgba="0.088 0.112 0.132 1" mass="0" />
+      <geom name="cart_screw0" size="0.0043 0.00041" pos="0.078 -0.072 0.00639" type="cylinder" contype="0" conaffinity="0" rgba="0.663 0.705 0.705 1" mass="0" />
+      <geom name="cart_thread0" size="0.002 7.5e-05" pos="0.078 -0.072 0.006775" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="cart_elbow1" size="0.0076 0.007" pos="0 -0.072 -0.001" type="cylinder" rgba="0.088 0.112 0.132 1" mass="0" />
+      <geom name="cart_screw1" size="0.0043 0.00041" pos="0 -0.072 0.00639" type="cylinder" contype="0" conaffinity="0" rgba="0.663 0.705 0.705 1" mass="0" />
+      <geom name="cart_thread1" size="0.002 7.5e-05" pos="0 -0.072 0.006775" type="cylinder" contype="0" conaffinity="0" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="tip_mount" pos="0 -0.019 0" quat="1 0 0 0" type="mesh" rgba="0.052 0.072 0.086 1" mass="0.003" mesh="tip_mount_mesh" />
+      <geom name="suspended_ball" size="0.018" rgba=".78 .052 .75 1" />
+    </body>
+    <body name="cart_b" pos="0.36 -0.06 0.099" mocap="true">
+      <geom name="cart_b_foot" pos="0 0 4.996e-16" quat="1 0 0 0" type="mesh" rgba="0.088 0.112 0.132 1" mass="0.012" mesh="cart_b_foot_mesh" />
+      <geom name="cart_b_base_trim" pos="0 0 4.71845e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.495 0.547 0.576 1" mass="0" mesh="cart_b_base_trim_mesh" />
+      <geom name="cart_b_ferrule" size="0.01 0.0065" pos="0 0 -0.0825" type="cylinder" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="cart_b_band" size="0.0101 0.0015" pos="0 0 -0.0815" type="cylinder" contype="0" conaffinity="0" rgba="0.9 0.012 0.02 1" mass="0" />
+      <geom name="cart_b_flange" size="0.008 0.0015" pos="0 0 -0.0755" type="cylinder" rgba="0.31 0.39 0.43 1" mass="0" />
+      <geom name="cart_b_shaft" size="0.0055 0.029" pos="0 0 -0.046" type="cylinder" rgba="0.495 0.547 0.576 1" mass="0" />
+      <geom name="cart_b_cap" size="0.008 0.0065" pos="0 0 -0.0235" type="cylinder" rgba="0.088 0.112 0.132 1" mass="0" />
+      <geom name="cart_b_seat" size="0.0081 0.0011" pos="0 0 -0.0299" type="cylinder" contype="0" conaffinity="0" rgba="0.663 0.705 0.705 1" mass="0" />
+      <geom name="suspended_ball_cart_b" size="0.024" rgba=".93 .01 .026 1" />
+    </body>
+    <body name="cart_c" pos="0.36 -0.06 0.09" mocap="true">
+      <geom name="cart_c_shaft" size="0.0048 0.197" pos="0 0 -0.208" type="cylinder" rgba="0.495 0.547 0.576 1" mass="0" />
+      <geom name="cart_c_cap" size="0.007 0.0036" pos="0 0 -0.0146" type="cylinder" rgba="0.052 0.072 0.086 1" mass="0" />
+      <geom name="cart_c_seat" size="0.0063 0.0008" pos="0 0 -0.0178" type="cylinder" contype="0" conaffinity="0" rgba="0.663 0.705 0.705 1" mass="0" />
+      <geom name="suspended_ball_cart_c" size="0.016" rgba=".99 .81 .02 1" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="left/base_link" body2="left/shoulder_link" />
+    <exclude body1="right/base_link" body2="right/shoulder_link" />
+  </contact>
+  <equality>
+    <joint joint1="left/left_finger" joint2="left/right_finger" />
+    <joint joint1="right/left_finger" joint2="right/right_finger" />
+  </equality>
+  <actuator>
+    <general name="left/waist" class="waist" joint="left/waist" />
+    <general name="left/shoulder" class="shoulder" joint="left/shoulder" />
+    <general name="left/elbow" class="elbow" joint="left/elbow" />
+    <general name="left/forearm_roll" class="forearm_roll" joint="left/forearm_roll" />
+    <general name="left/wrist_angle" class="wrist_angle" joint="left/wrist_angle" />
+    <general name="left/wrist_rotate" class="wrist_rotate" joint="left/wrist_rotate" />
+    <general name="left/gripper" class="finger" joint="left/left_finger" />
+    <general name="right/waist" class="waist" joint="right/waist" />
+    <general name="right/shoulder" class="shoulder" joint="right/shoulder" />
+    <general name="right/elbow" class="elbow" joint="right/elbow" />
+    <general name="right/forearm_roll" class="forearm_roll" joint="right/forearm_roll" />
+    <general name="right/wrist_angle" class="wrist_angle" joint="right/wrist_angle" />
+    <general name="right/wrist_rotate" class="wrist_rotate" joint="right/wrist_rotate" />
+    <general name="right/gripper" class="finger" joint="right/left_finger" />
+    <general name="receiver_x" joint="receiver_x" input="pos" biastype="affine" gainprm="3500" biasprm="0 -3500 -155" />
+  </actuator>
+</mujoco>

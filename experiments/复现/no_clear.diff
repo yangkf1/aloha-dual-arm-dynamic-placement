@@ -1,0 +1,11 @@
+--- a/planner.py
++++ b/planner.py
+@@ -145,7 +145,7 @@
+             best = (score, name, velocity(start, goal))
+     _, route, command = best
+     # Waiting this close to the ram can leave a wrist in its path.
+-    if route == "wait" and mode != "wait":
++    if False:  # ablation: keep the original wait command; disable clear override only
+         ram = solids["yellow"][0][0]
+         dy = start[1]-ram[1]
+         if abs(dy) < .098 and start[2] > .176:
